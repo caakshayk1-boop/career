@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T01:13:52.398Z",
+  "generatedAt": "2026-11-29T03:07:03.632Z",
   "today": "2026-11-29",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -3020,58 +3020,15 @@
     }
   },
   "run": {
-    "at": "2026-11-29T01:13:52.396Z",
-    "mode": "full",
-    "discovered": 243,
-    "eligible": 5,
+    "at": "2026-11-29T03:07:03.631Z",
+    "mode": "republish",
+    "discovered": 0,
+    "eligible": 0,
     "processed": 0,
-    "skipped": 238,
-    "failed": 5,
+    "skipped": 0,
+    "failed": 0,
     "pruned": 0,
-    "errors": [
-      {
-        "stage": "ingest",
-        "id": "desk",
-        "message": "timeout after 25000ms — news.askakshay.com/today.json",
-        "at": "2026-11-28T23:40:10.666Z"
-      },
-      {
-        "stage": "ingest",
-        "id": "diary-of-a-ceo",
-        "message": "terminated (feeds.megaphone.fm/thediaryofaceo: ECONNRESET read ECONNRESET)",
-        "at": "2026-11-28T23:53:35.184Z"
-      },
-      {
-        "stage": "process",
-        "id": "ali-abdaal-9914ad104c6c",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-11-29T00:09:25.594Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-3c2138765944",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-11-29T00:25:10.396Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-67a37669dcc1",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-11-29T00:41:10.463Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-0552ee74cc7d",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-11-29T00:56:49.375Z"
-      },
-      {
-        "stage": "process",
-        "id": "ali-abdaal-25bc884cb5b7",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-11-29T01:13:52.370Z"
-      }
-    ],
+    "errors": [],
     "estimatedCostUsd": 0
   },
   "lastRead": {
