@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T04:01:24.494Z",
-  "today": "2026-11-28",
+  "generatedAt": "2026-11-29T01:13:52.398Z",
+  "today": "2026-11-29",
   "retentionDays": 30,
   "retentionConfigured": 30,
   "trimmedForSize": 0,
@@ -99,13 +99,6 @@
       "label": "Saturday",
       "episodeIds": [
         "gunjanshouts-f2cc929041f9"
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "label": "Friday",
-      "episodeIds": [
-        "diary-of-a-ceo-a891e1a2c92a"
       ]
     }
   ],
@@ -2967,212 +2960,52 @@
       "rejectedCount": 1,
       "audio": null,
       "readSeconds": 119
-    },
-    {
-      "id": "diary-of-a-ceo-a891e1a2c92a",
-      "sourceId": "diary-of-a-ceo",
-      "show": "The Diary Of A CEO",
-      "title": "Most Replayed Moment: Why You Need A Prenup And How To Avoid Divorce!",
-      "guest": "James Sexton",
-      "topics": [
-        "prenups",
-        "divorce law",
-        "wealth preservation",
-        "child support",
-        "crypto assets"
-      ],
-      "summary": "In this episode, divorce attorney James Sexton discusses why couples should confront the prenup conversation early, highlighting how wealth can silently disappear in a marriage and the costly risks of avoiding it. He shares practical advice on protecting assets, understanding child support calculations, and navigating modern challenges like crypto holdings, making a compelling case for proactive legal planning.",
-      "url": "",
-      "type": "rss",
-      "image": "https://assets.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/podcasts/xmsftuzjjykcmqwolaqn6mdn/cs9v0tiwz4lv6yfo3vt6q6dx.png",
-      "publishedAt": "2026-10-30T06:00:00.000Z",
-      "date": "2026-10-30",
-      "durationSec": 1691,
-      "processedAt": "2026-11-01T00:25:00.090Z",
-      "status": "PUBLISHED",
-      "transcriptProvider": "published",
-      "timestamped": true,
-      "extractor": "ai",
-      "learnings": [
-        {
-          "rank": 1,
-          "headline": "NY child-support percentages per child",
-          "idea": "In New York, child‑support is calculated as a fixed percentage of gross income: 17 % for one child, 25 % for two, 29 % for three, and 31 % for four.",
-          "why": "Knowing the exact brackets lets parents anticipate support obligations and plan finances accordingly, avoiding surprises during divorce.",
-          "action": "Use these percentages to model potential support costs when negotiating a settlement.",
-          "detail": "",
-          "passage": "",
-          "evidence": "[11:23] In New York, one child is 17%, two is 25%, three is 29%, and four is 31% of your gross income.",
-          "t": 683,
-          "kind": "said",
-          "confidence": 0.95,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 2,
-          "headline": "Child‑support can be revised every three years with 30% income change",
-          "idea": "Child‑support orders can be modified every three years if a spouse’s income changes by 30 % or more.",
-          "why": "Income volatility becomes a trigger for renegotiating support, so parties should monitor earnings and be prepared to adjust obligations.",
-          "action": "Set calendar reminders to review support obligations at three‑year intervals or after a 30 % income shift.",
-          "detail": "",
-          "passage": "",
-          "evidence": "[11:04] ... child support goes up. ... child support, for example, is modifiable every three years when there's a 30% change in income up or down.",
-          "t": 664,
-          "kind": "said",
-          "confidence": 0.94,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 3,
-          "headline": "Celebrity child‑support can reach $65,000/month",
-          "idea": "High‑net‑worth families sometimes face extreme child‑support orders: Diddy reportedly paid $20 k/month, and a client received $65 k/month.",
-          "why": "Illustrates the scale of liability for wealthy parents, underscoring the need for proactive asset protection and prenup planning.",
-          "action": "If you have significant assets, consult a family‑law attorney to structure support obligations in advance.",
-          "detail": "",
-          "passage": "",
-          "evidence": "[12:33] ... Diddy had, I think it was $20,000 a month ... the most I've ever had in a case is I had a client who got $65,000 a month in child sports.",
-          "t": 753,
-          "kind": "said",
-          "confidence": 0.93,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 4,
-          "headline": "Prenups force rationality by turning small assets into large disputes",
-          "idea": "Because a $100k dispute can cost $30k in legal fees, couples are forced to consider whether a $50k bank account is worth fighting over, making prenups valuable even for modestly wealthy couples.",
-          "why": "Shows that the cost‑benefit analysis of litigation makes a prenup a practical tool to avoid disproportionate legal expenses.",
-          "action": "Run a simple cost‑benefit test: compare potential legal fees to the assets at stake before deciding on a prenup.",
-          "detail": "",
-          "passage": "",
-          "evidence": "So $100,000 to them is not a lot of money ... If you're arguing over a $50,000 bank account and you spend $30,000 in legal fees, even if you won, you only won $20,000.",
-          "t": 878,
-          "kind": "said",
-          "confidence": 0.92,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 5,
-          "headline": "High‑net‑worth wealth‑preservation structures can hide marital assets",
-          "idea": "Trusts, corporations, and intergenerational holdings can make assets appear non‑marital; forensic accountants must reconstruct whether transfers were for good‑faith business or divorce planning.",
-          "why": "Understanding these structures helps both spouses and lawyers anticipate hidden asset challenges and plan appropriate disclosures.",
-          "action": "Conduct a forensic review of any trusts or entities you control before divorce proceedings.",
-          "detail": "",
-          "passage": "",
-          "evidence": "So a lot of wealthy people don’t own very much of anything. They own companies that own properties … If it’s not marital money, it’s owned by this trust, it’s owned by this corporation … forensic accountants… try to recreate whether something was done as a fraudulent transfer…",
-          "t": 1157,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 0.85,
-          "repaired": false
-        },
-        {
-          "rank": 6,
-          "headline": "Crypto divorces expose a blind spot in the legal system",
-          "idea": "Judges and divorce lawyers historically lacked crypto literacy, making it hard to value or discover hidden assets on hard wallets; new attorneys must educate themselves in blockchain tech to protect clients.",
-          "why": "As digital assets grow, lack of expertise can lead to undervaluation or missed assets, affecting settlement fairness.",
-          "action": "Take a basic course on cryptocurrency valuation to advise clients accurately.",
-          "detail": "",
-          "passage": "",
-          "evidence": "There was a period of time where most divorce lawyers and most judges didn’t understand what crypto even was ... try to explain to a 75‑year‑old judge … what cryptocurrency was and the difference between Ethereum and Bitcoin.",
-          "t": 995,
-          "kind": "said",
-          "confidence": 0.88,
-          "grounding": 0.95,
-          "repaired": false
-        },
-        {
-          "rank": 7,
-          "headline": "Alimony is a math equation, not a gender bias",
-          "idea": "Spousal support often results from a massive income gap, not from sexism; a high‑earning partner may be required to pay substantial alimony because the other party’s earning capacity is limited.",
-          "why": "Clarifies that alimony calculations are driven by financial disparity, helping couples set realistic expectations and negotiate fairly.",
-          "action": "Model potential alimony using current income differentials before filing for divorce.",
-          "detail": "",
-          "passage": "",
-          "evidence": "… you have to pay him alimony because it's just math… If I married Taylor Swift … if I get her 500 million from Taylor Swift… If she was there for the whole trajectory …",
-          "t": 1443,
-          "kind": "interpretation",
-          "confidence": 0.85,
-          "grounding": 0.63,
-          "repaired": true
-        },
-        {
-          "rank": 8,
-          "headline": "Prevent divorce by paying attention to you, me, and we",
-          "idea": "Couples should continuously notice and discuss each person’s identity (you), the partner’s identity (me), and their shared life (we), treating these checks as a preventive tool against relationship breakdown.",
-          "why": "Offers a practical relational framework that addresses underlying dynamics before they become legal issues.",
-          "action": "Schedule monthly ‘you‑me‑we’ check‑ins to discuss individual needs, partner expectations, and shared goals.",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"Pay attention. Just pay attention … You, the me, and the we… Pay attention to the we…\"",
-          "t": 1555,
-          "kind": "recommendation",
-          "confidence": 0.93,
-          "grounding": 1,
-          "repaired": false
-        }
-      ],
-      "rejectedCount": 0,
-      "audio": null,
-      "readSeconds": 160
     }
   ],
   "pending": [
     {
-      "id": "gunjanshouts-cfab208bd3c4",
-      "title": "The Secret to Staying Young at Every Age",
+      "id": "ali-abdaal-9914ad104c6c",
+      "title": "How to Start a Business From Scratch (Full Roadmap)",
+      "show": "Deep Dive with Ali Abdaal",
+      "url": "https://www.youtube.com/watch?v=8Be_s4TRj8s",
+      "takeaways": [],
+      "date": "2026-11-29",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "gunjanshouts-3c2138765944",
+      "title": "Activate Your Gut For Peak Performance! | Dr. Sajeev Nair with GunjanShouts",
       "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=owfrmQDdB_g",
+      "url": "https://www.youtube.com/watch?v=8nhymtHS11c",
       "takeaways": [],
-      "date": "2026-11-27",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "dr-pal-4023fee374d3",
-      "title": "Cervical Cancer in Indian Women: The HPV Connection You Must Know!",
-      "show": "Gut Feeling with Dr Pal",
-      "url": "https://www.youtube.com/watch?v=ckgvjdIR1m8",
-      "takeaways": [],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "reason": "yt-dlp failed: no stderr"
     },
     {
-      "id": "luke-coutinho-3aee73f7a5fb",
-      "title": "The Future of Luxury Homes Must Put Health First",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=8iEPATIzB4s",
+      "id": "gunjanshouts-67a37669dcc1",
+      "title": "Why Some Women Are Always Happy, Confident & Magnetic | GunjanShouts | Ritu Agarwal",
+      "show": "GunjanShouts",
+      "url": "https://www.youtube.com/watch?v=rvdMggMmtCI",
       "takeaways": [],
-      "date": "2026-11-27",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "luke-coutinho-a45e9fa98d1c",
-      "title": "Real Fat Loss vs. Weight Loss: What Actually Works",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=kGUKsAY1OCo",
-      "takeaways": [],
-      "date": "2026-11-27",
+      "date": "2026-11-21",
       "reason": "yt-dlp failed: no stderr"
     },
     {
-      "id": "luke-coutinho-1bc47df8bede",
-      "title": "Moringa Khichdi - Complete Protein + Correct micronutrients",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=OhUIAke4zJw",
+      "id": "gunjanshouts-0552ee74cc7d",
+      "title": "The Science Behind Dabur Chyawanprash: What Most People Dont Know! | Dr. Ritu with GunjanShouts",
+      "show": "GunjanShouts",
+      "url": "https://www.youtube.com/watch?v=0e8ehOAo3XE",
       "takeaways": [],
-      "date": "2026-11-27",
+      "date": "2026-11-14",
       "reason": "yt-dlp failed: no stderr"
     },
     {
-      "id": "luke-coutinho-6db4f911c35e",
-      "title": "Stop Doing This If You Want to Finally Lose Fat",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=qImzwGBlNb4",
+      "id": "ali-abdaal-25bc884cb5b7",
+      "title": "How to Get Rich (My Talk at a Business School)",
+      "show": "Deep Dive with Ali Abdaal",
+      "url": "https://www.youtube.com/watch?v=G2tBWRHif6Q",
       "takeaways": [],
-      "date": "2026-11-26",
+      "date": "2026-11-13",
       "reason": "yt-dlp failed: no stderr"
     }
   ],
@@ -3183,19 +3016,62 @@
     "ai": "groq:openai/gpt-oss-120b",
     "tts": "none",
     "episodes": {
-      "ai": 18
+      "ai": 17
     }
   },
   "run": {
-    "at": "2026-11-28T04:01:24.493Z",
-    "mode": "republish",
-    "discovered": 0,
-    "eligible": 0,
+    "at": "2026-11-29T01:13:52.396Z",
+    "mode": "full",
+    "discovered": 243,
+    "eligible": 5,
     "processed": 0,
-    "skipped": 0,
-    "failed": 0,
+    "skipped": 238,
+    "failed": 5,
     "pruned": 0,
-    "errors": [],
+    "errors": [
+      {
+        "stage": "ingest",
+        "id": "desk",
+        "message": "timeout after 25000ms — news.askakshay.com/today.json",
+        "at": "2026-11-28T23:40:10.666Z"
+      },
+      {
+        "stage": "ingest",
+        "id": "diary-of-a-ceo",
+        "message": "terminated (feeds.megaphone.fm/thediaryofaceo: ECONNRESET read ECONNRESET)",
+        "at": "2026-11-28T23:53:35.184Z"
+      },
+      {
+        "stage": "process",
+        "id": "ali-abdaal-9914ad104c6c",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-11-29T00:09:25.594Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-3c2138765944",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-11-29T00:25:10.396Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-67a37669dcc1",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-11-29T00:41:10.463Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-0552ee74cc7d",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-11-29T00:56:49.375Z"
+      },
+      {
+        "stage": "process",
+        "id": "ali-abdaal-25bc884cb5b7",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-11-29T01:13:52.370Z"
+      }
+    ],
     "estimatedCostUsd": 0
   },
   "lastRead": {

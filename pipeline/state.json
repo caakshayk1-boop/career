@@ -39838,7 +39838,7 @@
       "processingVersion": "1.0.0",
       "promptVersion": "2026-09-14.a",
       "seenAt": "2026-11-12T23:52:07.148Z",
-      "updatedAt": "2026-11-27T00:45:40.590Z",
+      "updatedAt": "2026-11-29T01:13:52.370Z",
       "reason": "yt-dlp failed: no stderr"
     },
     "desk-313a71d125ff": {
@@ -40505,7 +40505,7 @@
       "processingVersion": "1.0.0",
       "promptVersion": "2026-09-14.a",
       "seenAt": "2026-11-16T01:37:55.752Z",
-      "updatedAt": "2026-11-27T00:33:51.522Z",
+      "updatedAt": "2026-11-29T00:56:49.375Z",
       "reason": "yt-dlp failed: no stderr"
     },
     "diary-of-a-ceo-8db644a152bb": {
@@ -41517,7 +41517,7 @@
       "processingVersion": "1.0.0",
       "promptVersion": "2026-09-14.a",
       "seenAt": "2026-11-21T22:57:07.605Z",
-      "updatedAt": "2026-11-27T00:18:07.783Z",
+      "updatedAt": "2026-11-29T00:41:10.463Z",
       "reason": "yt-dlp failed: no stderr"
     },
     "ali-abdaal-fa79c23e46e1": {
@@ -41711,6 +41711,30 @@
       "seenAt": "2026-11-28T02:59:54.247Z",
       "updatedAt": "2026-11-28T03:42:41.514Z",
       "reason": "transcript unusable: transcript is only 837 characters"
+    },
+    "ali-abdaal-9914ad104c6c": {
+      "status": "FAILED",
+      "title": "How to Start a Business From Scratch (Full Roadmap)",
+      "show": "Deep Dive with Ali Abdaal",
+      "url": "https://www.youtube.com/watch?v=8Be_s4TRj8s",
+      "id": "ali-abdaal-9914ad104c6c",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-11-28T23:53:35.265Z",
+      "updatedAt": "2026-11-29T00:09:25.594Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "gunjanshouts-3c2138765944": {
+      "status": "FAILED",
+      "title": "Activate Your Gut For Peak Performance! | Dr. Sajeev Nair with GunjanShouts",
+      "show": "GunjanShouts",
+      "url": "https://www.youtube.com/watch?v=8nhymtHS11c",
+      "id": "gunjanshouts-3c2138765944",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-11-29T00:09:25.619Z",
+      "updatedAt": "2026-11-29T00:25:10.396Z",
+      "reason": "yt-dlp failed: no stderr"
     }
   }
 }
