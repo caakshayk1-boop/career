@@ -41721,8 +41721,8 @@
       "processingVersion": "1.0.0",
       "promptVersion": "2026-09-14.a",
       "seenAt": "2026-11-28T23:53:35.265Z",
-      "updatedAt": "2026-11-29T00:09:25.594Z",
-      "reason": "yt-dlp failed: no stderr"
+      "updatedAt": "2026-11-30T01:09:13.851Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     "gunjanshouts-3c2138765944": {
       "status": "FAILED",
@@ -41735,6 +41735,90 @@
       "seenAt": "2026-11-29T00:09:25.619Z",
       "updatedAt": "2026-11-29T00:25:10.396Z",
       "reason": "yt-dlp failed: no stderr"
+    },
+    "dr-pal-22c807bc82d1": {
+      "status": "FAILED",
+      "title": "PMS Explained! Why Do You Get Acne, Cravings & Feel Hungry Before Periods? | Dr. Pal & Dr. Cuterus",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=PL1ZLo6n1iU",
+      "id": "dr-pal-22c807bc82d1",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-11-30T00:27:15.979Z",
+      "updatedAt": "2026-11-30T00:44:06.968Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "luke-coutinho-e3b1ee5bd552": {
+      "status": "FAILED",
+      "title": "7 Changes to Transform Your Health & Life",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=0X_MOonfcPc",
+      "id": "luke-coutinho-e3b1ee5bd552",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-11-30T00:44:06.988Z",
+      "updatedAt": "2026-11-30T01:00:00.484Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "luke-coutinho-fe234f88f4be": {
+      "status": "FAILED",
+      "title": "Sometimes, You Don't Want Advice. You Just Want to Be Heard.",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=8V2zC0ijXQ4",
+      "id": "luke-coutinho-fe234f88f4be",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-11-30T01:00:00.507Z",
+      "updatedAt": "2026-11-30T01:08:36.749Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "luke-coutinho-bd9985bcffcd": {
+      "status": "FAILED",
+      "title": "Why People Gossip About You But Never Confront You",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=VN6_V1U4TvY",
+      "id": "luke-coutinho-bd9985bcffcd",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-11-30T01:08:36.843Z",
+      "updatedAt": "2026-11-30T01:08:59.449Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    "luke-coutinho-3bd8f1d302a8": {
+      "status": "FAILED",
+      "title": "OUR GRANDMA USED THIS INSTEAD OF SHAMPOO !!",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=oxTiIu5f63g",
+      "id": "luke-coutinho-3bd8f1d302a8",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-11-30T01:09:13.900Z",
+      "updatedAt": "2026-11-30T01:09:25.527Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    "dr-pal-69cd5888c189": {
+      "status": "SKIPPED",
+      "title": "Which Fruits Can Diabetics Actually Eat?",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=d7TWC1oX2ec",
+      "id": "dr-pal-69cd5888c189",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-11-30T01:09:25.541Z",
+      "updatedAt": "2026-11-30T01:09:38.667Z",
+      "reason": "transcript unusable: transcript is only 3382 characters"
+    },
+    "dr-pal-07483980733a": {
+      "status": "SKIPPED",
+      "title": "Constipation Explained: What Happens Inside Your Body?",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=6wWWtUlfMZY",
+      "id": "dr-pal-07483980733a",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-11-30T01:09:38.667Z",
+      "updatedAt": "2026-11-30T01:09:54.012Z",
+      "reason": "transcript unusable: transcript is only 944 characters"
     }
   }
 }

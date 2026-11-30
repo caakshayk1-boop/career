@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T03:07:03.632Z",
-  "today": "2026-11-29",
+  "generatedAt": "2026-11-30T01:09:54.032Z",
+  "today": "2026-11-30",
   "retentionDays": 30,
   "retentionConfigured": 30,
   "trimmedForSize": 0,
@@ -92,13 +92,6 @@
       "label": "Monday",
       "episodeIds": [
         "diary-of-a-ceo-ee46216133ca"
-      ]
-    },
-    {
-      "date": "2026-10-31",
-      "label": "Saturday",
-      "episodeIds": [
-        "gunjanshouts-f2cc929041f9"
       ]
     }
   ],
@@ -2794,175 +2787,45 @@
       "rejectedCount": 0,
       "audio": null,
       "readSeconds": 162
-    },
-    {
-      "id": "gunjanshouts-f2cc929041f9",
-      "sourceId": "gunjanshouts",
-      "show": "GunjanShouts",
-      "title": "Breast Cancer: Early Signs, Causes & Treatment Explained | Dr. Chandra with GunjanShouts",
-      "guest": "Dr. Chandragouda Dodagoudar",
-      "topics": [
-        "breast cancer",
-        "early detection",
-        "genetics",
-        "treatment",
-        "prevention"
-      ],
-      "summary": "In this Breast Cancer Awareness Month special, GunjanShouts interviews medical oncologist Dr. Chandragouda Dodagoudar about the realities of breast cancer in India, including its high mortality, common misconceptions, and the importance of early detection. They discuss risk factors, genetic influences, treatment approaches, and preventive measures, providing clear answers to common questions.",
-      "url": "https://www.youtube.com/watch?v=DDgbMyRhK1E",
-      "type": "youtube",
-      "image": "https://i1.ytimg.com/vi/DDgbMyRhK1E/hqdefault.jpg",
-      "publishedAt": "2026-10-31T05:48:13.000Z",
-      "date": "2026-10-31",
-      "durationSec": 4602,
-      "processedAt": "2026-11-01T02:00:34.342Z",
-      "status": "PUBLISHED",
-      "transcriptProvider": "yt-dlp-captions",
-      "timestamped": true,
-      "extractor": "ai",
-      "learnings": [
-        {
-          "rank": 1,
-          "headline": "India ranks high in mortality despite lower incidence",
-          "idea": "India’s breast‑cancer death rate is the highest in the world even though its incidence is only third, indicating late detection and weaker outcomes compared with the US and China.",
-          "why": "Shows that raw case numbers hide fatality gaps; policy must focus on early diagnosis rather than just case counts.",
-          "action": "Advocate for national screening programs targeting early-stage detection.",
-          "detail": "",
-          "passage": "",
-          "evidence": "India is on number one. that / This means the US and China have more cases than us.",
-          "t": 249,
-          "kind": "said",
-          "confidence": 0.92,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 2,
-          "headline": "Only 5‑10% of breast cancers are hereditary",
-          "idea": "A minority (5‑10%) of breast cancers are caused by inherited genes, though about 20% of triple‑negative tumors carry BRCA mutations.",
-          "why": "Counters the common belief that most breast cancer is genetic and highlights a high‑risk subgroup needing targeted testing.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "If we look at the population, 5 to 10% is genetic...The association is almost 20%. 100 Lady Agar...20 ladies out of that genetically transmitted disease genes carry...",
-          "t": 555,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 0.79,
-          "repaired": false
-        },
-        {
-          "rank": 3,
-          "headline": "Late detection drives advanced‑stage diagnoses in India",
-          "idea": "Most Indian patients first seek medical help at stage III or IV because they delay until symptoms become severe.",
-          "why": "Explains why mortality is high and points to cultural/awareness barriers that can be addressed.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "Stage three and stage four incidences are higher / People reach out late.",
-          "t": 292,
-          "kind": "said",
-          "confidence": 0.88,
-          "grounding": 0.78,
-          "repaired": false
-        },
-        {
-          "rank": 4,
-          "headline": "Obesity and alcohol raise estrogen via inflammation",
-          "idea": "Fat tissue inflammation caused by obesity and alcohol consumption elevates circulating estrogen, increasing breast‑cancer risk.",
-          "why": "Links lifestyle factors to a concrete biological mechanism, making risk reduction actionable.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "So the alcohol or its obesity thing increase estrogen indirectly / Creates inflammation. that inflammation convert into cancer for a very long time",
-          "t": 645,
-          "kind": "interpretation",
-          "confidence": 0.84,
-          "grounding": 0.67,
-          "repaired": false
-        },
-        {
-          "rank": 5,
-          "headline": "Stage‑specific cure rates drop sharply",
-          "idea": "Stage 0 breast cancer is virtually 100 % curable; Stage I/II about 90 %; Stage III around 70 %; Stage IV roughly 40 %.",
-          "why": "Quantifies how prognosis deteriorates with progression, underscoring the urgency of early detection.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "Stage Zero is 100% Curable. Stage One and Two ... around 90% ... End Stage Three 70% ... roughly 40% cure.",
-          "t": 1112,
-          "kind": "interpretation",
-          "confidence": 0.6,
-          "grounding": 0.55,
-          "repaired": true
-        },
-        {
-          "rank": 6,
-          "headline": "Prophylactic mastectomy plus oophorectomy cuts risk by 98 %",
-          "idea": "For BRCA carriers, removing breasts and ovaries before cancer appears reduces future breast‑cancer risk to about 2 %.",
-          "why": "Provides a high‑impact preventive option for a well‑defined high‑risk group.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "So after this we get almost 98% off Protection is provided. there are some oral medications not in the setting to reduce the risky, but the surgery is one of the proven and Most effective method here.",
-          "t": 1733,
-          "kind": "said",
-          "confidence": 0.89,
-          "grounding": 0.69,
-          "repaired": false
-        },
-        {
-          "rank": 7,
-          "headline": "Triple‑negative tumors often receive chemo first",
-          "idea": "For 2‑cm triple‑negative breast cancers, doctors may give chemotherapy before surgery, contrary to the usual surgery‑then‑chemo sequence.",
-          "why": "Reveals a decision rule that changes treatment planning for an aggressive subtype.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"In some people, we would have already performed surgery... Some like triple negative breast cancer is heart‑to‑positive even if it is 2 centimeters. It involves chemo first and then surgery.\"",
-          "t": 3757,
-          "kind": "said",
-          "confidence": 0.81,
-          "grounding": 0.76,
-          "repaired": false
-        },
-        {
-          "rank": 8,
-          "headline": "Breast size does not affect cancer risk",
-          "idea": "Having larger or smaller breasts does not change a woman’s likelihood of developing breast cancer.",
-          "why": "Corrects a pervasive myth that could mislead risk perception and screening behavior.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"Does the breast size affect the risk of breast cancer? No, it's not the risk factor.\"",
-          "t": 4494,
-          "kind": "said",
-          "confidence": 0.95,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 9,
-          "headline": "Armpit lump can signal breast cancer without breast mass",
-          "idea": "A swelling in the armpit, due to affected lymph nodes, may be the first sign of breast cancer even when no lump is felt in the breast itself.",
-          "why": "Offers a diagnostic cue that can prompt earlier investigation in atypical presentations.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"Breast cancer also shows up as an armpit Lump but there is no lump in the breast.\"",
-          "t": 4463,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        }
-      ],
-      "rejectedCount": 1,
-      "audio": null,
-      "readSeconds": 119
     }
   ],
   "pending": [
+    {
+      "id": "dr-pal-22c807bc82d1",
+      "title": "PMS Explained! Why Do You Get Acne, Cravings & Feel Hungry Before Periods? | Dr. Pal & Dr. Cuterus",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=PL1ZLo6n1iU",
+      "takeaways": [],
+      "date": "2026-11-29",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "luke-coutinho-e3b1ee5bd552",
+      "title": "7 Changes to Transform Your Health & Life",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=0X_MOonfcPc",
+      "takeaways": [],
+      "date": "2026-11-29",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "luke-coutinho-fe234f88f4be",
+      "title": "Sometimes, You Don't Want Advice. You Just Want to Be Heard.",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=8V2zC0ijXQ4",
+      "takeaways": [],
+      "date": "2026-11-29",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "luke-coutinho-bd9985bcffcd",
+      "title": "Why People Gossip About You But Never Confront You",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=VN6_V1U4TvY",
+      "takeaways": [],
+      "date": "2026-11-29",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
     {
       "id": "ali-abdaal-9914ad104c6c",
       "title": "How to Start a Business From Scratch (Full Roadmap)",
@@ -2970,43 +2833,16 @@
       "url": "https://www.youtube.com/watch?v=8Be_s4TRj8s",
       "takeaways": [],
       "date": "2026-11-29",
-      "reason": "yt-dlp failed: no stderr"
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "gunjanshouts-3c2138765944",
-      "title": "Activate Your Gut For Peak Performance! | Dr. Sajeev Nair with GunjanShouts",
-      "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=8nhymtHS11c",
+      "id": "luke-coutinho-3bd8f1d302a8",
+      "title": "OUR GRANDMA USED THIS INSTEAD OF SHAMPOO !!",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=oxTiIu5f63g",
       "takeaways": [],
       "date": "2026-11-28",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "gunjanshouts-67a37669dcc1",
-      "title": "Why Some Women Are Always Happy, Confident & Magnetic | GunjanShouts | Ritu Agarwal",
-      "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=rvdMggMmtCI",
-      "takeaways": [],
-      "date": "2026-11-21",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "gunjanshouts-0552ee74cc7d",
-      "title": "The Science Behind Dabur Chyawanprash: What Most People Dont Know! | Dr. Ritu with GunjanShouts",
-      "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=0e8ehOAo3XE",
-      "takeaways": [],
-      "date": "2026-11-14",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "ali-abdaal-25bc884cb5b7",
-      "title": "How to Get Rich (My Talk at a Business School)",
-      "show": "Deep Dive with Ali Abdaal",
-      "url": "https://www.youtube.com/watch?v=G2tBWRHif6Q",
-      "takeaways": [],
-      "date": "2026-11-13",
-      "reason": "yt-dlp failed: no stderr"
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     }
   ],
   "generator": {
@@ -3016,19 +2852,68 @@
     "ai": "groq:openai/gpt-oss-120b",
     "tts": "none",
     "episodes": {
-      "ai": 17
+      "ai": 16
     }
   },
   "run": {
-    "at": "2026-11-29T03:07:03.631Z",
-    "mode": "republish",
-    "discovered": 0,
-    "eligible": 0,
+    "at": "2026-11-30T01:09:54.024Z",
+    "mode": "full",
+    "discovered": 278,
+    "eligible": 8,
     "processed": 0,
-    "skipped": 0,
-    "failed": 0,
+    "skipped": 272,
+    "failed": 6,
     "pruned": 0,
-    "errors": [],
+    "errors": [
+      {
+        "stage": "ingest",
+        "id": "desk",
+        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::c5ffh-1795994766868-bcec36225dc7\n",
+        "at": "2026-11-29T23:26:06.899Z"
+      },
+      {
+        "stage": "ingest",
+        "id": "diary-of-a-ceo",
+        "message": "timeout after 25000ms — feeds.megaphone.fm/thediaryofaceo",
+        "at": "2026-11-30T00:27:15.871Z"
+      },
+      {
+        "stage": "process",
+        "id": "dr-pal-22c807bc82d1",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-11-30T00:44:06.967Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-e3b1ee5bd552",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-11-30T01:00:00.484Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-fe234f88f4be",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-11-30T01:08:36.744Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-bd9985bcffcd",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-11-30T01:08:59.448Z"
+      },
+      {
+        "stage": "process",
+        "id": "ali-abdaal-9914ad104c6c",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-11-30T01:09:13.849Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-3bd8f1d302a8",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-11-30T01:09:25.527Z"
+      }
+    ],
     "estimatedCostUsd": 0
   },
   "lastRead": {
