@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T01:09:54.032Z",
+  "generatedAt": "2026-11-30T03:34:49.314Z",
   "today": "2026-11-30",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -2856,64 +2856,15 @@
     }
   },
   "run": {
-    "at": "2026-11-30T01:09:54.024Z",
-    "mode": "full",
-    "discovered": 278,
-    "eligible": 8,
+    "at": "2026-11-30T03:34:49.314Z",
+    "mode": "republish",
+    "discovered": 0,
+    "eligible": 0,
     "processed": 0,
-    "skipped": 272,
-    "failed": 6,
+    "skipped": 0,
+    "failed": 0,
     "pruned": 0,
-    "errors": [
-      {
-        "stage": "ingest",
-        "id": "desk",
-        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::c5ffh-1795994766868-bcec36225dc7\n",
-        "at": "2026-11-29T23:26:06.899Z"
-      },
-      {
-        "stage": "ingest",
-        "id": "diary-of-a-ceo",
-        "message": "timeout after 25000ms — feeds.megaphone.fm/thediaryofaceo",
-        "at": "2026-11-30T00:27:15.871Z"
-      },
-      {
-        "stage": "process",
-        "id": "dr-pal-22c807bc82d1",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-11-30T00:44:06.967Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-e3b1ee5bd552",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-11-30T01:00:00.484Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-fe234f88f4be",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-11-30T01:08:36.744Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-bd9985bcffcd",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-11-30T01:08:59.448Z"
-      },
-      {
-        "stage": "process",
-        "id": "ali-abdaal-9914ad104c6c",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-11-30T01:09:13.849Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-3bd8f1d302a8",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-11-30T01:09:25.527Z"
-      }
-    ],
+    "errors": [],
     "estimatedCostUsd": 0
   },
   "lastRead": {
