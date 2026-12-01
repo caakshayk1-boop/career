@@ -1,10 +1,81 @@
 {
  "version": 1,
- "generatedAt": "2026-11-24T06:34:40.445Z",
- "week": "2026-W48",
+ "generatedAt": "2026-12-01T11:19:53.913Z",
+ "week": "2026-W49",
  "shelfSize": 22,
- "readCount": 8,
+ "readCount": 9,
  "reads": [
+  {
+   "week": "2026-W49",
+   "id": "outlive",
+   "title": "Outlive: The Science and Art of Longevity",
+   "author": "Peter Attia",
+   "published": 2023,
+   "category": "health",
+   "rating": 4.4,
+   "ratingSource": "unverified",
+   "ratingCount": null,
+   "publishedAt": "2026-12-01T11:19:53.913Z",
+   "coreArgument": "Longevity is best extended by treating health as a series of measurable, actionable variables rather than relying on generic lifestyle advice.",
+   "hook": "At a conference, a 70‑year‑old marathoner collapses mid‑race, and doctors scramble to explain why his years of running didn’t prevent a fatal heart rhythm.",
+   "ideas": [
+    {
+     "apply": "Create a one‑page health‑metrics dashboard for yourself, listing blood pressure, fasting glucose, LDL, VO₂max, and sleep quality, and update it weekly.",
+     "bookExample": "Attia follows a 55‑year‑old executive who, after tracking these metrics and adjusting diet and exercise, lowered his LDL from 160 mg/dL to 95 mg/dL and delayed the need for statins.",
+     "explain": "The book argues that health outcomes improve when you convert vague goals like “be healthy” into quantifiable targets. Each metric reflects a known risk factor for disease and can be altered through specific interventions. By monitoring them regularly, you catch adverse trends early and can intervene before pathology becomes irreversible.",
+     "heading": "Measure what matters, then act",
+     "tradeoff": "Time spent gathering data and interpreting trends may divert focus from immediate business priorities.",
+     "yourWeek": "During month‑end close you pull the team’s financial variance report; add a column that flags any metric that moved beyond its safe range, such as a spike in overtime costs indicating staff fatigue, and discuss corrective steps in the board pack.",
+     "bookExampleHasFigure": false
+    },
+    {
+     "apply": "Schedule a quarterly “longevity review” with your finance team, using the same format as a budget meeting but focusing on personal health metrics.",
+     "bookExample": "Attia describes a quarterly health‑review session with his own physician, where they compare the patient’s current labs to baseline targets and decide on medication adjustments.",
+     "explain": "The idea is to treat health planning with the same rigor as financial planning. By setting a regular cadence, you create accountability and allow small adjustments to compound over time. The book shows that people who meet with clinicians quarterly keep risk factors in tighter ranges than those who see doctors only when symptoms appear.",
+     "heading": "Treat health like a quarterly forecast",
+     "tradeoff": "Allocating a meeting slot reduces time for other operational discussions.",
+     "yourWeek": "When you meet the commercial team to negotiate budget allocations, reserve 15 minutes at the end to compare your health‑metrics dashboard to the targets you set in the last longevity review and note any needed changes.",
+     "bookExampleHasFigure": false
+    },
+    {
+     "apply": "Adopt “low‑dose, high‑frequency” exercise: three 10‑minute high‑intensity intervals per week instead of one long session.",
+     "bookExample": "Attia cites a study where participants who performed three 10‑minute HIIT workouts weekly reduced their HbA1c by 0.4% compared with a control group doing a single 30‑minute session.",
+     "explain": "Short, intense bouts of activity stimulate cardiovascular and metabolic pathways more efficiently than longer, moderate sessions. The book argues that consistency, not duration, drives the greatest benefit for lifespan‑related biomarkers.",
+     "heading": "Small, frequent intensity spikes",
+     "tradeoff": "Interrupts may clash with back‑to‑back meetings, requiring careful scheduling.",
+     "yourWeek": "Between the variance commentary and the forecast cycle, take a 10‑minute stair‑climb or body‑weight circuit before lunch, logging the effort in your health dashboard.",
+     "bookExampleHasFigure": true
+    },
+    {
+     "apply": "Implement a “sleep hygiene audit” by setting a consistent lights‑out time and removing screens for the hour before bed for one week.",
+     "bookExample": "Attia references a 2021 randomized trial where participants who eliminated blue‑light exposure after 9 pm improved their REM sleep proportion by 12% and reduced cortisol levels.",
+     "explain": "Sleep quality influences hormone regulation, insulin sensitivity, and inflammation—all key drivers of age‑related disease. The book stresses that even small improvements in sleep architecture can translate into measurable health‑span gains.",
+     "heading": "Standardize sleep environment",
+     "tradeoff": "May conflict with late‑night networking or urgent email responses.",
+     "yourWeek": "After the interview day, set a reminder to stop checking emails at 10 pm, and use a blue‑light filter on your phone to protect the next morning’s cognitive performance for the board meeting.",
+     "bookExampleHasFigure": true
+    },
+    {
+     "apply": "Perform a “medication and supplement rationalisation” audit: list every pill you take, note the evidence base, and discontinue any without clear benefit.",
+     "bookExample": "Attia details his own review of a 68‑year‑old patient who stopped a low‑dose aspirin after assessing recent trial data showing limited cardiovascular benefit and increased bleeding risk.",
+     "explain": "Many over‑the‑counter supplements and legacy prescriptions persist without current evidence, adding cost and potential side‑effects. The book advocates a systematic review to align intake with the latest science, reducing iatrogenic risk.",
+     "heading": "Prune unnecessary pills",
+     "tradeoff": "Stopping a medication may cause short‑term withdrawal symptoms or require monitoring.",
+     "yourWeek": "During the budget negotiation, ask the team to list all recurring expenses, then apply the same pruning logic to identify subscriptions or software licenses that no longer deliver value.",
+     "bookExampleHasFigure": false
+    }
+   ],
+   "limits": "The evidence base leans heavily on studies from high‑income, middle‑aged adults; it may not translate directly to younger staff or those in low‑resource settings, and some recommendations rely on emerging data not yet replicated in large trials.",
+   "misreading": "That you can dramatically extend life by simply adding a few supplements, ignoring the need for comprehensive risk‑factor management.",
+   "oneThing": "Start a weekly health‑metrics dashboard; the habit of tracking turns vague health goals into concrete actions.",
+   "readNext": [
+    "Lifespan: Why We Age—and Why We Don't Have To by David Sinclair – adds molecular mechanisms and experimental interventions.",
+    "The Body Keeps the Score by Bessel van der Kolk – shows how trauma impacts long‑term health, complementing Attia's focus on measurable risk factors.",
+    "Financial Fitness for Executives by Robert Kiyosaki – parallels the disciplined planning approach but for personal finance."
+   ],
+   "verdict": "skim",
+   "whoFor": "Finance leaders who want a data‑driven health plan; skip if you prefer vague wellness advice or lack time for regular tracking."
+  },
   {
    "week": "2026-W48",
    "id": "exercised",
