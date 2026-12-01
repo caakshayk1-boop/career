@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T23:11:20.836Z",
+  "generatedAt": "2026-12-01T11:00:06.201Z",
   "today": "2026-12-01",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -3676,46 +3676,15 @@
     }
   },
   "run": {
-    "at": "2026-11-30T23:11:20.828Z",
-    "mode": "full",
-    "discovered": 1162,
-    "eligible": 8,
-    "processed": 4,
-    "skipped": 1154,
-    "failed": 4,
+    "at": "2026-12-01T11:00:06.199Z",
+    "mode": "republish",
+    "discovered": 0,
+    "eligible": 0,
+    "processed": 0,
+    "skipped": 0,
+    "failed": 0,
     "pruned": 0,
-    "errors": [
-      {
-        "stage": "ingest",
-        "id": "desk",
-        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::zggfp-1796078714017-55cf6ae8920a\n",
-        "at": "2026-11-30T22:45:14.048Z"
-      },
-      {
-        "stage": "process",
-        "id": "ali-abdaal-9914ad104c6c",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-11-30T23:10:37.228Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-3c2138765944",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-11-30T23:10:50.427Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-67a37669dcc1",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-11-30T23:11:05.620Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-0552ee74cc7d",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-11-30T23:11:20.805Z"
-      }
-    ],
+    "errors": [],
     "estimatedCostUsd": 0
   },
   "lastRead": {
