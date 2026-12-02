@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T01:28:18.346Z",
-  "today": "2026-12-02",
+  "generatedAt": "2026-12-02T17:38:10.845Z",
+  "today": "2026-12-03",
   "retentionDays": 30,
   "retentionConfigured": 30,
   "trimmedForSize": 0,
@@ -3516,70 +3516,15 @@
     }
   },
   "run": {
-    "at": "2026-12-02T01:28:18.323Z",
-    "mode": "full",
-    "discovered": 278,
-    "eligible": 8,
+    "at": "2026-12-02T17:38:10.842Z",
+    "mode": "republish",
+    "discovered": 0,
+    "eligible": 0,
     "processed": 0,
-    "skipped": 271,
-    "failed": 7,
+    "skipped": 0,
+    "failed": 0,
     "pruned": 0,
-    "errors": [
-      {
-        "stage": "ingest",
-        "id": "desk",
-        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::nj2mk-1796166197087-02d039bc9aab\n",
-        "at": "2026-12-01T23:03:17.116Z"
-      },
-      {
-        "stage": "ingest",
-        "id": "diary-of-a-ceo",
-        "message": "fetch failed (feeds.megaphone.fm/thediaryofaceo: ECONNRESET read ECONNRESET)",
-        "at": "2026-12-01T23:56:03.817Z"
-      },
-      {
-        "stage": "process",
-        "id": "dr-pal-c8189b723295",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-02T00:04:13.364Z"
-      },
-      {
-        "stage": "process",
-        "id": "dr-pal-ad23de40b3ab",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-02T00:20:11.805Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-bfc7a43505b4",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-02T00:36:01.114Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-ea58d563be56",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-02T00:52:41.941Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-afaaab07237d",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-02T01:05:13.747Z"
-      },
-      {
-        "stage": "process",
-        "id": "ali-abdaal-2b330484dcad",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-02T01:19:28.482Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-5c2134166414",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-02T01:28:18.215Z"
-      }
-    ],
+    "errors": [],
     "estimatedCostUsd": 0
   },
   "lastRead": {
