@@ -42673,6 +42673,102 @@
         "audio": null,
         "readSeconds": 147
       }
+    },
+    "dr-pal-c8189b723295": {
+      "status": "FAILED",
+      "title": "17-Year-Old Girl Trapped Online by a 21-Year-Old! A Cybercrime Reality Check | Dr. Pal",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=FCK0xj3MFRw",
+      "id": "dr-pal-c8189b723295",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-01T23:56:03.922Z",
+      "updatedAt": "2026-12-02T00:04:13.364Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "dr-pal-ad23de40b3ab": {
+      "status": "FAILED",
+      "title": "What to do before an Exam? Exam Anxiety",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=nJ4DrBzHjNE",
+      "id": "dr-pal-ad23de40b3ab",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-02T00:04:13.384Z",
+      "updatedAt": "2026-12-02T00:20:11.805Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "luke-coutinho-bfc7a43505b4": {
+      "status": "FAILED",
+      "title": "One Comment Can Ruin Your Day. Why Do We Give People That Power?",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=_D30UcHkM-c",
+      "id": "luke-coutinho-bfc7a43505b4",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-02T00:20:11.982Z",
+      "updatedAt": "2026-12-02T00:36:01.114Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "luke-coutinho-ea58d563be56": {
+      "status": "FAILED",
+      "title": "Are you always busy? Try This 20-Second Reset",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=Qlh0-S9qKu4",
+      "id": "luke-coutinho-ea58d563be56",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-02T00:36:01.157Z",
+      "updatedAt": "2026-12-02T00:52:41.941Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "gunjanshouts-afaaab07237d": {
+      "status": "FAILED",
+      "title": "Is Chyawanprash Actually Good for Your Health?",
+      "show": "GunjanShouts",
+      "url": "https://www.youtube.com/watch?v=iVW4Zdr0qRQ",
+      "id": "gunjanshouts-afaaab07237d",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-02T00:52:41.963Z",
+      "updatedAt": "2026-12-02T01:05:13.747Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "ali-abdaal-2b330484dcad": {
+      "status": "FAILED",
+      "title": "i'm begging you to start a YouTube channel",
+      "show": "Deep Dive with Ali Abdaal",
+      "url": "https://www.youtube.com/watch?v=1_qcGHcEgQo",
+      "id": "ali-abdaal-2b330484dcad",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-02T01:05:13.816Z",
+      "updatedAt": "2026-12-02T01:19:28.482Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "dr-pal-1aaa2d0a421e": {
+      "status": "SKIPPED",
+      "title": "If you watch TV or YouTube while having Dinner Watch This! | Dr. Pal Manickam",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=uAlh_NDAPcg",
+      "id": "dr-pal-1aaa2d0a421e",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-02T01:19:28.523Z",
+      "updatedAt": "2026-12-02T01:19:45.110Z",
+      "reason": "transcript unusable: transcript is only 890 characters"
+    },
+    "luke-coutinho-5c2134166414": {
+      "status": "FAILED",
+      "title": "Our Pets Bring Out the Best in Us. Why Can't We Do This With People?",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=oPCijA-2Hus",
+      "id": "luke-coutinho-5c2134166414",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-02T01:19:45.113Z",
+      "updatedAt": "2026-12-02T01:28:18.215Z",
+      "reason": "yt-dlp failed: no stderr"
     }
   }
 }

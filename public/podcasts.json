@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T11:00:06.201Z",
-  "today": "2026-12-01",
+  "generatedAt": "2026-12-02T01:28:18.346Z",
+  "today": "2026-12-02",
   "retentionDays": 30,
   "retentionConfigured": 30,
   "trimmedForSize": 0,
   "days": [
     {
       "date": "2026-11-30",
-      "label": "Yesterday",
+      "label": "Monday",
       "episodeIds": [
         "diary-of-a-ceo-78c4478dcd1b"
       ]
@@ -113,13 +113,6 @@
       "label": "Wednesday",
       "episodeIds": [
         "ali-abdaal-471493d31dac"
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "label": "Monday",
-      "episodeIds": [
-        "diary-of-a-ceo-ee46216133ca"
       ]
     }
   ],
@@ -3445,224 +3438,71 @@
       "rejectedCount": 0,
       "audio": null,
       "readSeconds": 181
-    },
-    {
-      "id": "diary-of-a-ceo-ee46216133ca",
-      "sourceId": "diary-of-a-ceo",
-      "show": "The Diary Of A CEO",
-      "title": "James Talarico: 3 Men Now Own More Wealth Than The Entire Middle Class!",
-      "guest": "James Talarico",
-      "topics": [
-        "economic inequality",
-        "political reform",
-        "tax policy",
-        "ai regulation"
-      ],
-      "summary": "In this episode Representative James Talarico breaks down how decades of trickle‑down economics and crony capitalism have stripped wealth from the American middle class and concentrated it among a tiny elite. He outlines a radical reform agenda, from aggressive tax enforcement to AI regulation, aimed at restoring economic fairness and democratic integrity.",
-      "url": "",
-      "type": "rss",
-      "image": "https://files.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/01M5XRW6T7PVKS77K14KPQPZ60/james_talarico_ep_cover.jpg",
-      "publishedAt": "2026-11-02T06:00:00.000Z",
-      "date": "2026-11-02",
-      "durationSec": 5778,
-      "processedAt": "2026-11-02T23:51:01.237Z",
-      "status": "PUBLISHED",
-      "transcriptProvider": "published",
-      "timestamped": true,
-      "extractor": "ai",
-      "learnings": [
-        {
-          "rank": 1,
-          "headline": "1971 Powell Memo as corporate blueprint",
-          "idea": "The 1971 Powell Memo, written by a corporate lawyer, outlined a strategy for corporate interests to dismantle the New Deal and Great Society, initiating coordinated political influence that reshaped economic policy for decades.",
-          "why": "Understanding this origin explains why corporate power is so entrenched today and informs strategies for counter‑reforming the political system.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "In 1971 a corporate lawyer wrote the Powell Memo, a blueprint for corporate interests to dismantle the Great Society and New Deal.",
-          "t": 1028,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 0.93,
-          "repaired": false
-        },
-        {
-          "rank": 2,
-          "headline": "Trickle‑down economics as theft with income shift",
-          "idea": "From 1970 to today the share of income held by upper‑income households rose from 29% to over 50%, while the middle class’s share fell from 62% to 42%, showing that trickle‑down policies have transferred wealth from workers to the rich.",
-          "why": "These concrete numbers refute the myth that trickle‑down benefits everyone and highlight the scale of the wealth gap.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"Trickle‑down economics, in my view, is not a theory. It’s theft. In 1970, middle‑class households held 62% of all US aggregate income, while upper‑income households held 29%. Today, upper‑income households capture over 50% of total US income, compared to just 42% held by the middle class.\"",
-          "t": 1171,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 3,
-          "headline": "90% top marginal tax rate could curb extreme wealth",
-          "idea": "Historical precedent shows the U.S. once had a 90% top marginal tax rate; even with such a rate, billionaires like Elon Musk would remain trillionaires, but the concentration of wealth would be dramatically reduced.",
-          "why": "It provides a concrete policy lever that challenges the belief high rates are politically impossible and shows their potential impact on inequality.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"We at one point in this country, we had, I think it was in the 1950s, had a top marginal tax rate of 90%. … If there was a tax rate of 90%, Elon would still be a trillionaire.\"",
-          "t": 1733,
-          "kind": "interpretation",
-          "confidence": 0.85,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 4,
-          "headline": "Collecting owed taxes could raise $172 B annually",
-          "idea": "If the Treasury fully enforced the existing tax code on the top 1% and collected only what they already owe, the United States could generate roughly $172 billion each year—enough to fund major anti‑poverty programs.",
-          "why": "It reveals a massive revenue source that requires no new taxes, offering a practical path to fund redistributive policies.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "I was reading that if we just collected the taxes that the top 1% owes, no new taxes, just collecting what's already owed, it would raise something like $172 billion every year.",
-          "t": 1945,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 5,
-          "headline": "AI regulation should prioritize workers, children, and democracy",
-          "idea": "A robust AI policy framework would focus on three pillars: protecting workers from job displacement, safeguarding children from harmful content, and defending democratic processes against deep‑fakes and manipulation.",
-          "why": "It gives listeners a concise, actionable agenda for overseeing AI’s societal impact, countering the prevailing techno‑optimism.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "There are three things I would prioritize. One is protecting our workers... The second thing I would prioritize is children... The third thing I would prioritize is our democracy.",
-          "t": 2693,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 6,
-          "headline": "Musk predicts a billion humanoid robots in a decade",
-          "idea": "Elon Musk has said that within ten years the world will have over a billion humanoid robots, each capable of producing at least five times the output of a human worker.",
-          "why": "The scale of automation implied reshapes labor markets and urges policymakers to anticipate massive displacement.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"Elon said that there will be, within a decade, over a billion humanoid robots. over a billion humanoid robots. And that those robots will be at least five times the output of a human.\"",
-          "t": 2828,
-          "kind": "said",
-          "confidence": 0.93,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 7,
-          "headline": "AI could drive 30% unemployment, create five trillionaires",
-          "idea": "An AI expert warned that widespread automation may lead to 30% unemployment and concentrate wealth into five trillion‑dollar fortunes, presenting a dystopian economic scenario.",
-          "why": "It counters overly optimistic narratives about AI and underscores the urgency of redistribution mechanisms.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"he said he's worried that we are headed toward five trillionaires and 30% unemployment.\"",
-          "t": 3158,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 8,
-          "headline": "Tax AI firm profits to fund small‑business grants",
-          "idea": "Revenue from taxing AI companies should be redirected to grant programs for grassroots entrepreneurs, mirroring early‑stage investment models that launched companies like Tesla.",
-          "why": "Provides a concrete redistribution tool that turns AI‑generated wealth into broader economic opportunity.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"If we're taxing these AI companies, some of that revenue can go toward investing in folks who have a great idea for a business or an invention or a piece of art.\"",
-          "t": 3210,
-          "kind": "recommendation",
-          "confidence": 0.88,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 9,
-          "headline": "Health‑care vertical monopolies inflate prices",
-          "idea": "When a single company owns hospitals, pharmacies, and insurance (e.g., CVS), it creates a vertical monopoly that drives up drug prices and limits consumer choice.",
-          "why": "Illustrates a concrete example of crony capitalism with direct impact on everyday healthcare costs.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "Because you basically, you can now have one company that owns the health insurance company, the hospital, and the pharmacy all in one.",
-          "t": 2314,
-          "kind": "said",
-          "confidence": 0.88,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 10,
-          "headline": "Self‑imposed term limit to avoid system corruption",
-          "idea": "James Talarico voluntarily limits his tenure to two terms, arguing that long‑term office tenure corrupts officials and that personal limits can protect integrity.",
-          "why": "Shows a personal, reproducible commitment that counters systemic incentives for career politicians.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"I put in place a self‑imposed term limit, because I know that the system eventually, unless it’s reformed, will bring out the worst in all of us, including me.\"",
-          "t": 5565,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        }
-      ],
-      "rejectedCount": 0,
-      "audio": null,
-      "readSeconds": 162
     }
   ],
   "pending": [
     {
-      "id": "ali-abdaal-9914ad104c6c",
-      "title": "How to Start a Business From Scratch (Full Roadmap)",
+      "id": "dr-pal-c8189b723295",
+      "title": "17-Year-Old Girl Trapped Online by a 21-Year-Old! A Cybercrime Reality Check | Dr. Pal",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=FCK0xj3MFRw",
+      "takeaways": [],
+      "date": "2026-12-01",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "dr-pal-ad23de40b3ab",
+      "title": "What to do before an Exam? Exam Anxiety",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=nJ4DrBzHjNE",
+      "takeaways": [],
+      "date": "2026-12-01",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "luke-coutinho-bfc7a43505b4",
+      "title": "One Comment Can Ruin Your Day. Why Do We Give People That Power?",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=_D30UcHkM-c",
+      "takeaways": [],
+      "date": "2026-12-01",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "luke-coutinho-ea58d563be56",
+      "title": "Are you always busy? Try This 20-Second Reset",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=Qlh0-S9qKu4",
+      "takeaways": [],
+      "date": "2026-12-01",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "gunjanshouts-afaaab07237d",
+      "title": "Is Chyawanprash Actually Good for Your Health?",
+      "show": "GunjanShouts",
+      "url": "https://www.youtube.com/watch?v=iVW4Zdr0qRQ",
+      "takeaways": [],
+      "date": "2026-12-01",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "ali-abdaal-2b330484dcad",
+      "title": "i'm begging you to start a YouTube channel",
       "show": "Deep Dive with Ali Abdaal",
-      "url": "https://www.youtube.com/watch?v=8Be_s4TRj8s",
+      "url": "https://www.youtube.com/watch?v=1_qcGHcEgQo",
       "takeaways": [],
-      "date": "2026-11-29",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+      "date": "2026-12-01",
+      "reason": "yt-dlp failed: no stderr"
     },
     {
-      "id": "gunjanshouts-3c2138765944",
-      "title": "Activate Your Gut For Peak Performance! | Dr. Sajeev Nair with GunjanShouts",
-      "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=8nhymtHS11c",
+      "id": "luke-coutinho-5c2134166414",
+      "title": "Our Pets Bring Out the Best in Us. Why Can't We Do This With People?",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=oPCijA-2Hus",
       "takeaways": [],
-      "date": "2026-11-28",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "gunjanshouts-67a37669dcc1",
-      "title": "Why Some Women Are Always Happy, Confident & Magnetic | GunjanShouts | Ritu Agarwal",
-      "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=rvdMggMmtCI",
-      "takeaways": [],
-      "date": "2026-11-21",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "gunjanshouts-0552ee74cc7d",
-      "title": "The Science Behind Dabur Chyawanprash: What Most People Dont Know! | Dr. Ritu with GunjanShouts",
-      "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=0e8ehOAo3XE",
-      "takeaways": [],
-      "date": "2026-11-14",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+      "date": "2026-11-30",
+      "reason": "yt-dlp failed: no stderr"
     }
   ],
   "generator": {
@@ -3672,19 +3512,74 @@
     "ai": "groq:openai/gpt-oss-120b",
     "tts": "none",
     "episodes": {
-      "ai": 20
+      "ai": 19
     }
   },
   "run": {
-    "at": "2026-12-01T11:00:06.199Z",
-    "mode": "republish",
-    "discovered": 0,
-    "eligible": 0,
+    "at": "2026-12-02T01:28:18.323Z",
+    "mode": "full",
+    "discovered": 278,
+    "eligible": 8,
     "processed": 0,
-    "skipped": 0,
-    "failed": 0,
+    "skipped": 271,
+    "failed": 7,
     "pruned": 0,
-    "errors": [],
+    "errors": [
+      {
+        "stage": "ingest",
+        "id": "desk",
+        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::nj2mk-1796166197087-02d039bc9aab\n",
+        "at": "2026-12-01T23:03:17.116Z"
+      },
+      {
+        "stage": "ingest",
+        "id": "diary-of-a-ceo",
+        "message": "fetch failed (feeds.megaphone.fm/thediaryofaceo: ECONNRESET read ECONNRESET)",
+        "at": "2026-12-01T23:56:03.817Z"
+      },
+      {
+        "stage": "process",
+        "id": "dr-pal-c8189b723295",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-02T00:04:13.364Z"
+      },
+      {
+        "stage": "process",
+        "id": "dr-pal-ad23de40b3ab",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-02T00:20:11.805Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-bfc7a43505b4",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-02T00:36:01.114Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-ea58d563be56",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-02T00:52:41.941Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-afaaab07237d",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-02T01:05:13.747Z"
+      },
+      {
+        "stage": "process",
+        "id": "ali-abdaal-2b330484dcad",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-02T01:19:28.482Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-5c2134166414",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-02T01:28:18.215Z"
+      }
+    ],
     "estimatedCostUsd": 0
   },
   "lastRead": {
