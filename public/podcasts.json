@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T17:38:10.845Z",
+  "generatedAt": "2026-12-03T00:55:13.871Z",
   "today": "2026-12-03",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -3442,66 +3442,39 @@
   ],
   "pending": [
     {
-      "id": "dr-pal-c8189b723295",
-      "title": "17-Year-Old Girl Trapped Online by a 21-Year-Old! A Cybercrime Reality Check | Dr. Pal",
-      "show": "Gut Feeling with Dr Pal",
-      "url": "https://www.youtube.com/watch?v=FCK0xj3MFRw",
-      "takeaways": [],
-      "date": "2026-12-01",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "dr-pal-ad23de40b3ab",
-      "title": "What to do before an Exam? Exam Anxiety",
-      "show": "Gut Feeling with Dr Pal",
-      "url": "https://www.youtube.com/watch?v=nJ4DrBzHjNE",
-      "takeaways": [],
-      "date": "2026-12-01",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "luke-coutinho-bfc7a43505b4",
-      "title": "One Comment Can Ruin Your Day. Why Do We Give People That Power?",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=_D30UcHkM-c",
-      "takeaways": [],
-      "date": "2026-12-01",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "luke-coutinho-ea58d563be56",
-      "title": "Are you always busy? Try This 20-Second Reset",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=Qlh0-S9qKu4",
-      "takeaways": [],
-      "date": "2026-12-01",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "gunjanshouts-afaaab07237d",
-      "title": "Is Chyawanprash Actually Good for Your Health?",
-      "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=iVW4Zdr0qRQ",
-      "takeaways": [],
-      "date": "2026-12-01",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "ali-abdaal-2b330484dcad",
-      "title": "i'm begging you to start a YouTube channel",
+      "id": "ali-abdaal-9914ad104c6c",
+      "title": "If I Wanted to Make $10k/Month in 2027, I'd Do This",
       "show": "Deep Dive with Ali Abdaal",
-      "url": "https://www.youtube.com/watch?v=1_qcGHcEgQo",
+      "url": "https://www.youtube.com/watch?v=8Be_s4TRj8s",
       "takeaways": [],
-      "date": "2026-12-01",
+      "date": "2026-11-29",
       "reason": "yt-dlp failed: no stderr"
     },
     {
-      "id": "luke-coutinho-5c2134166414",
-      "title": "Our Pets Bring Out the Best in Us. Why Can't We Do This With People?",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=oPCijA-2Hus",
+      "id": "gunjanshouts-3c2138765944",
+      "title": "Activate Your Gut For Peak Performance! | Dr. Sajeev Nair with GunjanShouts",
+      "show": "GunjanShouts",
+      "url": "https://www.youtube.com/watch?v=8nhymtHS11c",
       "takeaways": [],
-      "date": "2026-11-30",
+      "date": "2026-11-28",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "gunjanshouts-67a37669dcc1",
+      "title": "Why Some Women Are Always Happy, Confident & Magnetic | GunjanShouts | Ritu Agarwal",
+      "show": "GunjanShouts",
+      "url": "https://www.youtube.com/watch?v=rvdMggMmtCI",
+      "takeaways": [],
+      "date": "2026-11-21",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "ali-abdaal-25bc884cb5b7",
+      "title": "How to Get Rich (My Talk at a Business School)",
+      "show": "Deep Dive with Ali Abdaal",
+      "url": "https://www.youtube.com/watch?v=G2tBWRHif6Q",
+      "takeaways": [],
+      "date": "2026-11-13",
       "reason": "yt-dlp failed: no stderr"
     }
   ],
@@ -3516,15 +3489,52 @@
     }
   },
   "run": {
-    "at": "2026-12-02T17:38:10.842Z",
-    "mode": "republish",
-    "discovered": 0,
-    "eligible": 0,
+    "at": "2026-12-03T00:55:13.853Z",
+    "mode": "full",
+    "discovered": 242,
+    "eligible": 4,
     "processed": 0,
-    "skipped": 0,
-    "failed": 0,
+    "skipped": 238,
+    "failed": 4,
     "pruned": 0,
-    "errors": [],
+    "errors": [
+      {
+        "stage": "ingest",
+        "id": "desk",
+        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::qdg5j-1796253035951-dc6d80f26726\n",
+        "at": "2026-12-02T23:10:35.987Z"
+      },
+      {
+        "stage": "ingest",
+        "id": "diary-of-a-ceo",
+        "message": "timeout after 25000ms — feeds.megaphone.fm/thediaryofaceo",
+        "at": "2026-12-02T23:54:13.220Z"
+      },
+      {
+        "stage": "process",
+        "id": "ali-abdaal-9914ad104c6c",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-03T00:09:39.724Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-3c2138765944",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-03T00:26:02.482Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-67a37669dcc1",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-03T00:41:18.630Z"
+      },
+      {
+        "stage": "process",
+        "id": "ali-abdaal-25bc884cb5b7",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-03T00:55:13.809Z"
+      }
+    ],
     "estimatedCostUsd": 0
   },
   "lastRead": {
