@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T01:32:22.144Z",
+  "generatedAt": "2026-12-04T11:07:15.897Z",
   "today": "2026-12-04",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -3328,70 +3328,15 @@
     }
   },
   "run": {
-    "at": "2026-12-04T01:32:22.129Z",
-    "mode": "full",
-    "discovered": 278,
-    "eligible": 8,
+    "at": "2026-12-04T11:07:15.896Z",
+    "mode": "republish",
+    "discovered": 0,
+    "eligible": 0,
     "processed": 0,
-    "skipped": 271,
-    "failed": 7,
+    "skipped": 0,
+    "failed": 0,
     "pruned": 0,
-    "errors": [
-      {
-        "stage": "ingest",
-        "id": "desk",
-        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::9m2jh-1796340959313-d57535d84f79\n",
-        "at": "2026-12-03T23:35:59.345Z"
-      },
-      {
-        "stage": "ingest",
-        "id": "diary-of-a-ceo",
-        "message": "terminated (feeds.megaphone.fm/thediaryofaceo: ECONNRESET read ECONNRESET)",
-        "at": "2026-12-03T23:51:15.373Z"
-      },
-      {
-        "stage": "process",
-        "id": "dr-pal-619e1b3b2885",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-04T00:08:05.620Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-14fbde318301",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-04T00:25:27.560Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-af7b6b1d3414",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-04T00:53:34.984Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-cf41d200b3d0",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-04T00:53:43.841Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-e034c279b93b",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-04T01:10:44.664Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-c3da0ff60a0f",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-04T01:16:59.315Z"
-      },
-      {
-        "stage": "process",
-        "id": "luke-coutinho-78f1595ab13b",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-04T01:32:22.039Z"
-      }
-    ],
+    "errors": [],
     "estimatedCostUsd": 0
   },
   "lastRead": {
