@@ -39838,8 +39838,8 @@
       "processingVersion": "1.0.0",
       "promptVersion": "2026-09-14.a",
       "seenAt": "2026-11-12T23:52:07.148Z",
-      "updatedAt": "2026-12-03T00:55:13.809Z",
-      "reason": "yt-dlp failed: no stderr"
+      "updatedAt": "2026-12-04T22:46:38.770Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     "desk-313a71d125ff": {
       "status": "FAILED",
@@ -41517,8 +41517,8 @@
       "processingVersion": "1.0.0",
       "promptVersion": "2026-09-14.a",
       "seenAt": "2026-11-21T22:57:07.605Z",
-      "updatedAt": "2026-12-03T00:41:18.630Z",
-      "reason": "yt-dlp failed: no stderr"
+      "updatedAt": "2026-12-04T22:46:22.793Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     "ali-abdaal-fa79c23e46e1": {
       "status": "FAILED",
@@ -41721,8 +41721,8 @@
       "processingVersion": "1.0.0",
       "promptVersion": "2026-09-14.a",
       "seenAt": "2026-11-28T23:53:35.265Z",
-      "updatedAt": "2026-12-03T00:09:39.727Z",
-      "reason": "yt-dlp failed: no stderr"
+      "updatedAt": "2026-12-04T22:45:53.976Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     "gunjanshouts-3c2138765944": {
       "status": "FAILED",
@@ -41733,8 +41733,8 @@
       "processingVersion": "1.0.0",
       "promptVersion": "2026-09-14.a",
       "seenAt": "2026-11-29T00:09:25.619Z",
-      "updatedAt": "2026-12-03T00:26:02.482Z",
-      "reason": "yt-dlp failed: no stderr"
+      "updatedAt": "2026-12-04T22:46:08.089Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     "dr-pal-22c807bc82d1": {
       "status": "FAILED",
@@ -42865,6 +42865,18 @@
       "seenAt": "2026-12-04T01:16:59.346Z",
       "updatedAt": "2026-12-04T01:32:22.039Z",
       "reason": "yt-dlp failed: no stderr"
+    },
+    "diary-of-a-ceo-ace6dd1dac6c": {
+      "status": "FAILED",
+      "title": "AI Bubble: JPMorgan's Michael Cembalest on the Risk of a Market Crash",
+      "show": "The Diary Of A CEO",
+      "url": "",
+      "id": "diary-of-a-ceo-ace6dd1dac6c",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-04T22:45:21.752Z",
+      "updatedAt": "2026-12-04T22:45:41.071Z",
+      "reason": "no candidate ideas found in the transcript"
     }
   }
 }

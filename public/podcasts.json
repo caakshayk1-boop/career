@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T11:07:15.897Z",
-  "today": "2026-12-04",
+  "generatedAt": "2026-12-04T22:46:38.800Z",
+  "today": "2026-12-05",
   "retentionDays": 30,
   "retentionConfigured": 30,
   "trimmedForSize": 0,
@@ -98,14 +98,6 @@
       "episodeIds": [
         "diary-of-a-ceo-162a3ffe77cf",
         "desk-bb9b0d89fd5f"
-      ]
-    },
-    {
-      "date": "2026-11-05",
-      "label": "Thursday",
-      "episodeIds": [
-        "diary-of-a-ceo-fd3f80dbf0e1",
-        "desk-d4a3f5f60fce"
       ]
     }
   ],
@@ -2920,401 +2912,53 @@
       "rejectedCount": 0,
       "audio": null,
       "readSeconds": 77
-    },
-    {
-      "id": "diary-of-a-ceo-fd3f80dbf0e1",
-      "sourceId": "diary-of-a-ceo",
-      "show": "The Diary Of A CEO",
-      "title": "Iran War Expert: If This Escalation Continues, 2027 Will Be Devastating! | Prof Robert Pape",
-      "guest": "Prof Robert Pape",
-      "topics": [
-        "iran",
-        "war escalation",
-        "political violence",
-        "geopolitics"
-      ],
-      "summary": "In this episode, host dives deep with Professor Robert Pape, a leading political scientist on the mechanics of war escalation and violent populism. He explains why current U.S. strategies risk triggering a rapid, destabilizing conflict with Iran and outlines potential policy levers to avert a broader crisis. The conversation balances historical precedent with actionable frameworks for preventing geopolitical escalation traps.",
-      "url": "",
-      "type": "rss",
-      "image": "https://files.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/01M67JAEG5NP5PC8B5AFWV3SWF/pape_cover.jpg",
-      "publishedAt": "2026-11-05T06:00:00.000Z",
-      "date": "2026-11-05",
-      "durationSec": 5353,
-      "processedAt": "2026-11-06T00:08:48.586Z",
-      "status": "PUBLISHED",
-      "transcriptProvider": "published",
-      "timestamped": true,
-      "extractor": "ai",
-      "learnings": [
-        {
-          "rank": 1,
-          "headline": "U.S. escalation trap: bombing strengthens Iran",
-          "idea": "A powerful country like the U.S. striking a weaker opponent can achieve tactical gains yet spur the opponent’s strategic advantage, as Iran seized control of the Strait of Hormuz after U.S. strikes, securing 20% of global oil.",
-          "why": "Shows that military strikes can backfire strategically, turning a tactical success into a long‑term strategic loss, a counter‑intuitive risk for policymakers.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"An escalation trap, Stephen, is when a strong country like the United States and Israel attacks a weaker country and they have tactical success. The bombs hit targets, the bombs kill leaders, but the weaker country gains power. And in this case, that happened almost immediately as Iran gained heavy control of the Strait of Hormuz and with it, heavy control of 20% of the world's oil.\"",
-          "t": 936,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 2,
-          "headline": "Trump administration has 96‑hour strike plan",
-          "idea": "The administration has prepared detailed attack plans, evacuated embassy staff, and set a 96‑hour execution window for a potential strike against Iran, indicating immediate operational readiness.",
-          "why": "Reveals that a full‑scale military option is already pre‑planned and could be launched on short notice, dramatically raising the risk of rapid escalation.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"Step number one that's a costly step is to remove embassy personnel, the families of the embassy from the region. ... The second big thing that's happened is he has asked the military for a detailed set of attack plans. These detailed plans, we have the leaks of them. He has not just had the plans drawn up, but he's given the orders for CENTCOM that within a maximum 96 hours of his go code, they are to execute the plans.\"",
-          "t": 868,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 3,
-          "headline": "Three‑day bombing plan mirrors 1991 Iraq campaign",
-          "idea": "A Pentagon contingency outlines a rapid 72‑hour aerial campaign against Iran targeting missile sites, drone hubs, IRGC command centers and energy infrastructure, similar to the 1991 “Instant Thunder” operation.",
-          "why": "Provides a concrete, high‑intensity escalation scenario that could lock the region into war, offering a clear decision point for policymakers.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"The three‑day plan is a Pentagon military contingency for a rapid, high‑intensity aerial campaign against Iran if post‑election negotiations break down, presumably the midterm elections… designed to hit missile sites, drone launch hubs, IRGC command centers and energy infrastructure over 72 hours to force capitulation without triggering a prolonged ground war.\"",
-          "t": 1758,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 4,
-          "headline": "40 million support political violence for Trump",
-          "idea": "Over 40 million Americans back using the military or force to advance Trump’s agenda, while more than 60 million support force against him, indicating a massive domestic radicalization base.",
-          "why": "Quantifies domestic political violence potential, highlighting a parallel internal risk that could compound international crises.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"And today, we have over 40 million Americans who support political violence for Trump's goals. We have over 60 million Americans who support political violence against Trump's goals.\"",
-          "t": 3317,
-          "kind": "said",
-          "confidence": 0.92,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 5,
-          "headline": "Insurrection Act lets president deploy troops domestically",
-          "idea": "The Insurrection Act authorizes the president to use the U.S. military or National Guard against U.S. citizens during emergencies, a tool rarely invoked but legally available.",
-          "why": "Clarifies a legal mechanism that could be used to suppress domestic unrest, directly relevant to the violence numbers above.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"The Insurrection Act is where the president has emergency powers to use the U.S. military, or as I said, the National Guard or the reserves within the borders of the United States against the citizens of the United States.\"",
-          "t": 4177,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 6,
-          "headline": "UK ‘Be Ready’ campaign urges 3‑day emergency stockpile",
-          "idea": "Britain’s national emergency program now advises every household to store three days of food, water, batteries, radios and cash to survive cyber attacks, state aggression or infrastructure collapse.",
-          "why": "Shows a concrete, actionable civilian preparedness measure that reflects governmental expectations of large‑scale disruption.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"So the UK government has officially told households to prepare for national emergencies, launching the Be Ready campaign, which advises every family to stockpile at least three days worth of essential supplies to survive potential hostile state attacks, cyber warfare or major infrastructure collapse.\"",
-          "t": 3662,
-          "kind": "said",
-          "confidence": 0.93,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 7,
-          "headline": "International politics resembles roulette, not chess",
-          "idea": "Geopolitical escalation is like a gambler who doubles down after losses; each additional move raises risk rather than following a deterministic, strategic plan.",
-          "why": "Provides a reusable conceptual framework for why dominant powers often self‑destruct through successive escalations.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"A better analogy for international politics is roulettes. ... what happens is a lot of gamblers will suddenly dig in deeper. I'm going to double down ... If they win, and again, they're betting on red, they're hoping they're finally, their numbers finally come and do, they're going to make back the money they lost and even more money.\"",
-          "t": 1080,
-          "kind": "interpretation",
-          "confidence": 0.8,
-          "grounding": 0.83,
-          "repaired": false
-        },
-        {
-          "rank": 8,
-          "headline": "Three firebreaks could halt Iran escalation",
-          "idea": "A political plan proposes (1) lame‑duck Congress members publicly pledge no Iran escalation until the new Congress sits, (2) governors and mayors request a two‑month moratorium on federal armed agents in cities, and (3) mediator states demand all parties cease targeting civilians.",
-          "why": "Outlines specific, implementable steps that could prevent the cascade of conflict during the volatile post‑election period.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"So every member of Congress ... can say one thing, no escalation by the Trump administration in Iran until the new Congress is seated unless Iran strikes first... Step number two is ... a two‑month moratorium on all federally armed agents in their cities unless the governors and mayors call for it... Those three countries that have played this role as mediator should call on all of the countries to do one thing. Hands off civilians.\"",
-          "t": 4638,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 0.78,
-          "repaired": false
-        },
-        {
-          "rank": 9,
-          "headline": "Large‑scale cyber attacks could spark retaliatory war",
-          "idea": "Massive cyber strikes that cripple public infrastructure would generate public demand for payback, likely forcing European states to retaliate against the attacker and potentially igniting a broader war.",
-          "why": "Links cyber warfare to conventional conflict escalation, warning that digital attacks can have kinetic geopolitical consequences.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"The real set of cyber attacks are are much, much more costly on the publics... those publics are going to demand payback... that's when you actually have Europe retaliating against Moscow.\"",
-          "t": 4466,
-          "kind": "said",
-          "confidence": 0.88,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 10,
-          "headline": "Proxy wars differ from World War III",
-          "idea": "Current conflicts involve states fighting through proxies, not direct attacks on each other’s homelands; World War III would require direct homeland-to‑homeland military engagement.",
-          "why": "Clarifies the true scale of escalation risk, preventing overstated alarms and guiding appropriate policy responses.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"What World War III means is when the world's largest powers attack each other's homelands and their militaries kill each other, directly engage each other. That is not the situation today.\"",
-          "t": 4517,
-          "kind": "said",
-          "confidence": 0.85,
-          "grounding": 1,
-          "repaired": false
-        }
-      ],
-      "rejectedCount": 0,
-      "audio": null,
-      "readSeconds": 164
-    },
-    {
-      "id": "desk-d4a3f5f60fce",
-      "sourceId": "desk",
-      "show": "Zerodha Varsity",
-      "title": "Should You Create an HUF? Everything You Need to Know?",
-      "guest": "",
-      "topics": [
-        "huf",
-        "tax planning",
-        "capital gains",
-        "inheritance"
-      ],
-      "summary": "In this episode the hosts break down the mechanics and tax advantages of forming a Hindu Undivided Family (HUF) in India. They explain how an HUF can be used to split gifts, claim multiple long‑term capital‑gains exemptions, and lower taxable income from rentals and interest. The discussion also covers practical limits, such as the inability to receive salary, and recent legal changes allowing women to act as Karta. Listeners get a clear picture of when an HUF makes sense and the compliance steps involved.",
-      "url": "https://www.youtube.com/watch?v=ykrxgCfcMt4",
-      "type": "youtube",
-      "image": "",
-      "publishedAt": "2026-10-16T00:00:00.000Z",
-      "date": "2026-11-05",
-      "durationSec": 1099,
-      "processedAt": "2026-11-05T02:13:28.612Z",
-      "status": "PUBLISHED",
-      "transcriptProvider": "yt-dlp-captions",
-      "timestamped": true,
-      "extractor": "ai",
-      "learnings": [
-        {
-          "rank": 1,
-          "headline": "Split non‑relative gifts across HUF and spouses to stay tax‑free",
-          "idea": "A gift from a non‑relative exceeding ₹50,000 per person is fully taxable, but allocating ₹1.5 Lakh equally to the husband, wife, and their HUF keeps each portion under the ₹50,000 exemption, avoiding tax.",
-          "why": "Most listeners assume the ₹50k exemption applies per family, not per tax entity; using an HUF multiplies the exemption, saving tax on large gifts.",
-          "action": "When receiving a large gift from a non‑relative, allocate equal amounts to each spouse and the HUF to keep each share under ₹50,000.",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"If that 1.5 lakh is spread evenly across three tax entities 50,000 to Mr. Kapoor, 50,000 to Mrs. Kapoor and 50,000 to the Kapoor HUF, no one crosses the 50,000 limit.\"",
-          "t": 555,
-          "kind": "said",
-          "confidence": 0.93,
-          "grounding": 0.83,
-          "repaired": true
-        },
-        {
-          "rank": 2,
-          "headline": "Add an HUF to claim the 1.25 Lakh LTCG exemption three times",
-          "idea": "Creating an HUF adds a third PAN, allowing the ₹1.25 Lakh long‑term capital‑gains exemption to be claimed three times instead of two, effectively eliminating tax on the entire LTCG if split equally.",
-          "why": "Listeners often miss that LTCG exemption is per PAN; an HUF provides an extra exemption slot, dramatically lowering tax on capital gains.",
-          "action": "If you have significant long‑term capital gains, set up an HUF and allocate gains equally to utilize three exemptions.",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"by introducing the HUF as a third player, the family successfully claims the 1.25 lakh tax‑free exemption three [music] times instead of two\"",
-          "t": 289,
-          "kind": "said",
-          "confidence": 0.92,
-          "grounding": 0.87,
-          "repaired": true
-        },
-        {
-          "rank": 3,
-          "headline": "Shift rental income to an HUF to lower spouses' taxable income",
-          "idea": "Rental income transferred to an HUF is taxed only at the HUF level, reducing each spouse’s individual taxable income and potentially keeping the family below the new‑regime threshold.",
-          "why": "Tax planning often overlooks moving passive income into an HUF, which can keep high‑earning spouses under the taxable slab limit.",
-          "action": "Open an HUF account and route rental receipts to it, then allocate expenses and profits within the HUF.",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"Now if we combine both of their tax liability that is quite an amount that both of them are paying. Now let's assume they have an HUF and whatever rental income they are earning all that goes to the HUF.\"",
-          "t": 97,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 0.67,
-          "repaired": true
-        },
-        {
-          "rank": 4,
-          "headline": "Partitioning HUF assets avoids capital‑gains tax",
-          "idea": "When a HUF is partitioned, asset distribution is not treated as a sale, so no capital‑gains tax arises, provided the partition is formally recognized by the tax department.",
-          "why": "Many think splitting HUF assets triggers tax; knowing the partition exemption enables tax‑free wealth transfer to heirs.",
-          "action": "If planning an inter‑generational transfer, file a formal partition with the tax office to move assets without CGT.",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"On the positive side, when assets are distributed among members as a part of a valid partition, it is not treated as a sale or transfer. So there is generally no capital gain tax on the distribution.\"",
-          "t": 1032,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 0.59,
-          "repaired": true
-        },
-        {
-          "rank": 5,
-          "headline": "Interest earned in an HUF enjoys a separate ₹4 Lakh exemption",
-          "idea": "Interest from fixed‑deposit or debt instruments held in an HUF is counted against a distinct ₹4 Lakh basic exemption, making the first ₹4 Lakh of interest tax‑free.",
-          "why": "High‑income families can shelter additional interest income tax‑free by shifting debt investments to an HUF, a tactic often missed.",
-          "action": "Transfer existing fixed‑deposit holdings to the HUF’s PAN to utilize the extra ₹4 Lakh interest exemption.",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"the first four lakhs of interest the family makes every year falls into the 0% tax bracket. You keep the exact same safe investments, but by holding them under the HUF PAN card, the money grows completely tax‑free.\"",
-          "t": 473,
-          "kind": "interpretation",
-          "confidence": 0.6,
-          "grounding": 0.54,
-          "repaired": true
-        },
-        {
-          "rank": 6,
-          "headline": "HUF cannot receive salary; only gifts, inheritance, or ancestral property are allowed",
-          "idea": "Money can flow into an HUF only via tax‑free gifts, wills, or ancestral assets; salary cannot be transferred, so income‑generation must rely on other sources.",
-          "why": "A common misconception is that salaries can be diverted to an HUF for tax benefit; clarifying the allowed inflows prevents illegal structuring.",
-          "action": "Plan HUF funding through intra‑family gifts or inheritance rather than trying to route salary.",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"You directly cannot transfer your salary to the HUF. So how does money move into an HUF account? An HUF can receive gifts from its members without paying any tax.\"",
-          "t": 791,
-          "kind": "said",
-          "confidence": 0.87,
-          "grounding": 0.75,
-          "repaired": true
-        },
-        {
-          "rank": 7,
-          "headline": "HUFs can take loans and lend to members, but must document interest",
-          "idea": "HUFs can obtain various loans (home, business, gold, etc.) and can lend to members, provided the loan is properly documented and carries a reasonable interest rate; interest earned is taxable in the HUF.",
-          "why": "Listeners may think HUFs cannot borrow; knowing they can lever up expands financing options for family ventures.",
-          "action": "If the HUF needs capital, apply for a loan in the HUF’s name and draft a formal loan agreement when lending to members.",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"Hindu undivided family can take a loan ... can take loans from outside third parties? yes\"",
-          "t": 932,
-          "kind": "said",
-          "confidence": 0.86,
-          "grounding": 0.7,
-          "repaired": true
-        },
-        {
-          "rank": 8,
-          "headline": "Female members can serve as HUF Karta after 2015 ruling",
-          "idea": "A Delhi High Court ruling in December 2015 allows a daughter, as a co‑partner, to become the Karta of a HUF, though a wife still cannot.",
-          "why": "This updates the traditional view that only males can be Karta, opening leadership roles to daughters in modern families.",
-          "action": "If your family has an eligible daughter, consider appointing her as Karta to comply with the 2015 precedent.",
-          "detail": "",
-          "passage": "",
-          "evidence": "\"But in December 2015, Delhi High Court in Mrs. Sugjata Sharma versus Manu Gupta pronounced a female can also be the karta of an huf.\"",
-          "t": 770,
-          "kind": "said",
-          "confidence": 0.84,
-          "grounding": 0.93,
-          "repaired": true
-        }
-      ],
-      "rejectedCount": 0,
-      "audio": null,
-      "readSeconds": 193
     }
   ],
   "pending": [
     {
-      "id": "dr-pal-619e1b3b2885",
-      "title": "Why Are Teens Posting Revealing Content for Social Media Likes?",
-      "show": "Gut Feeling with Dr Pal",
-      "url": "https://www.youtube.com/watch?v=-87bbFxvWII",
+      "id": "diary-of-a-ceo-ace6dd1dac6c",
+      "title": "AI Bubble: JPMorgan's Michael Cembalest on the Risk of a Market Crash",
+      "show": "The Diary Of A CEO",
+      "url": "",
       "takeaways": [],
       "date": "2026-12-03",
-      "reason": "yt-dlp failed: no stderr"
+      "reason": "no candidate ideas found in the transcript"
     },
     {
-      "id": "luke-coutinho-14fbde318301",
-      "title": "From Pregnancy to Childhood: What Supports Brain Development?",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=o3ZKyOOVRYY",
+      "id": "ali-abdaal-9914ad104c6c",
+      "title": "If I Wanted to Make $10k/Month in 2027, I'd Do This",
+      "show": "Deep Dive with Ali Abdaal",
+      "url": "https://www.youtube.com/watch?v=8Be_s4TRj8s",
       "takeaways": [],
-      "date": "2026-12-03",
+      "date": "2026-11-29",
       "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "luke-coutinho-af7b6b1d3414",
-      "title": "You Have Built Your Net Worth. But Have You Built Your Self-Worth?",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=_Y0Uj6ACPFQ",
-      "takeaways": [],
-      "date": "2026-12-03",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "luke-coutinho-cf41d200b3d0",
-      "title": "हर भारतीय रसोई में है पाचन का यह साथी!",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=0ZESWlA_4qI",
-      "takeaways": [],
-      "date": "2026-12-03",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "luke-coutinho-e034c279b93b",
-      "title": "Take Back Your Power",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=6m2XiErTpk8",
-      "takeaways": [],
-      "date": "2026-12-03",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "gunjanshouts-c3da0ff60a0f",
-      "title": "The Japanese Technique That Teaches You to Protect Your Peace",
+      "id": "gunjanshouts-3c2138765944",
+      "title": "Activate Your Gut For Peak Performance! | Dr. Sajeev Nair with GunjanShouts",
       "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=JKcpH_9XKbs",
+      "url": "https://www.youtube.com/watch?v=8nhymtHS11c",
       "takeaways": [],
-      "date": "2026-12-03",
-      "reason": "yt-dlp failed: no stderr"
+      "date": "2026-11-28",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "luke-coutinho-78f1595ab13b",
-      "title": "Eat Radish (Mooli) This Way – Benefits for Liver, Gut, Heart & Skin",
-      "show": "Luke Coutinho",
-      "url": "https://www.youtube.com/watch?v=XJddlrvwkS0",
+      "id": "gunjanshouts-67a37669dcc1",
+      "title": "Why Some Women Are Always Happy, Confident & Magnetic | GunjanShouts | Ritu Agarwal",
+      "show": "GunjanShouts",
+      "url": "https://www.youtube.com/watch?v=rvdMggMmtCI",
       "takeaways": [],
-      "date": "2026-12-02",
-      "reason": "yt-dlp failed: no stderr"
+      "date": "2026-11-21",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "ali-abdaal-25bc884cb5b7",
+      "title": "How to Get Rich (My Talk at a Business School)",
+      "show": "Deep Dive with Ali Abdaal",
+      "url": "https://www.youtube.com/watch?v=G2tBWRHif6Q",
+      "takeaways": [],
+      "date": "2026-11-13",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     }
   ],
   "generator": {
@@ -3324,19 +2968,56 @@
     "ai": "groq:openai/gpt-oss-120b",
     "tts": "none",
     "episodes": {
-      "ai": 18
+      "ai": 16
     }
   },
   "run": {
-    "at": "2026-12-04T11:07:15.896Z",
-    "mode": "republish",
-    "discovered": 0,
-    "eligible": 0,
+    "at": "2026-12-04T22:46:38.792Z",
+    "mode": "full",
+    "discovered": 1158,
+    "eligible": 5,
     "processed": 0,
-    "skipped": 0,
-    "failed": 0,
+    "skipped": 1153,
+    "failed": 5,
     "pruned": 0,
-    "errors": [],
+    "errors": [
+      {
+        "stage": "ingest",
+        "id": "desk",
+        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nfra1::trbvd-1796424319894-e105a41ab299\n",
+        "at": "2026-12-04T22:45:20.027Z"
+      },
+      {
+        "stage": "process",
+        "id": "diary-of-a-ceo-ace6dd1dac6c",
+        "message": "no candidate ideas found in the transcript",
+        "at": "2026-12-04T22:45:41.071Z"
+      },
+      {
+        "stage": "process",
+        "id": "ali-abdaal-9914ad104c6c",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-04T22:45:53.976Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-3c2138765944",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-04T22:46:08.089Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-67a37669dcc1",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-04T22:46:22.793Z"
+      },
+      {
+        "stage": "process",
+        "id": "ali-abdaal-25bc884cb5b7",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-04T22:46:38.770Z"
+      }
+    ],
     "estimatedCostUsd": 0
   },
   "lastRead": {
