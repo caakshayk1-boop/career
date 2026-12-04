@@ -42769,6 +42769,102 @@
       "seenAt": "2026-12-02T01:19:45.113Z",
       "updatedAt": "2026-12-02T01:28:18.215Z",
       "reason": "yt-dlp failed: no stderr"
+    },
+    "dr-pal-619e1b3b2885": {
+      "status": "FAILED",
+      "title": "Why Are Teens Posting Revealing Content for Social Media Likes?",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=-87bbFxvWII",
+      "id": "dr-pal-619e1b3b2885",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-03T23:51:15.475Z",
+      "updatedAt": "2026-12-04T00:08:05.623Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "luke-coutinho-14fbde318301": {
+      "status": "FAILED",
+      "title": "From Pregnancy to Childhood: What Supports Brain Development?",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=o3ZKyOOVRYY",
+      "id": "luke-coutinho-14fbde318301",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-04T00:08:05.711Z",
+      "updatedAt": "2026-12-04T00:25:27.563Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    "dr-pal-7465936246c0": {
+      "status": "SKIPPED",
+      "title": "5 Fruits Diabetes Patients Should Avoid",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=TP1PBCdvybE",
+      "id": "dr-pal-7465936246c0",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-04T00:25:27.595Z",
+      "updatedAt": "2026-12-04T00:25:36.749Z",
+      "reason": "transcript unusable: transcript is only 720 characters"
+    },
+    "luke-coutinho-af7b6b1d3414": {
+      "status": "FAILED",
+      "title": "You Have Built Your Net Worth. But Have You Built Your Self-Worth?",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=_Y0Uj6ACPFQ",
+      "id": "luke-coutinho-af7b6b1d3414",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-04T00:25:36.749Z",
+      "updatedAt": "2026-12-04T00:53:34.984Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "luke-coutinho-cf41d200b3d0": {
+      "status": "FAILED",
+      "title": "हर भारतीय रसोई में है पाचन का यह साथी!",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=0ZESWlA_4qI",
+      "id": "luke-coutinho-cf41d200b3d0",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-04T00:53:35.122Z",
+      "updatedAt": "2026-12-04T00:53:43.841Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    "luke-coutinho-e034c279b93b": {
+      "status": "FAILED",
+      "title": "Take Back Your Power",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=6m2XiErTpk8",
+      "id": "luke-coutinho-e034c279b93b",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-04T00:53:43.855Z",
+      "updatedAt": "2026-12-04T01:10:44.664Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "gunjanshouts-c3da0ff60a0f": {
+      "status": "FAILED",
+      "title": "The Japanese Technique That Teaches You to Protect Your Peace",
+      "show": "GunjanShouts",
+      "url": "https://www.youtube.com/watch?v=JKcpH_9XKbs",
+      "id": "gunjanshouts-c3da0ff60a0f",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-04T01:10:44.688Z",
+      "updatedAt": "2026-12-04T01:16:59.315Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "luke-coutinho-78f1595ab13b": {
+      "status": "FAILED",
+      "title": "Eat Radish (Mooli) This Way – Benefits for Liver, Gut, Heart & Skin",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=XJddlrvwkS0",
+      "id": "luke-coutinho-78f1595ab13b",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-04T01:16:59.346Z",
+      "updatedAt": "2026-12-04T01:32:22.039Z",
+      "reason": "yt-dlp failed: no stderr"
     }
   }
 }

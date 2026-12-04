@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T21:37:39.340Z",
+  "generatedAt": "2026-12-04T01:32:22.144Z",
   "today": "2026-12-04",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -3254,39 +3254,66 @@
   ],
   "pending": [
     {
-      "id": "ali-abdaal-9914ad104c6c",
-      "title": "If I Wanted to Make $10k/Month in 2027, I'd Do This",
-      "show": "Deep Dive with Ali Abdaal",
-      "url": "https://www.youtube.com/watch?v=8Be_s4TRj8s",
+      "id": "dr-pal-619e1b3b2885",
+      "title": "Why Are Teens Posting Revealing Content for Social Media Likes?",
+      "show": "Gut Feeling with Dr Pal",
+      "url": "https://www.youtube.com/watch?v=-87bbFxvWII",
       "takeaways": [],
-      "date": "2026-11-29",
+      "date": "2026-12-03",
       "reason": "yt-dlp failed: no stderr"
     },
     {
-      "id": "gunjanshouts-3c2138765944",
-      "title": "Activate Your Gut For Peak Performance! | Dr. Sajeev Nair with GunjanShouts",
+      "id": "luke-coutinho-14fbde318301",
+      "title": "From Pregnancy to Childhood: What Supports Brain Development?",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=o3ZKyOOVRYY",
+      "takeaways": [],
+      "date": "2026-12-03",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "luke-coutinho-af7b6b1d3414",
+      "title": "You Have Built Your Net Worth. But Have You Built Your Self-Worth?",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=_Y0Uj6ACPFQ",
+      "takeaways": [],
+      "date": "2026-12-03",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "luke-coutinho-cf41d200b3d0",
+      "title": "हर भारतीय रसोई में है पाचन का यह साथी!",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=0ZESWlA_4qI",
+      "takeaways": [],
+      "date": "2026-12-03",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "luke-coutinho-e034c279b93b",
+      "title": "Take Back Your Power",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=6m2XiErTpk8",
+      "takeaways": [],
+      "date": "2026-12-03",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "gunjanshouts-c3da0ff60a0f",
+      "title": "The Japanese Technique That Teaches You to Protect Your Peace",
       "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=8nhymtHS11c",
+      "url": "https://www.youtube.com/watch?v=JKcpH_9XKbs",
       "takeaways": [],
-      "date": "2026-11-28",
+      "date": "2026-12-03",
       "reason": "yt-dlp failed: no stderr"
     },
     {
-      "id": "gunjanshouts-67a37669dcc1",
-      "title": "Why Some Women Are Always Happy, Confident & Magnetic | GunjanShouts | Ritu Agarwal",
-      "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=rvdMggMmtCI",
+      "id": "luke-coutinho-78f1595ab13b",
+      "title": "Eat Radish (Mooli) This Way – Benefits for Liver, Gut, Heart & Skin",
+      "show": "Luke Coutinho",
+      "url": "https://www.youtube.com/watch?v=XJddlrvwkS0",
       "takeaways": [],
-      "date": "2026-11-21",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "ali-abdaal-25bc884cb5b7",
-      "title": "How to Get Rich (My Talk at a Business School)",
-      "show": "Deep Dive with Ali Abdaal",
-      "url": "https://www.youtube.com/watch?v=G2tBWRHif6Q",
-      "takeaways": [],
-      "date": "2026-11-13",
+      "date": "2026-12-02",
       "reason": "yt-dlp failed: no stderr"
     }
   ],
@@ -3301,15 +3328,70 @@
     }
   },
   "run": {
-    "at": "2026-12-03T21:37:39.338Z",
-    "mode": "republish",
-    "discovered": 0,
-    "eligible": 0,
+    "at": "2026-12-04T01:32:22.129Z",
+    "mode": "full",
+    "discovered": 278,
+    "eligible": 8,
     "processed": 0,
-    "skipped": 0,
-    "failed": 0,
+    "skipped": 271,
+    "failed": 7,
     "pruned": 0,
-    "errors": [],
+    "errors": [
+      {
+        "stage": "ingest",
+        "id": "desk",
+        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::9m2jh-1796340959313-d57535d84f79\n",
+        "at": "2026-12-03T23:35:59.345Z"
+      },
+      {
+        "stage": "ingest",
+        "id": "diary-of-a-ceo",
+        "message": "terminated (feeds.megaphone.fm/thediaryofaceo: ECONNRESET read ECONNRESET)",
+        "at": "2026-12-03T23:51:15.373Z"
+      },
+      {
+        "stage": "process",
+        "id": "dr-pal-619e1b3b2885",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-04T00:08:05.620Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-14fbde318301",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-04T00:25:27.560Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-af7b6b1d3414",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-04T00:53:34.984Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-cf41d200b3d0",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-04T00:53:43.841Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-e034c279b93b",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-04T01:10:44.664Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-c3da0ff60a0f",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-04T01:16:59.315Z"
+      },
+      {
+        "stage": "process",
+        "id": "luke-coutinho-78f1595ab13b",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-04T01:32:22.039Z"
+      }
+    ],
     "estimatedCostUsd": 0
   },
   "lastRead": {
