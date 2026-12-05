@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T22:46:38.800Z",
+  "generatedAt": "2026-12-05T03:41:44.523Z",
   "today": "2026-12-05",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -2972,52 +2972,15 @@
     }
   },
   "run": {
-    "at": "2026-12-04T22:46:38.792Z",
-    "mode": "full",
-    "discovered": 1158,
-    "eligible": 5,
+    "at": "2026-12-05T03:41:44.522Z",
+    "mode": "republish",
+    "discovered": 0,
+    "eligible": 0,
     "processed": 0,
-    "skipped": 1153,
-    "failed": 5,
+    "skipped": 0,
+    "failed": 0,
     "pruned": 0,
-    "errors": [
-      {
-        "stage": "ingest",
-        "id": "desk",
-        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nfra1::trbvd-1796424319894-e105a41ab299\n",
-        "at": "2026-12-04T22:45:20.027Z"
-      },
-      {
-        "stage": "process",
-        "id": "diary-of-a-ceo-ace6dd1dac6c",
-        "message": "no candidate ideas found in the transcript",
-        "at": "2026-12-04T22:45:41.071Z"
-      },
-      {
-        "stage": "process",
-        "id": "ali-abdaal-9914ad104c6c",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-04T22:45:53.976Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-3c2138765944",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-04T22:46:08.089Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-67a37669dcc1",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-04T22:46:22.793Z"
-      },
-      {
-        "stage": "process",
-        "id": "ali-abdaal-25bc884cb5b7",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-04T22:46:38.770Z"
-      }
-    ],
+    "errors": [],
     "estimatedCostUsd": 0
   },
   "lastRead": {
