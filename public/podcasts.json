@@ -1,11 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T10:24:10.529Z",
-  "today": "2026-12-06",
+  "generatedAt": "2026-12-06T22:55:08.372Z",
+  "today": "2026-12-07",
   "retentionDays": 30,
   "retentionConfigured": 30,
   "trimmedForSize": 0,
   "days": [
+    {
+      "date": "2026-12-07",
+      "label": "Today",
+      "episodeIds": [
+        "desk-adf1874fa91a",
+        "desk-b2ebb323bf5b",
+        "desk-7bf779197c26"
+      ]
+    },
     {
       "date": "2026-12-03",
       "label": "Thursday",
@@ -115,6 +124,335 @@
     }
   ],
   "episodes": [
+    {
+      "id": "desk-adf1874fa91a",
+      "sourceId": "desk",
+      "show": "Ankur Warikoo",
+      "title": "Play Along With 5 Choices. Which Would You Change Once You Knew the Price?",
+      "guest": "Ankur Warikoo",
+      "topics": [
+        "budgeting",
+        "consumer choice",
+        "price psychology"
+      ],
+      "summary": "In this episode Ankur Warikoo walks through a practical decision‑making framework for big purchases, showing how to start with your ideal option and then trim features to fit your budget. He highlights the hidden costs of choosing based solely on desire and demonstrates ways to blend luxury and affordability in everyday choices. The discussion offers concrete strategies that listeners can apply to tech, travel, and home buying decisions.",
+      "url": "https://www.youtube.com/watch?v=yAzdBz42vdk",
+      "type": "youtube",
+      "image": "",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "date": "2026-12-07",
+      "durationSec": 1041,
+      "processedAt": "2026-12-06T22:49:12.078Z",
+      "status": "PUBLISHED",
+      "transcriptProvider": "yt-dlp-captions",
+      "timestamped": true,
+      "extractor": "ai",
+      "learnings": [
+        {
+          "rank": 1,
+          "headline": "Mid‑range phone often best value",
+          "idea": "Choosing a mid‑range phone gives the optimal balance of features and cost, since the high‑end model adds only marginal benefits.",
+          "why": "Most consumers overpay for flagship specs they rarely use; the mid‑tier delivers comparable daily experience at a fraction of the price.",
+          "action": "When buying a new phone, compare the top mid‑range model’s specs to the flagship and choose the former if differences are minor.",
+          "detail": "",
+          "passage": "",
+          "evidence": "Now notice I didn’t buy the cheapest phone because I like the middle‑of‑the‑road phone better.",
+          "t": 232,
+          "kind": "interpretation",
+          "confidence": 0.85,
+          "grounding": 0.91,
+          "repaired": true
+        },
+        {
+          "rank": 2,
+          "headline": "Price‑blind desire can waste money",
+          "idea": "If you first pick a product based on desire, you’ll later discover a lower‑priced alternative that satisfies you just as well, saving a large amount.",
+          "why": "Consumers often let wish‑lists dictate spending, overlooking cheaper options that meet functional needs, leading to unnecessary expense.",
+          "action": "Before finalizing a purchase, list the core features you need and then search for the cheapest device that meets them.",
+          "detail": "",
+          "passage": "",
+          "evidence": "I choose a phone that I can enjoy every day. This should not come to my mind that I bought a phone worth Rs 3 lakh",
+          "t": 225,
+          "kind": "interpretation",
+          "confidence": 0.8,
+          "grounding": 0.91,
+          "repaired": true
+        },
+        {
+          "rank": 3,
+          "headline": "Iterative budgeting for big buys",
+          "idea": "Start with the highest‑end option you’d like, then trim features or choose cheaper alternatives step‑by‑step until you hit your budget.",
+          "why": "This avoids the trap of selecting the cheapest outright, which may sacrifice key benefits, while still keeping spending under control.",
+          "action": "Create a list of desired attributes for a major purchase, rank them by importance, and iteratively remove the lowest‑priority items until the price fits your budget.",
+          "detail": "",
+          "passage": "",
+          "evidence": "I chose an SUV but finally I saved around ₹3,75,000 by going automatic.",
+          "t": 961,
+          "kind": "recommendation",
+          "confidence": 0.75,
+          "grounding": 1,
+          "repaired": true
+        },
+        {
+          "rank": 4,
+          "headline": "Blend budget and luxury travel stays",
+          "idea": "Split a trip’s accommodation between affordable and premium options to experience luxury without overspending.",
+          "why": "Travelers get the best of both worlds—comfort and cost efficiency—while still enjoying a high‑end experience for part of the stay.",
+          "action": "Plan a multi‑night trip by booking the first and last nights at a budget hotel and the middle nights at a higher‑end property.",
+          "detail": "",
+          "passage": "",
+          "evidence": "We came there for four nights. What if we stay in that comfortable accommodation for the first two nights and the remaining two nights we stay in this luxury resort.",
+          "t": 701,
+          "kind": "recommendation",
+          "confidence": 0.7,
+          "grounding": 1,
+          "repaired": true
+        },
+        {
+          "rank": 5,
+          "headline": "Small price gaps can justify major upgrades",
+          "idea": "An extra ₹18,000 cost can be justified when it delivers a substantial design improvement, like a larger table with cable management.",
+          "why": "Understanding the specific value added by a modest price increase helps rationalize spending and avoid arbitrary price objections.",
+          "action": "When evaluating a pricier option, quantify the tangible benefit (e.g., added space, functionality) to decide if the extra cost is worthwhile.",
+          "detail": "",
+          "passage": "",
+          "evidence": "The difference is ₹18000 and the entire difference is due to the table.",
+          "t": 419,
+          "kind": "interpretation",
+          "confidence": 0.65,
+          "grounding": 1,
+          "repaired": true
+        }
+      ],
+      "rejectedCount": 0,
+      "audio": null,
+      "readSeconds": 110
+    },
+    {
+      "id": "desk-b2ebb323bf5b",
+      "sourceId": "desk",
+      "show": "Zero1 by Zerodha",
+      "title": "How to Invest for the Next 10 Years?",
+      "guest": "",
+      "topics": [
+        "investing",
+        "index funds",
+        "long-term",
+        "mutual funds"
+      ],
+      "summary": "In this episode, the hosts break down a practical approach to investing over the next decade, emphasizing the importance of low‑cost index funds and the pitfalls of survivorship bias. They outline a core‑satellite strategy, discuss the impact of fees, and illustrate how compounding can dramatically grow wealth over long horizons.",
+      "url": "https://www.youtube.com/watch?v=_LKImUF17os",
+      "type": "youtube",
+      "image": "",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "date": "2026-12-07",
+      "durationSec": 828,
+      "processedAt": "2026-12-06T22:50:51.256Z",
+      "status": "PUBLISHED",
+      "transcriptProvider": "yt-dlp-captions",
+      "timestamped": true,
+      "extractor": "ai",
+      "learnings": [
+        {
+          "rank": 1,
+          "headline": "Survivorship Bias Misleads Stock Picking",
+          "idea": "Focusing on currently successful stocks ignores the many companies that failed, leading beginners to chase small‑cap or falling stocks; index funds naturally avoid this bias.",
+          "why": "It reveals why many stock‑picking strategies overestimate success rates, prompting investors to prefer diversified index exposure.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[3:53] This is an incorrect way of thinking.\n[3:57] There is a survivorship bias here.\n[3:59] Basically, the stocks you're looking at\n[4:01] today were one of the 10 stocks that\n[4:03] survived.\n[4:08] What you are not looking at the\n[4:10] thousands of companies that actually\n[4:12] died went to zero.",
+          "t": 233,
+          "kind": "said",
+          "confidence": 0.9,
+          "grounding": 0.63,
+          "repaired": false
+        },
+        {
+          "rank": 2,
+          "headline": "Core‑Satellite Investment Structure",
+          "idea": "Invest most money in a low‑cost index fund (core) and allocate a small portion to thematic or small‑cap funds (satellites) to seek alpha without increasing risk.",
+          "why": "Provides a clear, actionable framework that balances safety with growth opportunities, letting investors capture market returns while still experimenting.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[6:14] So since an index is stable,\n[6:17] we will put primarily all or most of our\n[6:20] money in that. We call this the core.\n[6:23] Then for all you junkies out there who\n[6:24] want to try something crazy, you might\n[6:26] want to try try a thematic fund, you\n[6:28] might want to try let's say a small cap\n[6:31] company, etc. We can have smaller\n[6:33] allocations into these satellites\n[6:35] which are revolving around the core.",
+          "t": 374,
+          "kind": "interpretation",
+          "confidence": 0.6,
+          "grounding": 0.5,
+          "repaired": true
+        },
+        {
+          "rank": 3,
+          "headline": "Long‑Term 12% CAGR Equals 2,490% Over 26 Years",
+          "idea": "A 12% annual return on the Nifty index compounds to a 2,490% total return over 26 years, illustrating the power of compounding over time.",
+          "why": "Shows quantitatively why modest, consistent market returns vastly outperform chasing high‑risk bets, reinforcing a passive approach.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[5:53] 10%, 11%, 12% CAGR over long\n[5:57] periods of time it compounds to a\n[5:58] massive massive number\n[6:02] and you do not need this 20-30% from a\n[6:05] stock that you think can double.\n[6:08] It just adds risk.",
+          "t": 353,
+          "kind": "interpretation",
+          "confidence": 0.88,
+          "grounding": 0.57,
+          "repaired": false
+        },
+        {
+          "rank": 4,
+          "headline": "Direct vs Regular Mutual Fund Fees",
+          "idea": "Choosing a direct mutual fund eliminates advisor commissions, reducing costs to only the AMC fee; this is especially important for long‑term investors.",
+          "why": "Lower fees compound into significantly higher net returns over decades, making fee choice a critical lever for investors.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[8:0] Regular means you'll be paying a\n[8:02] commission because usually there'll be\n[8:03] an advisor on board helping you out and\n[8:06] in direct mode that commission is not\n[8:08] You'll simply be paying the fees to the\n[8:10] AMC, the asset management company\n[8:13] directly.",
+          "t": 480,
+          "kind": "said",
+          "confidence": 0.86,
+          "grounding": 0.61,
+          "repaired": false
+        }
+      ],
+      "rejectedCount": 1,
+      "audio": null,
+      "readSeconds": 66
+    },
+    {
+      "id": "desk-7bf779197c26",
+      "sourceId": "desk",
+      "show": "Abhijit Chavda",
+      "title": "#AskAbhijit: Raise Your Standards, Episode 3. Your problems, live, one at a time. Free tool below.",
+      "guest": "Abhijit Chavda",
+      "topics": [
+        "standards",
+        "feedback",
+        "productivity",
+        "mentorship"
+      ],
+      "summary": "In this episode Abhijit walks through practical ways to raise personal and professional standards, from building a side‑by‑side quality rubric to using a tuner‑style checklist for feedback. He stresses that high standards should make you stricter with yourself while remaining compassionate toward others, and offers a focused approach to applying those standards in a few key areas. Listeners gain concrete methods they can start using immediately to improve their work and decision‑making.",
+      "url": "https://www.youtube.com/watch?v=co1MYsGOXG8",
+      "type": "youtube",
+      "image": "",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "date": "2026-12-07",
+      "durationSec": 9551,
+      "processedAt": "2026-12-06T22:54:59.981Z",
+      "status": "PUBLISHED",
+      "transcriptProvider": "yt-dlp-captions",
+      "timestamped": true,
+      "extractor": "ai",
+      "learnings": [
+        {
+          "rank": 1,
+          "headline": "Side‑by‑side comparison builds a quality rubric",
+          "idea": "Pair a high‑quality example with an average one, write down the concrete differences, and use that list as a reusable standard for evaluating your own work.",
+          "why": "It gives a concrete, repeatable method for sharpening perception of excellence, turning vague standards into measurable criteria.",
+          "action": "Select two similar pieces—one you admire, one merely competent—and list three to five concrete differences to guide your next project.",
+          "detail": "",
+          "passage": "",
+          "evidence": "[19:18] Okay? You take that specimen of work and you put it beside another specimen which is nearly average or competent in the same domain.",
+          "t": 1158,
+          "kind": "said",
+          "confidence": 0.95,
+          "grounding": 0.91,
+          "repaired": false
+        },
+        {
+          "rank": 2,
+          "headline": "High standards mean harsher on self, gentler on others",
+          "idea": "Having high personal standards does not justify contempt for people with lower standards; a true standard makes you stricter with yourself and more compassionate toward others.",
+          "why": "It corrects the common belief that excellence entitles superiority, offering a moral framework that sustains collaboration and personal growth.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "\"When you have high standards… if you feel contempt towards that person you have made a fundamental perceptual error… a real standard is something that makes you harder on yourself and gentler on others.\"",
+          "t": 2284,
+          "kind": "interpretation",
+          "confidence": 0.6,
+          "grounding": 0.5,
+          "repaired": true
+        },
+        {
+          "rank": 3,
+          "headline": "Use a tuner‑style external feedback until internalized",
+          "idea": "Beginner reviewers should rely on a concrete error‑check list (the “tuner”) until they can spot mistakes instinctively, then discard the list.",
+          "why": "Provides a transferable scaffold for skill acquisition, turning abstract improvement into a measurable, time‑bound process.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "\"A beginner needs the electronic tuner… until you can reach that level where you don’t need a tuner, you have to practice… The tuner replaces the tuner… until you can reach that level... the tuner replaces the tuner.\"",
+          "t": 2401,
+          "kind": "said",
+          "confidence": 0.92,
+          "grounding": 0.71,
+          "repaired": false
+        },
+        {
+          "rank": 4,
+          "headline": "Detect errors before approval, not after",
+          "idea": "Shift error detection to the moment before you sign off on a document; waiting to catch mistakes after approval is ineffective.",
+          "why": "A simple process change that prevents downstream rework, applicable to any professional workflow that involves sign‑off.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "\"The solution is to move the detection of the error to before he issues his approval. … move the detection of the error to before your signature, before you sign the thing for approval.\"",
+          "t": 3016,
+          "kind": "recommendation",
+          "confidence": 0.9,
+          "grounding": 0.73,
+          "repaired": false
+        },
+        {
+          "rank": 5,
+          "headline": "Limit high‑standard focus to two or three domains",
+          "idea": "Concentrate raising standards in only a couple of areas, keeping the rest at a strategically adequate level.",
+          "why": "Helps avoid dilution of effort and burnout, ensuring depth of improvement where it matters most.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[31:01] ...you have to choose maybe two or three domains at maximum ...",
+          "t": 1861,
+          "kind": "said",
+          "confidence": 0.88,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 6,
+          "headline": "Get a higher‑quality mentor to refine your rubric",
+          "idea": "Ask someone with better judgment to review your side‑by‑side comparison, ensuring your perception is accurately calibrated.",
+          "why": "External calibration prevents blind spots and accelerates the internalization of quality standards.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[21:22] if it's possible, ask somebody who has better judgment than you to examine your comparison.",
+          "t": 1282,
+          "kind": "said",
+          "confidence": 0.87,
+          "grounding": 0.78,
+          "repaired": false
+        },
+        {
+          "rank": 7,
+          "headline": "Iterate by producing quantity before judging quality",
+          "idea": "Focus on getting material out in any form first; only after you have a body of work do you apply high‑standard critique.",
+          "why": "Encourages overcoming the paralysis of perfection, a key barrier for creators and professionals alike.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[34:01] ...you just have to put it all out there in whatever shape and form. It doesn't have to be quality writing.",
+          "t": 2041,
+          "kind": "interpretation",
+          "confidence": 0.84,
+          "grounding": 1,
+          "repaired": false
+        }
+      ],
+      "rejectedCount": 1,
+      "audio": null,
+      "readSeconds": 111
+    },
     {
       "id": "diary-of-a-ceo-ace6dd1dac6c",
       "sourceId": "diary-of-a-ceo",
@@ -3215,30 +3553,214 @@
   ],
   "pending": [
     {
+      "id": "desk-8adcad295820",
+      "title": "THE SEA IS OUR MOTHER: The fight for forest rights (Hindi)",
+      "show": "The Wire",
+      "url": "https://www.youtube.com/watch?v=o0aNPz7tIDk",
+      "takeaways": [
+        "Join The Wire's Youtube Membership and get exclusive content, member-only emojis, live interaction with The Wire's founders, editors and reporters and much more.",
+        "Memberships to The Wire Crew start at Rs 89/month."
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-66e2cd36cdff",
+      "title": "“800 Million Poor People in India is Just Way Too Much”: Mohan Kumar",
+      "show": "ANI Podcast (clips)",
+      "url": "https://www.youtube.com/watch?v=pFr0yVi5lUs",
+      "takeaways": [
+        "“800 Million Poor People in India is Just Way Too Much”: Mohan Kumar #ANIPodcast #SmitaPrakash #MohanKumar #ForeignPolicy #Poverty #Population #Agriculture #TradeDeal #India #Economy #GDP #USA #America Tune in here: linktr.ee/podcastwithsmitaprakash"
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-765a03bb2276",
+      "title": "Class 10 NCERT Geography Complete Revision | Marathon Class | One Shot | Drishti IAS",
+      "show": "Drishti IAS",
+      "url": "https://www.youtube.com/watch?v=pcVtNl7p9ks",
+      "takeaways": [
+        "In this special Class 10 NCERT Geography Marathon Revision Class, Priyanka Mam takes you through the complete Class 10 NCERT Geography syllabus in one go, making it easier for students to revise all the important concepts in a single session.",
+        "This marathon session is especially useful for students who want to revise the entire Class 10 NCERT Geography syllabus in one place and strengthen their understanding of important geographical concepts."
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-2b7796d4d5b1",
+      "title": "California Is Getting Worse, India Is Getting Better - Balaji Srinivasan",
+      "show": "WTF is (clips)",
+      "url": "https://www.youtube.com/watch?v=fTAlWHI45oU",
+      "takeaways": [
+        "California is getting worse."
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-c7a10fda2e37",
+      "title": "10 Salary related questions everyone has but is afraid to ask! | Ft. Prateek Singh",
+      "show": "Zerodha Varsity",
+      "url": "https://www.youtube.com/watch?v=UBBDSrrdFFA",
+      "takeaways": [
+        "Over 2 crore Indians invest with Zerodha.",
+        "You can open a free demat account in minutes and invest with zero brokerage."
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-2b62fd5f5567",
+      "title": "5 Stocks Outperforming the Nifty 500: Deep Dive Analysis",
+      "show": "Groww",
+      "url": "https://www.youtube.com/watch?v=oZT6wLR10q4",
+      "takeaways": [
+        "Discover 5 momentum stocks that have significantly outperformed the Nifty 500 over the last three months.",
+        "In this video, we explore a techno-fundamental stock selection approach that combines the Relative Strength (RS) indicator with fundamental analysis to identify stocks showing strong market momentum."
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-d6c07e2b617b",
+      "title": "Romance, Procrastination & Toxic Families | Srinidhi Shetty & Sadhguru @Jain University #Youth&Truth",
+      "show": "Sadhguru",
+      "url": "https://www.youtube.com/watch?v=xqhhT2-EFN0",
+      "takeaways": [
+        "What does it mean to be truly young?",
+        "How to deal with toxic relationships?"
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-775d4e39f286",
+      "title": "CAGR vs XIRR returns compared | Finology Academy of Mutual Funds Ep 9",
+      "show": "Pranjal Kamra",
+      "url": "https://www.youtube.com/watch?v=Ci4EGFecEVI",
+      "takeaways": [
+        "Your investing app can show a −39% XIRR even when the fund only dipped 4%, because XIRR credits each SIP instalment for its exact holding period.",
+        "You should compare a mutual fund against a Total Return Index (TRI) instead of a Price Index to avoid being misled by cherry‑picked numbers."
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-94c481e0edf2",
+      "title": "How I pay 0% tax on my income (As an Indian) | Akshat Shrivastava",
+      "show": "Akshat Shrivastava",
+      "url": "https://www.youtube.com/watch?v=Sdc-tRTgCxg",
+      "takeaways": [
+        "The markets are presenting a big buying opportunity.",
+        "The episode is not investment advice; listeners should do their own due diligence."
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-7715d4aba8bb",
+      "title": "I wasn't prepared to see LLA team's Portfolio!!",
+      "show": "Labour Law Advisor",
+      "url": "https://www.youtube.com/watch?v=snMExVEnm5U",
+      "takeaways": [
+        "In this video, we reveal and review the real mutual fund portfolios of Team LLA.",
+        "From employees who have been investing for years to those who haven't even started investing in mutual funds, we discuss their financial goals, monthly SIPs, savings, loans, spending habits, investment mistakes and portfolio performance to understand what they are doing right and where they are going wrong."
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-2cd1fbec373c",
+      "title": "Delimitation FRAUD | Why Modi Wants To Redraw India | Dhruv Rathee",
+      "show": "Dhruv Rathee",
+      "url": "https://www.youtube.com/watch?v=4IjQ0kw1rdk",
+      "takeaways": [
+        "The fastest and the most affordable way to upskill yourself in AI.",
+        "Next workshop happening on 27th December 2026 Can changing electoral boundaries change the outcome of an election even before a single vote is cast?"
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-dda7158d1146",
+      "title": "Immortal vs Mortal ft. Sri Sri Ravi Shankar",
+      "show": "Unfiltered by Samdish",
+      "url": "https://www.youtube.com/watch?v=GSkaAVZVHEE",
+      "takeaways": [
+        "Samdish travels to Bangalore to sit down with Sri Sri Ravi Shankar better known as Gurudev at his ashram.",
+        "What follows is less an interview and more a curious little dance between two sharp minds."
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-c665d35e5c02",
+      "title": "How to Journal in 2027 | Dr Sid Warrier",
+      "show": "Sid Warrier",
+      "url": "https://www.youtube.com/watch?v=ZcoxhpRBUgw",
+      "takeaways": [
+        "- Tap \"Add promo code\" at the bottom, enter K7MP2XR9QL4T, and hit Apply.",
+        "Your 90-day Pro trial starts right away."
+      ],
+      "date": "2026-12-07",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-fa86ae15a04b",
+      "title": "Ex-CIA Officer On Iran, Al-Qaeda & America's War On Terror | Tracy Walder | FO597 Raj Shamani",
+      "show": "Figuring Out",
+      "url": "https://www.youtube.com/watch?v=pShtgdeHOzE",
+      "takeaways": [
+        "The CIA chart her team made was renamed and shown at the UN to help justify the Iraq war, and making that network public set back years of intelligence work.",
+        "The CIA never fully trusted Pakistan."
+      ],
+      "date": "2026-12-07",
+      "reason": "no candidate ideas found in the transcript"
+    },
+    {
+      "id": "desk-a77918f89a5b",
+      "title": "India's $100 Billion AI Opportunity! | 5 AI Businesses You Can Start With Just ₹10 Lakh",
+      "show": "Think School",
+      "url": "https://www.youtube.com/watch?v=zfTUBhA0L4M",
+      "takeaways": [
+        "AI models are now a commodity, and power will become the real limit for every AI company",
+        "Compute costs are already dropping about 10× each year, making AI increasingly affordable"
+      ],
+      "date": "2026-12-07",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "desk-cee653be810a",
+      "title": "Why Did RBI Raise Repo Rate by 50 bps? | Impact on Sectors, Investments & EMIs | CA Rachana Ranade",
+      "show": "CA Rachana Ranade",
+      "url": "https://www.youtube.com/watch?v=DwiGPNcLV7U",
+      "takeaways": [
+        "RBI raised the repo rate by 50 bps to 6.00% because inflation crossed the 6% limit.",
+        "The episode shows the actual EMI impact on a ₹50 lakh home loan."
+      ],
+      "date": "2026-12-07",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "desk-da5b4439b8a4",
+      "title": "Who Can Stop West Asia’s Never Ending War? | Deshbhakt Rewind With Akash Banerjee",
+      "show": "The Deshbhakt",
+      "url": "https://www.youtube.com/watch?v=i9La1rdR1m4",
+      "takeaways": [
+        "The Deshbhakt is a fully independent platform - with ZERO external funding, grants or institutional support of any kind.",
+        "- Become a Deshbhakt Member & Get Exclusive Access!!"
+      ],
+      "date": "2026-12-07",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests"
+    },
+    {
       "id": "gunjanshouts-ead05f7552e9",
       "title": "STOP WASTING MONEY ON SKINCARE! Know What Actually Works with Dr. Nivedita Dadu | GunjanShouts",
       "show": "GunjanShouts",
       "url": "https://www.youtube.com/watch?v=GxNCpnPmyUc",
       "takeaways": [],
       "date": "2026-12-05",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "gunjanshouts-67a37669dcc1",
-      "title": "Why Some Women Are Always Happy, Confident & Magnetic | GunjanShouts | Ritu Agarwal",
-      "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=rvdMggMmtCI",
-      "takeaways": [],
-      "date": "2026-11-21",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "ali-abdaal-25bc884cb5b7",
-      "title": "How to Get Rich (My Talk at a Business School)",
-      "show": "Deep Dive with Ali Abdaal",
-      "url": "https://www.youtube.com/watch?v=G2tBWRHif6Q",
-      "takeaways": [],
-      "date": "2026-11-13",
       "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     }
   ],
@@ -3249,48 +3771,54 @@
     "ai": "groq:openai/gpt-oss-120b",
     "tts": "none",
     "episodes": {
-      "ai": 17
+      "ai": 20
     }
   },
   "run": {
-    "at": "2026-12-06T10:24:10.513Z",
+    "at": "2026-12-06T22:55:08.361Z",
     "mode": "full",
-    "discovered": 1159,
-    "eligible": 5,
-    "processed": 2,
-    "skipped": 1154,
-    "failed": 3,
+    "discovered": 1179,
+    "eligible": 8,
+    "processed": 3,
+    "skipped": 1171,
+    "failed": 5,
     "pruned": 0,
     "errors": [
-      {
-        "stage": "ingest",
-        "id": "desk",
-        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::cr7lr-1796552108969-09afe95d31dd\n",
-        "at": "2026-12-06T10:15:09.122Z"
-      },
       {
         "stage": "process",
         "id": "gunjanshouts-ead05f7552e9",
         "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-06T10:21:37.848Z"
+        "at": "2026-12-06T22:45:25.180Z"
       },
       {
         "stage": "process",
-        "id": "gunjanshouts-67a37669dcc1",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-06T10:23:52.270Z"
+        "id": "desk-fa86ae15a04b",
+        "message": "no candidate ideas found in the transcript",
+        "at": "2026-12-06T22:47:37.934Z"
       },
       {
         "stage": "process",
-        "id": "ali-abdaal-25bc884cb5b7",
+        "id": "desk-a77918f89a5b",
         "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-06T10:24:10.451Z"
+        "at": "2026-12-06T22:47:46.527Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-cee653be810a",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-06T22:49:20.339Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-da5b4439b8a4",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-06T22:55:08.352Z"
       }
     ],
     "estimatedCostUsd": 0
   },
   "lastRead": {
-    "at": "2026-12-06T10:24:10.515Z",
-    "processed": 2
+    "at": "2026-12-06T22:55:08.363Z",
+    "processed": 3
   }
 }
