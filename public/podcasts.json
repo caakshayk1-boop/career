@@ -1,11 +1,18 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T03:20:36.417Z",
+  "generatedAt": "2026-12-06T10:24:10.529Z",
   "today": "2026-12-06",
   "retentionDays": 30,
   "retentionConfigured": 30,
   "trimmedForSize": 0,
   "days": [
+    {
+      "date": "2026-12-03",
+      "label": "Thursday",
+      "episodeIds": [
+        "diary-of-a-ceo-ace6dd1dac6c"
+      ]
+    },
     {
       "date": "2026-11-30",
       "label": "Monday",
@@ -18,6 +25,13 @@
       "label": "Sunday",
       "episodeIds": [
         "ali-abdaal-9914ad104c6c"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "label": "Saturday",
+      "episodeIds": [
+        "gunjanshouts-3c2138765944"
       ]
     },
     {
@@ -101,6 +115,186 @@
     }
   ],
   "episodes": [
+    {
+      "id": "diary-of-a-ceo-ace6dd1dac6c",
+      "sourceId": "diary-of-a-ceo",
+      "show": "The Diary Of A CEO",
+      "title": "Are You Ready For The AI Financial Meltdown Coming In 2027?",
+      "guest": "Michael Cembalest",
+      "topics": [
+        "ai finance",
+        "debt markets",
+        "fiscal policy",
+        "economic outlook"
+      ],
+      "summary": "In this episode of The Diary Of A CEO, J.P. Morgan's Chairman Michael Cembalest outlines how AI‑driven debt is inflating the cost of capital and warns of a looming fiscal crisis as entitlement spending threatens to consume all federal revenue. He explains the scale of AI investment, the hidden risks in credit markets, and the broader economic implications of a potential bond market collapse. Listeners gain a clear view of why the AI boom may trigger a financial meltdown and what warning signs to watch.",
+      "url": "",
+      "type": "rss",
+      "image": "https://files.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/01M8ATP8SY3SEZ8TP2F7T7DT21/michael_cembalest.ep_cover.jpg",
+      "publishedAt": "2026-12-03T06:00:00.000Z",
+      "date": "2026-12-03",
+      "durationSec": 7091,
+      "processedAt": "2026-12-06T10:21:28.393Z",
+      "status": "PUBLISHED",
+      "transcriptProvider": "published",
+      "timestamped": true,
+      "extractor": "ai",
+      "learnings": [
+        {
+          "rank": 1,
+          "headline": "Hyperscalers shift to debt‑funded growth",
+          "idea": "Tech giants that were once cash‑rich are now borrowing heavily, increasing credit spreads, raising cost of capital, and signaling a potential market correction.",
+          "why": "This structural financing change creates higher systemic risk for the tech sector and could trigger broader market stress if debt servicing becomes problematic.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "\"I've never seen a sector go from being the most profitable companies in the entire market to all of a sudden financing everything they're doing with their own internally generated money to all of a sudden financing it at the same pace, if not faster, with other people's money.\"",
+          "t": 303,
+          "kind": "said",
+          "confidence": 0.92,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 2,
+          "headline": "AI capital spending boom surpasses 1880s railroads",
+          "idea": "Current AI infrastructure investment is the largest capital mobilization since the railroad era, indicating massive shifts in capital allocation that may starve other sectors.",
+          "why": "Such a historic scale of spending can reshape economic priorities and create supply‑chain bottlenecks, affecting broader growth dynamics.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "\"We're in the midst of a capital spending boom, the likes of which hasn't really occurred since the 1880s. This is now bigger than anything since the railroads.\"",
+          "t": 176,
+          "kind": "said",
+          "confidence": 0.88,
+          "grounding": 1,
+          "repaired": true
+        },
+        {
+          "rank": 3,
+          "headline": "AI adoption gap between potential and reality",
+          "idea": "The difference between the projected capabilities of AI (blue area) and what people are actually using it for (red area) represents a large disruption gap that will materialize soon.",
+          "why": "A sizable unused capability pool means rapid productivity gains are imminent once adoption catches up, reshaping labor markets and business models.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "But so far, people only use it for a small part of that. So the blue area you see on screen is what they believe AI could do right now. And this was in March. Things have moved on. And the red area is what they think people are actually using it for.",
+          "t": 888,
+          "kind": "said",
+          "confidence": 0.9,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 4,
+          "headline": "Waymo’s autonomous cars are 20× safer than human drivers",
+          "idea": "Waymo reports 95% fewer serious injury crashes over the same distance, translating to about 20 times fewer incidents per mile.",
+          "why": "Demonstrates a concrete safety advantage that could accelerate regulatory approval and fleet adoption, shifting transportation economics.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "The numbers I have are from Waymo, in fact. And it says, and again, these are self‑reported Waymo stats, but it says there's 95% fewer serious injury crashes than human drivers over the same distance in the same cities, which works out about 20 times fewer.",
+          "t": 1184,
+          "kind": "said",
+          "confidence": 0.88,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 5,
+          "headline": "Entitlement spending will consume all federal revenue by 2030",
+          "idea": "Entitlement programs (Medicare, Medicaid, Social Security) have grown to 3½ times the size of discretionary growth spending and are projected to consume all federal revenue by 2030, creating an unsustainable fiscal trajectory.",
+          "why": "Highlights a looming fiscal crisis that will force tough policy choices on taxation, spending cuts, or debt restructuring.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "What is entitlement spending? Entitlement spending is basically Medicare, Medicaid, Social Security, and a few other things like Veterans Affairs. ... The same amount of money on entitlements for the poor and the elderly as they were spending on the young... it now is three and a half times bigger than the spending on the young and on the future. By 2030, all of U.S. federal government revenue will be consumed by entitlement spending and interest on the debt.",
+          "t": 2140,
+          "kind": "said",
+          "confidence": 0.9,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 6,
+          "headline": "Public companies would contribute 0.3% of market cap to low‑income accounts",
+          "idea": "A 0.3% of market‑capitalization tax on public firms would fund a redistributive program for lower‑income households.",
+          "why": "Provides a concrete, counter‑intuitive fiscal lever that could address income inequality without large headline tax hikes.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[46:12] And I read this paper with the numbers that were run by the Rand Institute, where public companies would have to contribute something like 30% of their market capitalization each year into some kind of accounts for people under a certain level of wealth or income. And I think that's an interesting idea. 30% of their market cap? No, 30 basis point, 0.3%.",
+          "t": 2772,
+          "kind": "said",
+          "confidence": 0.9,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 7,
+          "headline": "Credit‑card 10% interest cap would shrink credit supply",
+          "idea": "A 10% cap on credit‑card rates would paradoxically reduce the amount of credit banks can lend.",
+          "why": "Challenges the assumption that rate caps protect consumers; instead it could tighten credit availability, worsening financial inclusion.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[52:52] ...in every place where this has been tried on a localized basis, it tends to reduce the amount of credit available because most banks can't afford to be lending credit card at a 10% interest rate because of the number of people that default.",
+          "t": 3172,
+          "kind": "said",
+          "confidence": 0.85,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 8,
+          "headline": "Recessions reset risk memory",
+          "idea": "Without a real recession, institutional memory of losses fades, raising risky investment behavior. A future recession is the only true reset of risk tolerance.",
+          "why": "Explains why markets may become over‑leveraged after prolonged expansions, increasing the chance of a sharp correction.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[1:03:08] \"The longer you go without a recession— The institutional memory of what it's like to lose money goes away.\"",
+          "t": 3788,
+          "kind": "said",
+          "confidence": 0.92,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 9,
+          "headline": "Space data centers are over‑optimistic",
+          "idea": "The belief that space offers free cooling for data centers is false; radiative cooling limits temperature, and the Kessler effect creates collision risk as satellite numbers grow.",
+          "why": "Counters a popular narrative that space will solve data‑center energy challenges, highlighting technical and safety constraints.",
+          "action": "",
+          "detail": "",
+          "passage": "",
+          "evidence": "[1:08:05] \"Easy, you know, cooling thing, you know, space is freezing. So, you know, it's easy to cool equipment…\" [1:08:31] \"The big issue is this thing called the Kessler effect.\"",
+          "t": 4085,
+          "kind": "interpretation",
+          "confidence": 0.91,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 10,
+          "headline": "Master AI tools to avoid job displacement",
+          "idea": "Professionals in white‑collar fields must learn AI tools, Python, and prompt engineering to stay competitive and prevent being replaced by automation.",
+          "why": "Provides a concrete skill roadmap for workers facing imminent AI‑driven productivity gains, directly influencing career resilience.",
+          "action": "Learn AI prompt engineering, Python basics, and key generative‑AI platforms.",
+          "detail": "",
+          "passage": "",
+          "evidence": "\"You better learn these AI tools. You better learn how to vibe code. You better learn how to use all of these tools because it's going to be in a pretty brutal competition to kind of stay ahead of that wave...\"",
+          "t": 6942,
+          "kind": "recommendation",
+          "confidence": 0.88,
+          "grounding": 1,
+          "repaired": false
+        }
+      ],
+      "rejectedCount": 0,
+      "audio": null,
+      "readSeconds": 160
+    },
     {
       "id": "diary-of-a-ceo-78c4478dcd1b",
       "sourceId": "diary-of-a-ceo",
@@ -536,6 +730,141 @@
       "rejectedCount": 0,
       "audio": null,
       "readSeconds": 213
+    },
+    {
+      "id": "gunjanshouts-3c2138765944",
+      "sourceId": "gunjanshouts",
+      "show": "GunjanShouts",
+      "title": "Activate Your Gut For Peak Performance! | Dr. Sajeev Nair with GunjanShouts",
+      "guest": "Dr. Sajeev Nair",
+      "topics": [
+        "gut health",
+        "brain‑gut connection",
+        "habit formation",
+        "personalized nutrition"
+      ],
+      "summary": "In this episode, Dr. Sajeev Nair discusses how gut health impacts brain function, mental health, cravings, and physical performance. He explains the gut‑brain connection, the role of genetics and personalized data, and offers practical, low‑cost actions for improving gut health.",
+      "url": "https://www.youtube.com/watch?v=8nhymtHS11c",
+      "type": "youtube",
+      "image": "https://i1.ytimg.com/vi/8nhymtHS11c/hqdefault.jpg",
+      "publishedAt": "2026-11-28T06:23:07.000Z",
+      "date": "2026-11-28",
+      "durationSec": 4406,
+      "processedAt": "2026-12-06T10:23:42.233Z",
+      "status": "PUBLISHED",
+      "transcriptProvider": "yt-dlp-captions",
+      "timestamped": true,
+      "extractor": "ai",
+      "learnings": [
+        {
+          "rank": 1,
+          "headline": "95‑96% of actions are non‑conscious",
+          "idea": "Most daily behaviors operate automatically, with only a tiny fraction requiring conscious effort.",
+          "why": "Recognizing that the vast majority of our actions are unconscious reframes how we approach change: we must design systems that work with the brain’s automatic pathways rather than relying on willpower.",
+          "action": "Map a target behavior to an environmental cue that triggers it automatically.",
+          "detail": "",
+          "passage": "",
+          "evidence": "[1:06:03] It's being said that 95 to 96% of whatever Everything you do is non-conscious.",
+          "t": 3963,
+          "kind": "said",
+          "confidence": 0.94,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 2,
+          "headline": "New habits consume extra brain energy until automated",
+          "idea": "When you start a new routine, the brain resists because it demands conscious effort; repeated practice shifts it to autopilot.",
+          "why": "Understanding the energy cost explains why early lapses are normal and why consistent repetition is essential to rewire neural pathways.",
+          "action": "Commit to a minimum of 21 consecutive days of the new behavior to allow the brain to reallocate resources.",
+          "detail": "",
+          "passage": "",
+          "evidence": "[1:06:10] So when you start doing a new work First Brain Resist It. We ... And when Brain finds out that Gunjan's For me, it's a day's work So automatically the brain will just shift it to Auto then it becomes a habit.",
+          "t": 3970,
+          "kind": "said",
+          "confidence": 0.92,
+          "grounding": 0.63,
+          "repaired": false
+        },
+        {
+          "rank": 3,
+          "headline": "Habit formation formula: repeat until brain auto‑switches",
+          "idea": "Build a habit by practicing it consistently until the brain no longer needs conscious input, at which point it becomes automatic.",
+          "why": "Provides a concrete, repeatable framework for habit change, moving beyond vague advice to a mechanistic process.",
+          "action": "Identify one habit to change, perform it at the same time each day, and track when you no longer have to think about it.",
+          "detail": "",
+          "passage": "",
+          "evidence": "[1:07:13] So now we have a clear formula for Building a New Habit and Quitting the Old Ones.",
+          "t": 4033,
+          "kind": "said",
+          "confidence": 0.9,
+          "grounding": 1,
+          "repaired": false
+        },
+        {
+          "rank": 4,
+          "headline": "Three low‑cost gut‑health actions: sleep, walk, nutritious food",
+          "idea": "Improving gut health can begin with simple lifestyle tweaks—adequate sleep, regular walking, and a nutrient‑dense diet—without expensive tests.",
+          "why": "These evidence‑based levers are accessible to anyone and have measurable effects on microbiome diversity and overall performance.",
+          "action": "Add 7‑8 hours of sleep, 30 minutes of walking, and a daily serving of fermented or fiber‑rich foods to your routine.",
+          "detail": "",
+          "passage": "",
+          "evidence": "[1:11:44] Sleep Well ... [1:11:51] Walk More ... [1:11:54] and add lots of nutrition into your food if Not a nutritional supplement at all Nutritious Food",
+          "t": 4304,
+          "kind": "said",
+          "confidence": 0.88,
+          "grounding": 0.78,
+          "repaired": false
+        },
+        {
+          "rank": 5,
+          "headline": "Human Operating System app aggregates genetics, microbiome, and blood data",
+          "idea": "A digital twin app collects DNA, stool, and blood test results to create personalized health plans and real‑time coaching.",
+          "why": "Integrating multiple biomarkers into a single platform enables truly personalized interventions, moving beyond one‑size‑fits‑all wellness advice.",
+          "action": "Enroll in a certified health‑data platform that synchronizes your DNA, gut, and blood results into a unified dashboard.",
+          "detail": "",
+          "passage": "",
+          "evidence": "[1:07:43] Where your genetic testing was done. Your kit has arrived at your home. ... [1:08:22] You Know Your Microbiome Profile and We Call It Age a microbiota. ... [1:08:38] There is a system. put it inside with the Support of medical doctors, geneticists and You have a HOS, which means Human Operating System.",
+          "t": 4063,
+          "kind": "interpretation",
+          "confidence": 0.6,
+          "grounding": 0.52,
+          "repaired": true
+        },
+        {
+          "rank": 6,
+          "headline": "Beware of generic probiotic supplements—opt for personalized combos",
+          "idea": "One‑size‑fits‑all probiotic products are ineffective; personalization based on individual microbiome and genetics is necessary.",
+          "why": "Highlights a common misconception in the supplement market and points toward a data‑driven alternative.",
+          "action": "Before buying a probiotic, get a microbiome test and choose a formulation matched to your profile.",
+          "detail": "",
+          "passage": "",
+          "evidence": "[1:12:50] But by having a pre-probiotic Combo Ok Of All Sorts Can Fix It I Don't Think so you know it you know when Italy When It Comes to Generalize or When It Comes to It's Always Better to Be Probiotic Personalized",
+          "t": 4370,
+          "kind": "interpretation",
+          "confidence": 0.84,
+          "grounding": 0.58,
+          "repaired": false
+        },
+        {
+          "rank": 7,
+          "headline": "Digital twin provides hyper‑personalized dietary guidance for travelers",
+          "idea": "The app can analyze your DNA and microbiome to recommend which foreign foods to avoid while abroad.",
+          "why": "Demonstrates a practical, high‑impact use‑case for personalized health data in real‑time decision making.",
+          "action": "Upload your microbiome and DNA data to a health app before a trip and review its food‑avoidance recommendations.",
+          "detail": "",
+          "passage": "",
+          "evidence": "[1:09:42] And I can ask questions saying that he by the way I am traveling to Japan. what kind of Dishes I Should Be Avoiding When I go to a restaurant. Exactly it will tell you based on your micro biome and the DNA that you should be avoiding this.",
+          "t": 4182,
+          "kind": "said",
+          "confidence": 0.82,
+          "grounding": 0.56,
+          "repaired": false
+        }
+      ],
+      "rejectedCount": 0,
+      "audio": null,
+      "readSeconds": 128
     },
     {
       "id": "diary-of-a-ceo-59e3f8791964",
@@ -2895,24 +3224,6 @@
       "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "diary-of-a-ceo-ace6dd1dac6c",
-      "title": "AI Bubble: JPMorgan's Michael Cembalest on the Risk of a Market Crash",
-      "show": "The Diary Of A CEO",
-      "url": "",
-      "takeaways": [],
-      "date": "2026-12-03",
-      "reason": "The operation was aborted due to timeout"
-    },
-    {
-      "id": "gunjanshouts-3c2138765944",
-      "title": "Activate Your Gut For Peak Performance! | Dr. Sajeev Nair with GunjanShouts",
-      "show": "GunjanShouts",
-      "url": "https://www.youtube.com/watch?v=8nhymtHS11c",
-      "takeaways": [],
-      "date": "2026-11-28",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
-    },
-    {
       "id": "gunjanshouts-67a37669dcc1",
       "title": "Why Some Women Are Always Happy, Confident & Magnetic | GunjanShouts | Ritu Agarwal",
       "show": "GunjanShouts",
@@ -2928,7 +3239,7 @@
       "url": "https://www.youtube.com/watch?v=G2tBWRHif6Q",
       "takeaways": [],
       "date": "2026-11-13",
-      "reason": "yt-dlp failed: no stderr"
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     }
   ],
   "generator": {
@@ -2938,23 +3249,48 @@
     "ai": "groq:openai/gpt-oss-120b",
     "tts": "none",
     "episodes": {
-      "ai": 15
+      "ai": 17
     }
   },
   "run": {
-    "at": "2026-12-06T03:20:36.416Z",
-    "mode": "republish",
-    "discovered": 0,
-    "eligible": 0,
-    "processed": 0,
-    "skipped": 0,
-    "failed": 0,
+    "at": "2026-12-06T10:24:10.513Z",
+    "mode": "full",
+    "discovered": 1159,
+    "eligible": 5,
+    "processed": 2,
+    "skipped": 1154,
+    "failed": 3,
     "pruned": 0,
-    "errors": [],
+    "errors": [
+      {
+        "stage": "ingest",
+        "id": "desk",
+        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::cr7lr-1796552108969-09afe95d31dd\n",
+        "at": "2026-12-06T10:15:09.122Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-ead05f7552e9",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-06T10:21:37.848Z"
+      },
+      {
+        "stage": "process",
+        "id": "gunjanshouts-67a37669dcc1",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-06T10:23:52.270Z"
+      },
+      {
+        "stage": "process",
+        "id": "ali-abdaal-25bc884cb5b7",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-06T10:24:10.451Z"
+      }
+    ],
     "estimatedCostUsd": 0
   },
   "lastRead": {
-    "at": "2026-12-06T01:13:53.531Z",
-    "processed": 1
+    "at": "2026-12-06T10:24:10.515Z",
+    "processed": 2
   }
 }
