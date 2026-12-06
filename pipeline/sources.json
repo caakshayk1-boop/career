@@ -11,7 +11,7 @@
     "  url            the feed URL, or a bare UC... channel id for YouTube",
     "  verified       set true once `npm run podcasts:verify` has confirmed it",
     "",
-    "THE DESK SOURCE IS THE LIST \u00a712 ALREADY HAD. news.askakshay.com/today.json",
+    "THE DESK SOURCE IS THE LIST \u00a712 ALREADY HAD. trading-dashboard/docs/today.json",
     "carries desk.podcasts, and this site has listed those episodes since before",
     "Podcast Intelligence existed. They are now processed like any other source.",
     "An episode whose link points at YouTube can be read for free; anything else",
@@ -81,7 +81,7 @@
       "id": "desk",
       "show": "From the desk feed",
       "type": "desk",
-      "url": "https://news.askakshay.com/today.json",
+      "url": "https://raw.githubusercontent.com/caakshayk1-boop/trading-dashboard/main/docs/today.json",
       "enabled": true,
       "verified": false
     },

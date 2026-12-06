@@ -1277,7 +1277,7 @@ ca.akkothari@gmail.com</p>
 </section>
 
 <!-- ══ 12 LIFE ═══════════════════════════════════════════════════════════
-     One section, four panes. Rendered from news.askakshay.com/today.json
+     One section, four panes. Rendered from trading-dashboard/docs/today.json
      ["desk"] — the same objects generate.py already builds for the paper. No
      generator runs here. -->
 <section class="sec" id="life">
@@ -1749,10 +1749,10 @@ window.addEventListener("hashchange", () => {
 
 
 /* ══ OPENINGS ══════════════════════════════════════════════════════════════
-   Fetched live from news.askakshay.com/jobs.json, which jobs.py rescrapes
+   Fetched live from trading-dashboard/docs/jobs.json, which jobs.py rescrapes
    every morning and which already sends Access-Control-Allow-Origin: *. The
    scraper is NOT duplicated here — one pipeline, two surfaces. */
-const FEED = "https://news.askakshay.com/jobs.json";
+const FEED = "https://raw.githubusercontent.com/caakshayk1-boop/trading-dashboard/main/docs/jobs.json";
 /* MYT EVERYWHERE. The feeds publish UTC; nothing on this page displays it.
    A fixed +8 offset rather than toLocaleString with a timeZone, so the string
    is identical no matter what the reader's machine is set to — this page is
@@ -2100,7 +2100,7 @@ function drawRoles(){
       one state that cannot be mistaken for a quiet market.`;
     warn.hidden = false;
     meta.innerHTML = `<b>Could not load the feed.</b> ${esc(String(err.message || err))}.
-      The scraper publishes to <code>news.askakshay.com/jobs.json</code> — check that it ran.`;
+      The scraper publishes to <code>trading-dashboard/docs/jobs.json</code> — check that it ran.`;
   }
 })();
 
@@ -2110,7 +2110,7 @@ function drawRoles(){
    paper, and is served with Access-Control-Allow-Origin: *. Nothing is
    generated here. Every renderer tolerates a missing or reshaped key — the
    producer lives in another repo and this page must degrade, not blank. */
-const DESK_FEED = "https://news.askakshay.com/today.json";
+const DESK_FEED = "https://raw.githubusercontent.com/caakshayk1-boop/trading-dashboard/main/docs/today.json";
 
 const has = v => v && (Array.isArray(v) ? v.length : Object.keys(v).length);
 const card = (kicker, title, body, extra) =>
@@ -2377,7 +2377,7 @@ function renderDrills(d){
       document.getElementById(id).innerHTML =
         (id === "lifeLearn" && pods ? pods : "") +
         `<div class="empty">Feed unavailable — ${esc(String(err.message || err))}.
-         The daily build publishes it to <code>news.askakshay.com/today.json</code>.</div>`;
+         The daily build publishes it to <code>trading-dashboard/docs/today.json</code>.</div>`;
   }
 })();
 
