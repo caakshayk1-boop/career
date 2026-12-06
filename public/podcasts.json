@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T01:13:53.539Z",
+  "generatedAt": "2026-12-06T03:20:36.417Z",
   "today": "2026-12-06",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -2942,52 +2942,15 @@
     }
   },
   "run": {
-    "at": "2026-12-06T01:13:53.530Z",
-    "mode": "full",
-    "discovered": 1158,
-    "eligible": 6,
-    "processed": 1,
-    "skipped": 1152,
-    "failed": 5,
+    "at": "2026-12-06T03:20:36.416Z",
+    "mode": "republish",
+    "discovered": 0,
+    "eligible": 0,
+    "processed": 0,
+    "skipped": 0,
+    "failed": 0,
     "pruned": 0,
-    "errors": [
-      {
-        "stage": "ingest",
-        "id": "desk",
-        "message": "HTTP 503 https://news.askakshay.com/today.json — The deployment is currently unavailable\n\nDEPLOYMENT_PAUSED\n\nsin1::9vnls-1796511422487-114252bdf5df\n",
-        "at": "2026-12-05T22:57:02.505Z"
-      },
-      {
-        "stage": "process",
-        "id": "diary-of-a-ceo-ace6dd1dac6c",
-        "message": "The operation was aborted due to timeout",
-        "at": "2026-12-06T00:35:06.133Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-ead05f7552e9",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-06T00:36:08.017Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-3c2138765944",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-06T00:55:39.247Z"
-      },
-      {
-        "stage": "process",
-        "id": "gunjanshouts-67a37669dcc1",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-06T00:55:47.354Z"
-      },
-      {
-        "stage": "process",
-        "id": "ali-abdaal-25bc884cb5b7",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-06T01:13:53.505Z"
-      }
-    ],
+    "errors": [],
     "estimatedCostUsd": 0
   },
   "lastRead": {
