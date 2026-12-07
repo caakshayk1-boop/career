@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T22:55:08.372Z",
+  "generatedAt": "2026-12-07T03:39:23.411Z",
   "today": "2026-12-07",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -3775,46 +3775,15 @@
     }
   },
   "run": {
-    "at": "2026-12-06T22:55:08.361Z",
-    "mode": "full",
-    "discovered": 1179,
-    "eligible": 8,
-    "processed": 3,
-    "skipped": 1171,
-    "failed": 5,
+    "at": "2026-12-07T03:39:23.407Z",
+    "mode": "republish",
+    "discovered": 0,
+    "eligible": 0,
+    "processed": 0,
+    "skipped": 0,
+    "failed": 0,
     "pruned": 0,
-    "errors": [
-      {
-        "stage": "process",
-        "id": "gunjanshouts-ead05f7552e9",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-06T22:45:25.180Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-fa86ae15a04b",
-        "message": "no candidate ideas found in the transcript",
-        "at": "2026-12-06T22:47:37.934Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-a77918f89a5b",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-06T22:47:46.527Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-cee653be810a",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-06T22:49:20.339Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-da5b4439b8a4",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-06T22:55:08.352Z"
-      }
-    ],
+    "errors": [],
     "estimatedCostUsd": 0
   },
   "lastRead": {
