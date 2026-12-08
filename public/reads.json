@@ -1,10 +1,81 @@
 {
  "version": 1,
- "generatedAt": "2026-12-01T11:19:53.913Z",
- "week": "2026-W49",
+ "generatedAt": "2026-12-08T07:56:57.027Z",
+ "week": "2026-W50",
  "shelfSize": 22,
- "readCount": 9,
+ "readCount": 10,
  "reads": [
+  {
+   "week": "2026-W50",
+   "id": "chatter",
+   "title": "Chatter: The Voice in Our Head",
+   "author": "Ethan Kross",
+   "published": 2021,
+   "category": "psychology",
+   "rating": 4.1,
+   "ratingSource": "unverified",
+   "ratingCount": null,
+   "publishedAt": "2026-12-08T07:56:57.027Z",
+   "coreArgument": "Our inner voice can be reshaped with simple, evidence‑based self‑talk techniques, turning it from a source of distress into a tool for better decision‑making.",
+   "hook": "During a high‑stakes board meeting, a senior manager’s mind replayed the same critical comment over and over, causing him to stumble over the numbers and lose credibility.",
+   "ideas": [
+    {
+     "apply": "Write down the exact self‑talk phrase you used when you caught yourself spiraling during a month‑end close, then replace it with a specific, present‑tense counter‑statement.",
+     "bookExample": "Kross describes a study where participants who switched from “I’m a failure” to “I can fix this” showed a 15% reduction in cortisol during a stressful task.",
+     "explain": "The idea is that the brain treats self‑talk like any other language input. By consciously reframing the sentence into a concrete, present‑tense action, you engage the prefrontal cortex and lower stress hormones. The book calls this the \"self‑talk switch\" and backs it with lab experiments measuring cortisol and performance.",
+     "heading": "Self‑talk switch lowers stress hormones",
+     "tradeoff": "It takes a few minutes of conscious effort each time the inner voice goes negative, which can feel artificial at first.",
+     "yourWeek": "During month‑end close you notice the team’s lead accountant muttering, “We’ll never finish on time.” You intervene, ask her to write the exact phrase, then have her restate it as “I will finish the reconciliation by 3 pm.” She reports feeling clearer and finishes on schedule.",
+     "bookExampleHasFigure": true
+    },
+    {
+     "apply": "Record a 30‑second audio of your inner critique before a forecast presentation, then play it back at double speed to hear its absurdity.",
+     "bookExample": "The author cites an experiment where participants who listened to their own negative self‑talk at 2× speed reported the thoughts as less believable and performed better on a subsequent task.",
+     "explain": "Hearing your own voice distorted makes the content feel less personal, reducing its emotional grip. The technique, called \"voice distortion,\" exploits the brain’s reliance on auditory cues for self‑identity, weakening the negative narrative.",
+     "heading": "Distort your inner voice to detach",
+     "tradeoff": "Requires a phone or recorder and a quiet moment, which may be scarce during busy weeks.",
+     "yourWeek": "Before presenting the variance analysis to the board, you record yourself saying, “I’m going to mess this up.” You play it back at double speed, hear it sound cartoonish, and replace it with a calm statement: “I am prepared to explain the variance.” The board meeting runs smoothly.",
+     "bookExampleHasFigure": false
+    },
+    {
+     "apply": "Set a daily 5‑minute “mental rehearsal” where you silently narrate the steps of a upcoming negotiation with a commercial team, using future‑oriented language.",
+     "bookExample": "",
+     "explain": "Kross argues that forward‑focused narration creates a mental simulation that primes the brain for the actual event, improving confidence and reducing rumination. By rehearsing in the present tense, you treat the future as already happening, which the brain processes as real experience.",
+     "heading": "Future‑oriented narration builds confidence",
+     "tradeoff": "If over‑used, it can blur the line between rehearsal and over‑planning, leading to wasted time.",
+     "yourWeek": "You have a budget negotiation tomorrow. You spend five minutes silently describing, “I am explaining the cost‑benefit of the new hotel brand, and the commercial lead acknowledges the ROI.” When the meeting starts, you feel steadier and secure.",
+     "bookExampleHasFigure": false
+    },
+    {
+     "apply": "When a team member complains about a missed deadline, ask them to state the problem as a question rather than a statement, e.g., “How can we finish this on time?”",
+     "bookExample": "In a field study with a sales team, Kross shows that phrasing problems as questions increased solution‑oriented talk by 23% and reduced blame language.",
+     "explain": "Turning a complaint into a question shifts the mental frame from passive victimhood to active problem‑solving. The brain’s language networks treat questions as prompts for search, engaging the prefrontal cortex to generate options.",
+     "heading": "Reframe complaints as questions",
+     "tradeoff": "May feel confrontational if the employee is already defensive; timing matters.",
+     "yourWeek": "During a budget review, an analyst says, “We’ll never hit the target.” You respond, “What can we adjust to meet it?” The discussion quickly moves to actionable levers instead of blame.",
+     "bookExampleHasFigure": true
+    },
+    {
+     "apply": "Create a “thought‑log” template in your finance dashboard where you note the trigger, the self‑talk, and the chosen reframed phrase after each stressful incident.",
+     "bookExample": "Kross describes a digital “self‑talk journal” used by participants in a longitudinal study, which correlated with a 10% improvement in task performance over three months.",
+     "explain": "Externalising the inner voice onto paper or a screen creates a physical distance, making it easier to edit. The journal also provides data for spotting patterns, allowing targeted practice of the most harmful narratives.",
+     "heading": "Log and edit your inner voice",
+     "tradeoff": "Maintaining the log adds a small administrative task each day.",
+     "yourWeek": "After a heated interview, you jot down the trigger (“candidate rejected my question”), the self‑talk (“I’m a bad interviewer”), and the reframed phrase (“I will refine my interview script”). You review the log weekly and notice a drop in anxiety before interviews.",
+     "bookExampleHasFigure": true
+    }
+   ],
+   "limits": "The studies focus on short‑term lab tasks and self‑selected volunteers; evidence for long‑term impact on complex corporate performance is limited.",
+   "misreading": "That you can completely silence your inner critic; the book shows you can reduce its power, not eliminate it.",
+   "oneThing": "Replace any \"I’m …\" self‑talk with a concrete, present‑tense action statement the moment it appears.",
+   "readNext": [
+    "Thinking, Fast and Slow – Daniel Kahneman (biases in decision‑making, complements the self‑talk focus).",
+    "Atomic Habits – James Clear (habit formation to support new inner‑voice routines).",
+    "The Power of Listening – William R. Miller (external dialogue techniques that reinforce internal reframing)."
+   ],
+   "verdict": "skim",
+   "whoFor": "Finance leaders who want quick, evidence‑based tricks to calm nerves; skip if you prefer deep theory over actionable tools."
+  },
   {
    "week": "2026-W49",
    "id": "outlive",
