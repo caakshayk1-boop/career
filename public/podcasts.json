@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T04:31:20.449Z",
+  "generatedAt": "2026-12-11T11:37:37.950Z",
   "today": "2026-12-11",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -5063,58 +5063,15 @@
     }
   },
   "run": {
-    "at": "2026-12-11T04:31:20.441Z",
-    "mode": "full",
-    "discovered": 1185,
-    "eligible": 8,
+    "at": "2026-12-11T11:37:37.948Z",
+    "mode": "republish",
+    "discovered": 0,
+    "eligible": 0,
     "processed": 0,
-    "skipped": 1177,
-    "failed": 8,
+    "skipped": 0,
+    "failed": 0,
     "pruned": 0,
-    "errors": [
-      {
-        "stage": "process",
-        "id": "desk-ce6fa710bc62",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-10T23:08:49.551Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-e2edb194fd7b",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-10T23:23:54.538Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-2357e8e9aedd",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-10T23:39:06.838Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-28da34b4a5a3",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-10T23:52:54.791Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-a9b8da825399",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-11T04:14:02.549Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-3b1d9c4215ca",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-11T04:14:29.210Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-9dbbfca39961",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-11T04:31:20.424Z"
-      }
-    ],
+    "errors": [],
     "estimatedCostUsd": 0
   },
   "lastRead": {
