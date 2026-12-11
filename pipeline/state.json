@@ -45699,6 +45699,103 @@
       "seenAt": "2026-12-09T23:01:32.382Z",
       "updatedAt": "2026-12-09T23:01:49.150Z",
       "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    "desk-ce6fa710bc62": {
+      "status": "FAILED",
+      "title": "OYO's IPO BREAKDOWN: 7 Hidden Things you need to know about PRISM IPO",
+      "show": "Think School",
+      "url": "https://www.youtube.com/watch?v=aXkCm26Cqu8",
+      "id": "desk-ce6fa710bc62",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-10T22:52:10.420Z",
+      "updatedAt": "2026-12-10T23:08:49.565Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "desk-e2edb194fd7b": {
+      "status": "FAILED",
+      "title": "Thank You, Money Matters",
+      "show": "Ankur Warikoo",
+      "url": "https://www.youtube.com/watch?v=6K28Qy1QlZs",
+      "id": "desk-e2edb194fd7b",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-10T23:08:49.671Z",
+      "updatedAt": "2026-12-10T23:23:54.538Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "desk-2357e8e9aedd": {
+      "status": "FAILED",
+      "title": "FA vs TA: Which One Should a Beginner Learn First? | CA Rachana Ranade",
+      "show": "CA Rachana Ranade",
+      "url": "https://www.youtube.com/watch?v=cynVy6tpVqU",
+      "id": "desk-2357e8e9aedd",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-10T23:23:54.657Z",
+      "updatedAt": "2026-12-10T23:39:06.838Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "desk-28da34b4a5a3": {
+      "status": "FAILED",
+      "title": "9 Things to Check Before Investing in Any Mutual Fund | Finology Academy of Mutual Funds Ep 10",
+      "show": "Pranjal Kamra",
+      "url": "https://www.youtube.com/watch?v=EhF--ExaNoI",
+      "id": "desk-28da34b4a5a3",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-10T23:39:06.861Z",
+      "updatedAt": "2026-12-10T23:52:54.791Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "desk-c3ae7077ce26": {
+      "status": "NEEDS_REVIEW",
+      "title": "How an SRK-Branded ₹5,000Cr Tower Sold in 72 Hours: Where to Buy in Dubai & How to Invest | FWS",
+      "show": "Finance With Sharan",
+      "url": "https://www.youtube.com/watch?v=N5gAHKV3HOM",
+      "id": "desk-c3ae7077ce26",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-10T23:52:54.813Z",
+      "updatedAt": "2026-12-11T03:45:41.738Z",
+      "reason": "only 3 learnings survived validation (floor is 4)",
+      "learningsFound": 3
+    },
+    "desk-a9b8da825399": {
+      "status": "FAILED",
+      "title": "How Hitler Became a DICTATOR? | Two-Thirds Majority in Parliament | Dhruv Rathee",
+      "show": "Dhruv Rathee",
+      "url": "https://www.youtube.com/watch?v=HWMCbNsEhBk",
+      "id": "desk-a9b8da825399",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-11T03:45:41.754Z",
+      "updatedAt": "2026-12-11T04:14:02.549Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "desk-3b1d9c4215ca": {
+      "status": "FAILED",
+      "title": "How India's Hospital Mafia Is Looting Patients & Pushing Families Into Poverty | Akash Banerjee",
+      "show": "The Deshbhakt",
+      "url": "https://www.youtube.com/watch?v=sMSQGybclTI",
+      "id": "desk-3b1d9c4215ca",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-11T04:14:02.599Z",
+      "updatedAt": "2026-12-11T04:14:29.212Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests"
+    },
+    "desk-9dbbfca39961": {
+      "status": "FAILED",
+      "title": "नेहरू पर पकड़ा गया सफ़ेद झूठ माफ़ी माँगेंगे अमित शाह? | Arfa Khanum Sherwani",
+      "show": "The Wire",
+      "url": "https://www.youtube.com/watch?v=b_Ya3mxL7YI",
+      "id": "desk-9dbbfca39961",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-11T04:14:29.236Z",
+      "updatedAt": "2026-12-11T04:31:20.424Z",
+      "reason": "yt-dlp failed: no stderr"
     }
   }
 }

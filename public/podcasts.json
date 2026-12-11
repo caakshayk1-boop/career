@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T10:32:12.836Z",
-  "today": "2026-12-10",
+  "generatedAt": "2026-12-11T04:31:20.449Z",
+  "today": "2026-12-11",
   "retentionDays": 30,
   "retentionConfigured": 30,
   "trimmedForSize": 0,
   "days": [
     {
       "date": "2026-12-10",
-      "label": "Today",
+      "label": "Yesterday",
       "episodeIds": [
         "desk-6d435ea1cf40",
         "desk-5f228eb833a7",
@@ -17,7 +17,7 @@
     },
     {
       "date": "2026-12-09",
-      "label": "Yesterday",
+      "label": "Wednesday",
       "episodeIds": [
         "diary-of-a-ceo-6b0500ddcba6",
         "desk-7d76e3c1a93b"
@@ -4884,111 +4884,52 @@
   ],
   "pending": [
     {
-      "id": "desk-33eec0b88845",
-      "title": "Where India's Youth Stand in the Future of Jobs | Quick Take with Smita Prakash",
+      "id": "desk-315f79b419c6",
+      "title": "\"Panchayat को लोग इसकी सादगी के लिए पसंद करते हैं\": Chandan Roy aka Vikas",
       "show": "ANI Podcast (clips)",
-      "url": "https://www.youtube.com/watch?v=JdXPW-QKIMI",
+      "url": "https://www.youtube.com/watch?v=vqOM2jZqh1k",
       "takeaways": [
-        "The episode discusses where India's youth stand in the future of jobs."
+        "\"Panchayat को लोग इसकी सादगी के लिए पसंद करते हैं\": Chandan Roy aka Vikas #ChandanRoy #Actor #WebSeries #Panchayat5 #Rinki #SachivJi #Vikas #PanchayatOnPrime #Phulera #panchayatseason5 Note: This episode was premiered on June 18, 2025.",
+        "Tune in here: linktr.ee/podcastwithsmitaprakash"
       ],
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "reason": "over the 8/day cap"
     },
     {
-      "id": "desk-33f90de4992a",
-      "title": "The Need for Reform in Anti-Defection Law | Tenth Schedule Explained | Indian Polity | Drishti IAS",
+      "id": "desk-684561bfed31",
+      "title": "TOP Harvard Scientist : GOD vs AI 🤯 - Quantum AI & Consciousness Special | Dr. Mrittunjoy | TRS",
+      "show": "The Ranveer Show",
+      "url": "https://www.youtube.com/watch?v=7jmJszp7ifA",
+      "takeaways": [
+        "AI has not yet shown independent creativity.",
+        "The question of machine consciousness is still open in science."
+      ],
+      "date": "2026-12-11",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-f1e6932c3566",
+      "title": "Cultural Contacts Between India and Asian Countries | NCERT | Class 11 History, Chapter 24",
       "show": "Drishti IAS",
-      "url": "https://www.youtube.com/watch?v=09Vm5wVMdXw",
+      "url": "https://www.youtube.com/watch?v=d9Ebn2gcJhQ",
       "takeaways": [
-        "The need for reform in India's Anti‑Defection Law is highlighted by recent political defections, breakaway factions and legislators voting against their party's whip during the Constitution (132nd Amendment) Bill.",
-        "The video explains the Tenth Schedule’s origins, objectives, key provisions and limitations governing political defections in India."
+        "Indian culture and religious traditions, especially Buddhism and Hinduism, spread across Southeast Asia and other Asian regions.",
+        "Trade, travelers, scholars, and religious institutions facilitated cultural exchanges that linked India with Asian countries."
       ],
-      "date": "2026-12-10",
-      "reason": "over the 8/day cap"
-    },
-    {
-      "id": "desk-a6561290e966",
-      "title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
-      "show": "Akshat Shrivastava",
-      "url": "https://www.youtube.com/watch?v=GB9rg0Kgvpc",
-      "takeaways": [
-        "Professor Damodar sold his NVIDIA holdings, which ended up costing him a lot.",
-        "The episode emphasizes that it is not investment advice and urges listeners to do their own due diligence."
-      ],
-      "date": "2026-12-10",
-      "reason": "over the 8/day cap"
-    },
-    {
-      "id": "desk-f5fab02d4c11",
-      "title": "Ankur Warikoo on the Line He Won’t Cross in Personal Finance | Finology Podcast Ep 7",
-      "show": "Pranjal Kamra",
-      "url": "https://www.youtube.com/watch?v=694tncpD-2M",
-      "takeaways": [
-        "The episode features unfiltered, high‑value conversations with leading market experts, top fund managers, and visionary founders.",
-        "Its purpose is to help listeners make smarter financial decisions."
-      ],
-      "date": "2026-12-10",
-      "reason": "over the 8/day cap"
-    },
-    {
-      "id": "desk-cee653be810a",
-      "title": "Why Did RBI Raise Repo Rate by 50 bps? | Impact on Sectors, Investments & EMIs | CA Rachana Ranade",
-      "show": "CA Rachana Ranade",
-      "url": "https://www.youtube.com/watch?v=DwiGPNcLV7U",
-      "takeaways": [
-        "RBI raised the repo rate by 50 bps to 6.00% because inflation crossed the 6% limit.",
-        "The episode shows the actual EMI impact on a ₹50 lakh home loan."
-      ],
-      "date": "2026-12-10",
-      "reason": "over the 8/day cap"
-    },
-    {
-      "id": "desk-c7a10fda2e37",
-      "title": "10 Salary related questions everyone has but is afraid to ask! | Ft. Prateek Singh",
-      "show": "Zerodha Varsity",
-      "url": "https://www.youtube.com/watch?v=UBBDSrrdFFA",
-      "takeaways": [
-        "Over 2 crore Indians invest with Zerodha.",
-        "Open a free demat account in minutes and invest in stocks, mutual funds, ETFs, and bonds at 0 brokerage."
-      ],
-      "date": "2026-12-10",
-      "reason": "over the 8/day cap"
-    },
-    {
-      "id": "desk-7715d4aba8bb",
-      "title": "I wasn't prepared to see LLA team's Portfolio!!",
-      "show": "Labour Law Advisor",
-      "url": "https://www.youtube.com/watch?v=snMExVEnm5U",
-      "takeaways": [
-        "They reveal and review the actual mutual fund portfolios of Team LLA.",
-        "They discuss the team’s financial goals, monthly SIPs, savings, loans, spending habits, investment mistakes and portfolio performance to pinpoint what’s working and what’s not."
-      ],
-      "date": "2026-12-10",
-      "reason": "over the 8/day cap"
-    },
-    {
-      "id": "desk-2cd1fbec373c",
-      "title": "Delimitation FRAUD | Why Modi Wants To Redraw India | Dhruv Rathee",
-      "show": "Dhruv Rathee",
-      "url": "https://www.youtube.com/watch?v=4IjQ0kw1rdk",
-      "takeaways": [
-        "The fastest and the most affordable way to upskill yourself in AI.",
-        "Next workshop happening on 27th December 2026 Can changing electoral boundaries change the outcome of an election even before a single vote is cast?"
-      ],
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "reason": "over the 8/day cap"
     },
     {
       "id": "desk-94434280272f",
-      "title": "Nifty is up 15%: Too Late to Invest? What the Data Says",
+      "title": "Nifty is Back at Its High. Is It Too Late to Invest?",
       "show": "Groww",
       "url": "https://www.youtube.com/watch?v=QhMyB21Shmg",
       "takeaways": [
         "Nifty is back near its previous highs, but does that mean it is too late to invest?",
         "In this video, we use data to understand what has actually changed over the last two years: Nifty valuations, earnings, record FII inflows and the sharp correction-and-recovery cycle."
       ],
-      "date": "2026-12-10",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+      "date": "2026-12-11",
+      "reason": "over the 8/day cap"
     },
     {
       "id": "desk-6600c05b820e",
@@ -4999,32 +4940,116 @@
         "How does a young man from a village become part of a movement that changes the way an entire country questions its government?",
         "Shankar Singh, one of the founding members of the Mazdoor Kisan Shakti Sangathan (MKSS), me to revisit the grassroots struggles that shaped India's Right to Information movement."
       ],
-      "date": "2026-12-10",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+      "date": "2026-12-11",
+      "reason": "over the 8/day cap"
     },
     {
-      "id": "desk-0f19662bbe77",
-      "title": "Has India’s Aviation Dream Turned Into A Nightmare? | Crisis Deeper Than SpiceJet? | Akash Banerjee",
-      "show": "The Deshbhakt",
-      "url": "https://www.youtube.com/watch?v=_t1qQgeggTw",
+      "id": "desk-a6561290e966",
+      "title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava",
+      "show": "Akshat Shrivastava",
+      "url": "https://www.youtube.com/watch?v=GB9rg0Kgvpc",
       "takeaways": [
-        "Once India’s second-largest airline, SpiceJet is now on its deathbed…but it’s just the latest in a string of airline collapses in India (11 over the last decade)  The result is that IndiGo and Air India control nearly 92% of the domestic market - this duopoly is causing increasing airfares, drop in the number of seats, zero customer service.",
-        "But the airline industry crisis extends far beyond the skies - airports are being exploited on one hand and smaller ones are being abandoned."
+        "Professor Damodar sold his NVIDIA holdings, incurring a significant loss.",
+        "Retail investors are urged to conduct their own due diligence before investing."
       ],
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-c7a10fda2e37",
+      "title": "10 Salary related questions everyone has but is afraid to ask! | Ft. Prateek Singh",
+      "show": "Zerodha Varsity",
+      "url": "https://www.youtube.com/watch?v=UBBDSrrdFFA",
+      "takeaways": [
+        "Over 2 crore Indians invest with Zerodha.",
+        "You can open a free demat account in minutes with zero brokerage."
+      ],
+      "date": "2026-12-11",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-ce6fa710bc62",
+      "title": "OYO's IPO BREAKDOWN: 7 Hidden Things you need to know about PRISM IPO",
+      "show": "Think School",
+      "url": "https://www.youtube.com/watch?v=aXkCm26Cqu8",
+      "takeaways": [
+        "Why company‑serviced hotels break even in 3 to 4 months",
+        "Paying off ₹7,300 crore of debt could leave more cash for growth, not less"
+      ],
+      "date": "2026-12-11",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "desk-e2edb194fd7b",
+      "title": "Thank You, Money Matters",
+      "show": "Ankur Warikoo",
+      "url": "https://www.youtube.com/watch?v=6K28Qy1QlZs",
+      "takeaways": [
+        "Rutuja puts ₹2,000 a month towards her education.",
+        "The show has been running for two and a half years and has produced 128 episodes."
+      ],
+      "date": "2026-12-11",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "desk-2357e8e9aedd",
+      "title": "FA vs TA: Which One Should a Beginner Learn First? | CA Rachana Ranade",
+      "show": "CA Rachana Ranade",
+      "url": "https://www.youtube.com/watch?v=cynVy6tpVqU",
+      "takeaways": [
+        "Relying on only Fundamental Analysis or only Technical Analysis can lead to a loss, even when the company or the chart looks good.",
+        "The video includes a three‑question test, a 90‑day learning plan, and a ready checklist for analysing any stock."
+      ],
+      "date": "2026-12-11",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "desk-28da34b4a5a3",
+      "title": "9 Things to Check Before Investing in Any Mutual Fund | Finology Academy of Mutual Funds Ep 10",
+      "show": "Pranjal Kamra",
+      "url": "https://www.youtube.com/watch?v=EhF--ExaNoI",
+      "takeaways": [
+        "essential steps to pick a mutual fund: Fit, Track Record, Manager, Size, Returns, Risk, and Portfolio",
+        "Use the 8‑check Green/Amber/Red scorecard to separate consistent performers from red‑flag funds"
+      ],
+      "date": "2026-12-11",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "desk-a9b8da825399",
+      "title": "How Hitler Became a DICTATOR? | Two-Thirds Majority in Parliament | Dhruv Rathee",
+      "show": "Dhruv Rathee",
+      "url": "https://www.youtube.com/watch?v=HWMCbNsEhBk",
+      "takeaways": [
+        "This offer is available to new users only.",
+        "Users in the US and Canada must send 100 or more on their first transfer to qualify for the bonus as below: In January 1933, many believed Hitler's political career was over."
+      ],
+      "date": "2026-12-11",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "desk-3b1d9c4215ca",
+      "title": "How India's Hospital Mafia Is Looting Patients & Pushing Families Into Poverty | Akash Banerjee",
+      "show": "The Deshbhakt",
+      "url": "https://www.youtube.com/watch?v=sMSQGybclTI",
+      "takeaways": [
+        "India’s healthcare system is turning into a financial trap for ordinary families.",
+        "From cancer injections that are marked up several hundred times, to inflated consumable items, to allegations of unnecessary tests and surgeries - patients are increasingly being treated like revenue targets and not humans."
+      ],
+      "date": "2026-12-11",
       "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "desk-cb55411fb91a",
-      "title": "Indian Sign Language News Bulletin: Delimitation Explained",
+      "id": "desk-9dbbfca39961",
+      "title": "नेहरू पर पकड़ा गया सफ़ेद झूठ माफ़ी माँगेंगे अमित शाह? | Arfa Khanum Sherwani",
       "show": "The Wire",
-      "url": "https://www.youtube.com/watch?v=tXSebYvjEno",
+      "url": "https://www.youtube.com/watch?v=b_Ya3mxL7YI",
       "takeaways": [
-        "In this week’s ISL news bulletin, we talk about the delimitation bills passed by both Houses of Parliament - what they say, why they’re controversial, and what exactly happened.",
-        "Deaf Culture & ISL Consultant - Deaf Women Too"
+        "In this video, senior journalist Arfa Khanum Sherwani speaks with historian and author Ashok Kumar Pandey about the recent communal remark made by Home Minister Amit Shah in Parliament.",
+        "In a subsequent interview with India Today's Anjana Om Kashyap, Shah defended his remarks, saying that he did not consider them communal or unconstitutional."
       ],
-      "date": "2026-12-10",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+      "date": "2026-12-11",
+      "reason": "yt-dlp failed: no stderr"
     }
   ],
   "generator": {
@@ -5038,15 +5063,58 @@
     }
   },
   "run": {
-    "at": "2026-12-10T10:32:12.833Z",
-    "mode": "republish",
-    "discovered": 0,
-    "eligible": 0,
+    "at": "2026-12-11T04:31:20.441Z",
+    "mode": "full",
+    "discovered": 1185,
+    "eligible": 8,
     "processed": 0,
-    "skipped": 0,
-    "failed": 0,
+    "skipped": 1177,
+    "failed": 8,
     "pruned": 0,
-    "errors": [],
+    "errors": [
+      {
+        "stage": "process",
+        "id": "desk-ce6fa710bc62",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-10T23:08:49.551Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-e2edb194fd7b",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-10T23:23:54.538Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-2357e8e9aedd",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-10T23:39:06.838Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-28da34b4a5a3",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-10T23:52:54.791Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-a9b8da825399",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-11T04:14:02.549Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-3b1d9c4215ca",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-11T04:14:29.210Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-9dbbfca39961",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-11T04:31:20.424Z"
+      }
+    ],
     "estimatedCostUsd": 0
   },
   "lastRead": {
