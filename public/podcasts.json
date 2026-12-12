@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T11:37:37.950Z",
-  "today": "2026-12-11",
+  "generatedAt": "2026-12-12T00:09:34.827Z",
+  "today": "2026-12-12",
   "retentionDays": 30,
   "retentionConfigured": 30,
   "trimmedForSize": 0,
   "days": [
     {
       "date": "2026-12-10",
-      "label": "Yesterday",
+      "label": "Thursday",
       "episodeIds": [
         "desk-6d435ea1cf40",
         "desk-5f228eb833a7",
@@ -134,13 +134,6 @@
       "episodeIds": [
         "diary-of-a-ceo-e7513c04e35b",
         "desk-18bf6c99fdee"
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "label": "Thursday",
-      "episodeIds": [
-        "diary-of-a-ceo-62a0857385ac"
       ]
     }
   ],
@@ -4624,311 +4617,67 @@
       "rejectedCount": 0,
       "audio": null,
       "readSeconds": 81
-    },
-    {
-      "id": "diary-of-a-ceo-62a0857385ac",
-      "sourceId": "diary-of-a-ceo",
-      "show": "The Diary Of A CEO",
-      "title": "Top Neurologist: If You Drink Even Once A Week, Watch This Now!",
-      "guest": "Dr. David Perlmutter",
-      "topics": [
-        "brain health",
-        "metabolism",
-        "exercise",
-        "social connection",
-        "neurodegeneration"
-      ],
-      "summary": "In this episode, neurologist Dr. David Perlmutter explains how everyday metabolic choices drive cognitive decline and outlines a protocol for lifelong brain health. He discusses the impact of blood sugar, inflammation, exercise, and social connection on brain immunity and offers practical steps to prevent dementia.",
-      "url": "",
-      "type": "rss",
-      "image": "https://files.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/01M67JBAHKJ07QE6CCKYMSZ01F/perlmutter_cover.jpg",
-      "publishedAt": "2026-11-12T06:00:00.000Z",
-      "date": "2026-11-12",
-      "durationSec": 6938,
-      "processedAt": "2026-11-12T23:52:07.120Z",
-      "status": "PUBLISHED",
-      "transcriptProvider": "published",
-      "timestamped": true,
-      "extractor": "ai",
-      "learnings": [
-        {
-          "rank": 1,
-          "headline": "Active middle‑aged adults cut Alzheimer’s risk by 45%",
-          "idea": "A study of about 4,000 Framingham participants found that the most active middle‑aged adults (ages 25‑44) had a 45% lower incidence of Alzheimer’s compared to the least active group.",
-          "why": "Shows a large, quantifiable benefit of regular activity that listeners can track and act on, countering the belief that exercise only helps heart health.",
-          "action": "Aim for at least 150 minutes of moderate‑intensity exercise each week.",
-          "detail": "",
-          "passage": "",
-          "evidence": "What he found was really quite remarkable that in middle‑aged people, those who were the most active compared to those who were the least active had about a 45% risk reduction for this disease, Alzheimer's",
-          "t": 1048,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 2,
-          "headline": "Exercise reduces Alzheimer’s risk by 67% in APOE4 carriers",
-          "idea": "Among older adults (65‑88) carrying the APOE4 allele, the most active group had a 67% lower risk of developing Alzheimer’s than the least active.",
-          "why": "Demonstrates that even genetically high‑risk people can dramatically lower their odds with lifestyle, overturning fatalistic views about genetics.",
-          "action": "If you carry APOE4, prioritize consistent aerobic exercise to offset genetic risk.",
-          "detail": "",
-          "passage": "",
-          "evidence": "Those who were most active and carried APOE4, they had about a 67% reduced risk of becoming an Alzheimer’s patient. If they exercised",
-          "t": 1048,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 0.9,
-          "repaired": false
-        },
-        {
-          "rank": 3,
-          "headline": "Mitochondrial dysfunction drives microglial shift to harmful state",
-          "idea": "The transition of microglial cells from protective M2 to destructive M1 phenotype is governed by mitochondrial energy production; metabolic disturbances impair mitochondria, triggering the harmful shift.",
-          "why": "Provides a mechanistic link between metabolism, exercise, and neuroinflammation, suggesting metabolic health directly shapes brain immunity.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "This is what's upstream. Mitochondrial energy production is what dictates the shift between M2 and M1. ... These M2 microglial cells, and M1 for that matter, have receptors that are receiving information. Inflammatory chemicals from anywhere in the body ... create increased inflammation in the body making its way to the brain ...",
-          "t": 1568,
-          "kind": "interpretation",
-          "confidence": 0.9,
-          "grounding": 0.92,
-          "repaired": false
-        },
-        {
-          "rank": 4,
-          "headline": "Muscle myokines trigger brain BDNF production",
-          "idea": "During movement, muscles release myokines that travel to the brain and stimulate production of brain‑derived neurotrophic factor (BDNF), promoting neuron growth and synapse health.",
-          "why": "Explains a concrete biochemical pathway by which physical activity supports brain plasticity, reinforcing exercise as a neuroprotective tool.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "Your muscles create a suite of chemicals called myokines. ... They help stimulate the brain to produce something called BDNF so it'll grow new brain cells and nurture your neurons",
-          "t": 1122,
-          "kind": "interpretation",
-          "confidence": 0.85,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 5,
-          "headline": "Oxytocin shifts microglia to supportive M2 state",
-          "idea": "Social connection releases oxytocin, which encourages brain microglial cells to adopt the M2 (supportive) phenotype, reducing inflammation and protecting synapses.",
-          "why": "Links everyday social behavior to a measurable neuroimmune benefit, highlighting a non‑pharmacologic lever for brain health.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "When we connect to people and when we develop a relationship, our bodies, our brains increase its output of a chemical called oxytocin. ... Oxytocin stimulates our good brain immune cells, these microglial cells, and helps keep them in their supportive, loving, nurturing role",
-          "t": 1387,
-          "kind": "interpretation",
-          "confidence": 0.85,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 6,
-          "headline": "Elevated A1C predicts Alzheimer’s risk",
-          "idea": "A simple A1C blood test, which measures average blood sugar, is a powerful indicator of Alzheimer’s risk because high glucose promotes neurodegeneration.",
-          "why": "Gives listeners an inexpensive, actionable biomarker to monitor and manage a modifiable risk factor.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "A simple blood test like the A1C, measuring your average blood sugar, is a powerful indicator, if it's elevated, of risk for Alzheimer’s",
-          "t": 1143,
-          "kind": "interpretation",
-          "confidence": 0.8,
-          "grounding": 0.93,
-          "repaired": false
-        },
-        {
-          "rank": 7,
-          "headline": "Continuous glucose monitors reveal hidden sugars in processed foods",
-          "idea": "CGMs show that items marketed as fat‑free or gluten‑free can have 35‑50 % sugar, making them pro‑inflammatory despite their labels.",
-          "why": "Counters the assumption that ‘healthy‑sounding’ processed foods are benign, prompting more vigilant label reading.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "It's 40 to 50% sugar, which shocked me. Balsamic glaze, 40 to 50% sugar. Had this commercial fat‑free French dressing, which turned out to be 35% sugar.",
-          "t": 2862,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 8,
-          "headline": "A single glass of orange juice delivers 8 teaspoons of sugar",
-          "idea": "Common “healthy” fruit juices can contain about 8 teaspoons (≈16 g) of sugar per 12 oz, undermining low‑sugar claims and contributing to inflammation.",
-          "why": "Quantifies a hidden source of sugar that many consider healthy, offering a clear dietary adjustment.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "There are eight teaspoons of sugar in your wonderful glass of oranges.",
-          "t": 2577,
-          "kind": "said",
-          "confidence": 0.85,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 9,
-          "headline": "40 Hz sensory stimulation reverses microglial damage",
-          "idea": "A 40 Hz flashing light and sound protocol restores gamma oscillations, repolarises microglia to the supportive M2 phenotype, and in trials yields cognitive benefits superior to amyloid‑targeting drugs.",
-          "why": "Introduces a novel, non‑invasive intervention that directly counters microglial pathology, offering a potential therapy beyond pharmaceuticals.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "And she found in the laboratory rodent that is geared to get Alzheimer's, that is one of the experimental tools that we use, that a light flashing at 40 times per second, 40 hertz, how do we discover this stuff? Who knows? Restores the background gamma.",
-          "t": 4264,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 10,
-          "headline": "Pregnancy sugar restriction lowers offspring Alzheimer risk by 40%",
-          "idea": "Women who experienced sugar rationing during pregnancy (1953 UK cohort) had children whose Alzheimer's disease risk dropped 40% by age 60‑80, suggesting in‑utero glucose exposure programs later neurodegeneration.",
-          "why": "Highlights a critical early‑life window where nutrition shapes lifelong brain risk, extending prevention to pre‑conception care.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "The risk of that child, now that that child is 60, 70, 80 years old, developing Alzheimer's was reduced by 40% because mother didn’t have access to sugar when she was pregnant.",
-          "t": 4558,
-          "kind": "said",
-          "confidence": 0.9,
-          "grounding": 0.94,
-          "repaired": false
-        },
-        {
-          "rank": 11,
-          "headline": "One bad night of sleep impairs amyloid clearance like binge drinking",
-          "idea": "A single night of insufficient restorative sleep impairs microglial beta‑amyloid clearance to a comparable degree as a 24‑hour binge alcohol episode.",
-          "why": "Equates sleep deprivation with a known neurotoxic behavior, underscoring sleep as a top modifiable risk factor.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "Even one night of non‑resortive sleep does the same thing, even more so.",
-          "t": 4451,
-          "kind": "said",
-          "confidence": 0.85,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 12,
-          "headline": "Type 2 diabetes raises Alzheimer’s risk by ~80%",
-          "idea": "Diabetes markedly raises risk of neurodegenerative diseases, suggesting metabolic control is key for brain health.",
-          "why": "Quantifies a large risk multiplier, prompting aggressive management of blood sugar to protect cognition.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "some studies have shown that… I think a number that we can absolutely support by more recent data is at least 75 to 85% increased risk.",
-          "t": 3681,
-          "kind": "said",
-          "confidence": 0.8,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 13,
-          "headline": "Ketogenic diet + exercise boosts brain energy and cognition",
-          "idea": "A very low‑carb, high‑fat diet plus exercise restores 10‑18% of brain energy, leading to 15% improvement in memory tests and up to 20% gain in daily functioning for mild cognitive impairment/early AD.",
-          "why": "Provides concrete efficacy data for a dietary protocol, allowing listeners to weigh benefits against adherence challenges.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "A keto diet or ketone supplementation ... rescues roughly 10 to 18% of the brain's total energy supply... This energetic boost translates up to 15% improvement in standard memory and test scores, alongside a up to 20% gain in daily functioning.",
-          "t": 5832,
-          "kind": "said",
-          "confidence": 0.87,
-          "grounding": 1,
-          "repaired": false
-        },
-        {
-          "rank": 14,
-          "headline": "Methylated B vitamins help MTHFR carriers reduce Alzheimer risk",
-          "idea": "People with the MTHFR genetic variant should use methylated forms of B vitamins to lower homocysteine and reduce heart and Alzheimer risk.",
-          "why": "Translates a common genetic nuance into a specific supplement recommendation, offering a personalized preventive measure.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "I have a little bit of a… first, the personalized medicine part of that answer is I have a little bit of a genetic quirk… I don’t handle B vitamins as well as I should. … Because of my unique genetics, I have to take a different type of B vitamin called methylated B vitamins. So that's first and foremost for me.",
-          "t": 6038,
-          "kind": "said",
-          "confidence": 0.97,
-          "grounding": 0.97,
-          "repaired": false
-        },
-        {
-          "rank": 15,
-          "headline": "Metformin blunts exercise adaptations and isn’t needed for healthy adults",
-          "idea": "While metformin may aid mitochondrial function, it interferes with exercise‑induced benefits, masks lifestyle impacts, and carries risks like B12 deficiency, so it shouldn't be routine for healthy people.",
-          "why": "Challenges a popular longevity drug, urging listeners to prioritize lifestyle over pharmacology for healthy individuals.",
-          "action": "",
-          "detail": "",
-          "passage": "",
-          "evidence": "Metformin actively interferes with exercise's adaptations... Intensive lifestyle modification consistently outperforms metformin in reducing cardiovascular risk. ... potential B12 deficiency.",
-          "t": 5248,
-          "kind": "said",
-          "confidence": 0.91,
-          "grounding": 1,
-          "repaired": false
-        }
-      ],
-      "rejectedCount": 0,
-      "audio": null,
-      "readSeconds": 221
     }
   ],
   "pending": [
     {
-      "id": "desk-315f79b419c6",
-      "title": "\"Panchayat को लोग इसकी सादगी के लिए पसंद करते हैं\": Chandan Roy aka Vikas",
-      "show": "ANI Podcast (clips)",
-      "url": "https://www.youtube.com/watch?v=vqOM2jZqh1k",
+      "id": "desk-e2edb194fd7b",
+      "title": "Thank You, Money Matters",
+      "show": "Ankur Warikoo",
+      "url": "https://www.youtube.com/watch?v=6K28Qy1QlZs",
       "takeaways": [
-        "\"Panchayat को लोग इसकी सादगी के लिए पसंद करते हैं\": Chandan Roy aka Vikas #ChandanRoy #Actor #WebSeries #Panchayat5 #Rinki #SachivJi #Vikas #PanchayatOnPrime #Phulera #panchayatseason5 Note: This episode was premiered on June 18, 2025.",
-        "Tune in here: linktr.ee/podcastwithsmitaprakash"
+        "Rutuja contributes ₹2,000 each month toward her education.",
+        "The show has produced 128 episodes over two and a half years."
       ],
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-2357e8e9aedd",
+      "title": "FA vs TA: Which One Should a Beginner Learn First? | CA Rachana Ranade",
+      "show": "CA Rachana Ranade",
+      "url": "https://www.youtube.com/watch?v=cynVy6tpVqU",
+      "takeaways": [
+        "Relying on only Fundamental Analysis or only Technical Analysis can lead to a loss, even when the company or the chart looks good.",
+        "You can take a simple three‑question test to discover which approach suits you, receive a 90‑day learning plan, and get a ready checklist for analysing any stock."
+      ],
+      "date": "2026-12-12",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-28da34b4a5a3",
+      "title": "9 Things to Check Before Investing in Any Mutual Fund | Finology Academy of Mutual Funds Ep 10",
+      "show": "Pranjal Kamra",
+      "url": "https://www.youtube.com/watch?v=EhF--ExaNoI",
+      "takeaways": [
+        "Why sorting apps by 1‑year returns makes you buy right after a fund’s best run is over",
+        "How to use the 8‑check Green/Amber/Red scorecard to separate consistent performers from red‑flag funds"
+      ],
+      "date": "2026-12-12",
+      "reason": "over the 8/day cap"
+    },
+    {
+      "id": "desk-a9b8da825399",
+      "title": "How Hitler Became a DICTATOR? | Two-Thirds Majority in Parliament | Dhruv Rathee",
+      "show": "Dhruv Rathee",
+      "url": "https://www.youtube.com/watch?v=HWMCbNsEhBk",
+      "takeaways": [
+        "This offer is available to new users only.",
+        "Users in the US and Canada must send 100 or more on their first transfer to qualify for the bonus as below: In January 1933, many believed Hitler's political career was over."
+      ],
+      "date": "2026-12-12",
       "reason": "over the 8/day cap"
     },
     {
       "id": "desk-684561bfed31",
-      "title": "TOP Harvard Scientist : GOD vs AI 🤯 - Quantum AI & Consciousness Special | Dr. Mrittunjoy | TRS",
+      "title": "Top Quantum Physicist : The Universe's Dark Secrets | Hindu Physics | Dr. Mrittunjoy | TRS",
       "show": "The Ranveer Show",
       "url": "https://www.youtube.com/watch?v=7jmJszp7ifA",
       "takeaways": [
         "AI has not yet shown independent creativity.",
-        "The question of machine consciousness is still open in science."
+        "The question of machine consciousness remains open in science."
       ],
-      "date": "2026-12-11",
-      "reason": "over the 8/day cap"
-    },
-    {
-      "id": "desk-f1e6932c3566",
-      "title": "Cultural Contacts Between India and Asian Countries | NCERT | Class 11 History, Chapter 24",
-      "show": "Drishti IAS",
-      "url": "https://www.youtube.com/watch?v=d9Ebn2gcJhQ",
-      "takeaways": [
-        "Indian culture and religious traditions, especially Buddhism and Hinduism, spread across Southeast Asia and other Asian regions.",
-        "Trade, travelers, scholars, and religious institutions facilitated cultural exchanges that linked India with Asian countries."
-      ],
-      "date": "2026-12-11",
-      "reason": "over the 8/day cap"
-    },
-    {
-      "id": "desk-94434280272f",
-      "title": "Nifty is Back at Its High. Is It Too Late to Invest?",
-      "show": "Groww",
-      "url": "https://www.youtube.com/watch?v=QhMyB21Shmg",
-      "takeaways": [
-        "Nifty is back near its previous highs, but does that mean it is too late to invest?",
-        "In this video, we use data to understand what has actually changed over the last two years: Nifty valuations, earnings, record FII inflows and the sharp correction-and-recovery cycle."
-      ],
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "reason": "over the 8/day cap"
     },
     {
@@ -4940,7 +4689,7 @@
         "How does a young man from a village become part of a movement that changes the way an entire country questions its government?",
         "Shankar Singh, one of the founding members of the Mazdoor Kisan Shakti Sangathan (MKSS), me to revisit the grassroots struggles that shaped India's Right to Information movement."
       ],
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "reason": "over the 8/day cap"
     },
     {
@@ -4949,23 +4698,94 @@
       "show": "Akshat Shrivastava",
       "url": "https://www.youtube.com/watch?v=GB9rg0Kgvpc",
       "takeaways": [
-        "Professor Damodar sold his NVIDIA holdings, incurring a significant loss.",
-        "Retail investors are urged to conduct their own due diligence before investing."
+        "Professor Damodar sold his NVIDIA holdings at a loss.",
+        "The episode emphasizes that it is not investment advice and viewers should do their own due diligence."
       ],
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "reason": "over the 8/day cap"
     },
     {
-      "id": "desk-c7a10fda2e37",
-      "title": "10 Salary related questions everyone has but is afraid to ask! | Ft. Prateek Singh",
-      "show": "Zerodha Varsity",
-      "url": "https://www.youtube.com/watch?v=UBBDSrrdFFA",
+      "id": "desk-1935c132e52e",
+      "title": "Never Ignore These Signs in the Person You Want to Marry | Gaurav Gill | FO599 Raj Shamani",
+      "show": "Figuring Out",
+      "url": "https://www.youtube.com/watch?v=Z5QqBvkm9fw",
       "takeaways": [
-        "Over 2 crore Indians invest with Zerodha.",
-        "You can open a free demat account in minutes with zero brokerage."
+        "being \"too sweet\" on a first date can be a red flag",
+        "there are three questions everyone should ask before saying yes to a partner"
       ],
-      "date": "2026-12-11",
-      "reason": "over the 8/day cap"
+      "date": "2026-12-12",
+      "reason": "yt-dlp failed: ERROR: [youtube] Z5QqBvkm9fw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://g"
+    },
+    {
+      "id": "desk-db5121fb3fe8",
+      "title": "The fall of 5 famous stocks | What really happened?",
+      "show": "Groww",
+      "url": "https://www.youtube.com/watch?v=PFTQhv6ymVM",
+      "takeaways": [
+        "Why are some of India's most popular stocks falling despite growth in their businesses?",
+        "In this video, we analyse five beaten-down stocks that have corrected significantly from their all-time highs."
+      ],
+      "date": "2026-12-12",
+      "reason": "yt-dlp failed: ERROR: [youtube] PFTQhv6ymVM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://g"
+    },
+    {
+      "id": "desk-44f8ccd3a536",
+      "title": "India’s Quiet Business Builders | Why India Needs An Army Of New Age Entrepreneurs | Akash Banerjee",
+      "show": "The Deshbhakt",
+      "url": "https://www.youtube.com/watch?v=FbNSc1_6d-A",
+      "takeaways": [
+        "Bhupinder Singh left Deutsche Bank to lend to India’s underserved millions.",
+        "InCred’s bet on risky unsecured loans is being tested after a ₹1,500 crore IPO."
+      ],
+      "date": "2026-12-12",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "desk-1ae7d7af3b7a",
+      "title": "Delimitation: Young Indians Question the Politics Behind the Bill",
+      "show": "The Wire",
+      "url": "https://www.youtube.com/watch?v=hwGAEEBAf_U",
+      "takeaways": [
+        "Does increasing the number of MPs necessarily mean better representation?",
+        "And what happens when the balance of political power between states changes?"
+      ],
+      "date": "2026-12-12",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "desk-4884dd0b6000",
+      "title": "“I Tried Many Times, but They Never Included Me in the INDIA Alliance”: Chandrashekhar Azad",
+      "show": "ANI Podcast (clips)",
+      "url": "https://www.youtube.com/watch?v=CL18tlXMrbU",
+      "takeaways": [
+        "“I Tried Many Times, but They Never Included Me in the INDIA Alliance”: Chandrashekhar Azad #Anipodcast #Smitaprakash #ChandrashekharAzad #India #Akhilesh #Rahul #Yogi #UP #Elections Tune in here: linktr.ee/podcastwithsmitaprakash"
+      ],
+      "date": "2026-12-12",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "desk-0c3f4c52c7d9",
+      "title": "Snoring: Harmless Habit or a Sign of Sleep Apnea?",
+      "show": "Sid Warrier",
+      "url": "https://www.youtube.com/watch?v=Mhk7IitgPDQ",
+      "takeaways": [
+        "Snoring is common, but when is it more than a nuisance?",
+        "Sid Warrier talks with pulmonologist Dr."
+      ],
+      "date": "2026-12-12",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    {
+      "id": "desk-712f4cbeead0",
+      "title": "Transformation of the Ancient World | NCERT | Class 11 History, Chapter 25",
+      "show": "Drishti IAS",
+      "url": "https://www.youtube.com/watch?v=YNs6T7VgeIs",
+      "takeaways": [
+        "This lecture will help you understand the transition in ancient societies, including changes in political structures, economic systems, social relationships and cultural traditions.",
+        "We also explore the important historical developments, emerging institutions and processes that contributed to the transformation of the ancient world and their significance in understanding world history."
+      ],
+      "date": "2026-12-12",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     {
       "id": "desk-ce6fa710bc62",
@@ -4973,83 +4793,11 @@
       "show": "Think School",
       "url": "https://www.youtube.com/watch?v=aXkCm26Cqu8",
       "takeaways": [
-        "Why company‑serviced hotels break even in 3 to 4 months",
-        "Paying off ₹7,300 crore of debt could leave more cash for growth, not less"
+        "Most of the money raised in the IPO will be used to repay a loan rather than fund growth.",
+        "Company‑serviced hotels break even in three to four months."
       ],
-      "date": "2026-12-11",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "desk-e2edb194fd7b",
-      "title": "Thank You, Money Matters",
-      "show": "Ankur Warikoo",
-      "url": "https://www.youtube.com/watch?v=6K28Qy1QlZs",
-      "takeaways": [
-        "Rutuja puts ₹2,000 a month towards her education.",
-        "The show has been running for two and a half years and has produced 128 episodes."
-      ],
-      "date": "2026-12-11",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "desk-2357e8e9aedd",
-      "title": "FA vs TA: Which One Should a Beginner Learn First? | CA Rachana Ranade",
-      "show": "CA Rachana Ranade",
-      "url": "https://www.youtube.com/watch?v=cynVy6tpVqU",
-      "takeaways": [
-        "Relying on only Fundamental Analysis or only Technical Analysis can lead to a loss, even when the company or the chart looks good.",
-        "The video includes a three‑question test, a 90‑day learning plan, and a ready checklist for analysing any stock."
-      ],
-      "date": "2026-12-11",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "desk-28da34b4a5a3",
-      "title": "9 Things to Check Before Investing in Any Mutual Fund | Finology Academy of Mutual Funds Ep 10",
-      "show": "Pranjal Kamra",
-      "url": "https://www.youtube.com/watch?v=EhF--ExaNoI",
-      "takeaways": [
-        "essential steps to pick a mutual fund: Fit, Track Record, Manager, Size, Returns, Risk, and Portfolio",
-        "Use the 8‑check Green/Amber/Red scorecard to separate consistent performers from red‑flag funds"
-      ],
-      "date": "2026-12-11",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "desk-a9b8da825399",
-      "title": "How Hitler Became a DICTATOR? | Two-Thirds Majority in Parliament | Dhruv Rathee",
-      "show": "Dhruv Rathee",
-      "url": "https://www.youtube.com/watch?v=HWMCbNsEhBk",
-      "takeaways": [
-        "This offer is available to new users only.",
-        "Users in the US and Canada must send 100 or more on their first transfer to qualify for the bonus as below: In January 1933, many believed Hitler's political career was over."
-      ],
-      "date": "2026-12-11",
-      "reason": "yt-dlp failed: no stderr"
-    },
-    {
-      "id": "desk-3b1d9c4215ca",
-      "title": "How India's Hospital Mafia Is Looting Patients & Pushing Families Into Poverty | Akash Banerjee",
-      "show": "The Deshbhakt",
-      "url": "https://www.youtube.com/watch?v=sMSQGybclTI",
-      "takeaways": [
-        "India’s healthcare system is turning into a financial trap for ordinary families.",
-        "From cancer injections that are marked up several hundred times, to inflated consumable items, to allegations of unnecessary tests and surgeries - patients are increasingly being treated like revenue targets and not humans."
-      ],
-      "date": "2026-12-11",
-      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests"
-    },
-    {
-      "id": "desk-9dbbfca39961",
-      "title": "नेहरू पर पकड़ा गया सफ़ेद झूठ माफ़ी माँगेंगे अमित शाह? | Arfa Khanum Sherwani",
-      "show": "The Wire",
-      "url": "https://www.youtube.com/watch?v=b_Ya3mxL7YI",
-      "takeaways": [
-        "In this video, senior journalist Arfa Khanum Sherwani speaks with historian and author Ashok Kumar Pandey about the recent communal remark made by Home Minister Amit Shah in Parliament.",
-        "In a subsequent interview with India Today's Anjana Om Kashyap, Shah defended his remarks, saying that he did not consider them communal or unconstitutional."
-      ],
-      "date": "2026-12-11",
-      "reason": "yt-dlp failed: no stderr"
+      "date": "2026-12-12",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     }
   ],
   "generator": {
@@ -5059,19 +4807,68 @@
     "ai": "groq:openai/gpt-oss-120b",
     "tts": "none",
     "episodes": {
-      "ai": 29
+      "ai": 28
     }
   },
   "run": {
-    "at": "2026-12-11T11:37:37.948Z",
-    "mode": "republish",
-    "discovered": 0,
-    "eligible": 0,
+    "at": "2026-12-12T00:09:34.816Z",
+    "mode": "full",
+    "discovered": 1187,
+    "eligible": 8,
     "processed": 0,
-    "skipped": 0,
-    "failed": 0,
+    "skipped": 1179,
+    "failed": 8,
     "pruned": 0,
-    "errors": [],
+    "errors": [
+      {
+        "stage": "process",
+        "id": "desk-1935c132e52e",
+        "message": "yt-dlp failed: ERROR: [youtube] Z5QqBvkm9fw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+        "at": "2026-12-11T23:06:45.792Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-db5121fb3fe8",
+        "message": "yt-dlp failed: ERROR: [youtube] PFTQhv6ymVM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
+        "at": "2026-12-11T23:07:10.007Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-44f8ccd3a536",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-11T23:22:29.004Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-1ae7d7af3b7a",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-11T23:22:43.632Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-4884dd0b6000",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-11T23:53:04.240Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-0c3f4c52c7d9",
+        "message": "yt-dlp failed: no stderr",
+        "at": "2026-12-12T00:09:05.815Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-712f4cbeead0",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-12T00:09:18.544Z"
+      },
+      {
+        "stage": "process",
+        "id": "desk-ce6fa710bc62",
+        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+        "at": "2026-12-12T00:09:34.803Z"
+      }
+    ],
     "estimatedCostUsd": 0
   },
   "lastRead": {

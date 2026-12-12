@@ -45709,8 +45709,8 @@
       "processingVersion": "1.0.0",
       "promptVersion": "2026-09-14.a",
       "seenAt": "2026-12-10T22:52:10.420Z",
-      "updatedAt": "2026-12-10T23:08:49.565Z",
-      "reason": "yt-dlp failed: no stderr"
+      "updatedAt": "2026-12-12T00:09:34.804Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     },
     "desk-e2edb194fd7b": {
       "status": "FAILED",
@@ -45796,6 +45796,90 @@
       "seenAt": "2026-12-11T04:14:29.236Z",
       "updatedAt": "2026-12-11T04:31:20.424Z",
       "reason": "yt-dlp failed: no stderr"
+    },
+    "desk-1935c132e52e": {
+      "status": "FAILED",
+      "title": "Never Ignore These Signs in the Person You Want to Marry | Gaurav Gill | FO599 Raj Shamani",
+      "show": "Figuring Out",
+      "url": "https://www.youtube.com/watch?v=Z5QqBvkm9fw",
+      "id": "desk-1935c132e52e",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-11T23:06:20.027Z",
+      "updatedAt": "2026-12-11T23:06:45.792Z",
+      "reason": "yt-dlp failed: ERROR: [youtube] Z5QqBvkm9fw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-"
+    },
+    "desk-db5121fb3fe8": {
+      "status": "FAILED",
+      "title": "The fall of 5 famous stocks | What really happened?",
+      "show": "Groww",
+      "url": "https://www.youtube.com/watch?v=PFTQhv6ymVM",
+      "id": "desk-db5121fb3fe8",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-11T23:06:45.807Z",
+      "updatedAt": "2026-12-11T23:07:10.007Z",
+      "reason": "yt-dlp failed: ERROR: [youtube] PFTQhv6ymVM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-"
+    },
+    "desk-44f8ccd3a536": {
+      "status": "FAILED",
+      "title": "India’s Quiet Business Builders | Why India Needs An Army Of New Age Entrepreneurs | Akash Banerjee",
+      "show": "The Deshbhakt",
+      "url": "https://www.youtube.com/watch?v=FbNSc1_6d-A",
+      "id": "desk-44f8ccd3a536",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-11T23:07:10.017Z",
+      "updatedAt": "2026-12-11T23:22:29.004Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests"
+    },
+    "desk-1ae7d7af3b7a": {
+      "status": "FAILED",
+      "title": "Delimitation: Young Indians Question the Politics Behind the Bill",
+      "show": "The Wire",
+      "url": "https://www.youtube.com/watch?v=hwGAEEBAf_U",
+      "id": "desk-1ae7d7af3b7a",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-11T23:22:29.013Z",
+      "updatedAt": "2026-12-11T23:22:43.632Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
+    },
+    "desk-4884dd0b6000": {
+      "status": "FAILED",
+      "title": "“I Tried Many Times, but They Never Included Me in the INDIA Alliance”: Chandrashekhar Azad",
+      "show": "ANI Podcast (clips)",
+      "url": "https://www.youtube.com/watch?v=CL18tlXMrbU",
+      "id": "desk-4884dd0b6000",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-11T23:22:43.642Z",
+      "updatedAt": "2026-12-11T23:53:04.242Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "desk-0c3f4c52c7d9": {
+      "status": "FAILED",
+      "title": "Snoring: Harmless Habit or a Sign of Sleep Apnea?",
+      "show": "Sid Warrier",
+      "url": "https://www.youtube.com/watch?v=Mhk7IitgPDQ",
+      "id": "desk-0c3f4c52c7d9",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-11T23:53:04.277Z",
+      "updatedAt": "2026-12-12T00:09:05.818Z",
+      "reason": "yt-dlp failed: no stderr"
+    },
+    "desk-712f4cbeead0": {
+      "status": "FAILED",
+      "title": "Transformation of the Ancient World | NCERT | Class 11 History, Chapter 25",
+      "show": "Drishti IAS",
+      "url": "https://www.youtube.com/watch?v=YNs6T7VgeIs",
+      "id": "desk-712f4cbeead0",
+      "processingVersion": "1.0.0",
+      "promptVersion": "2026-09-14.a",
+      "seenAt": "2026-12-12T00:09:05.862Z",
+      "updatedAt": "2026-12-12T00:09:18.544Z",
+      "reason": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests"
     }
   }
 }
