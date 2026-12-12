@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T00:09:34.827Z",
+  "generatedAt": "2026-12-12T11:53:23.070Z",
   "today": "2026-12-12",
   "retentionDays": 30,
   "retentionConfigured": 30,
@@ -4811,64 +4811,15 @@
     }
   },
   "run": {
-    "at": "2026-12-12T00:09:34.816Z",
-    "mode": "full",
-    "discovered": 1187,
-    "eligible": 8,
+    "at": "2026-12-12T11:53:23.068Z",
+    "mode": "republish",
+    "discovered": 0,
+    "eligible": 0,
     "processed": 0,
-    "skipped": 1179,
-    "failed": 8,
+    "skipped": 0,
+    "failed": 0,
     "pruned": 0,
-    "errors": [
-      {
-        "stage": "process",
-        "id": "desk-1935c132e52e",
-        "message": "yt-dlp failed: ERROR: [youtube] Z5QqBvkm9fw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-        "at": "2026-12-11T23:06:45.792Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-db5121fb3fe8",
-        "message": "yt-dlp failed: ERROR: [youtube] PFTQhv6ymVM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-",
-        "at": "2026-12-11T23:07:10.007Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-44f8ccd3a536",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en-en-IN': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-11T23:22:29.004Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-1ae7d7af3b7a",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-11T23:22:43.632Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-4884dd0b6000",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-11T23:53:04.240Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-0c3f4c52c7d9",
-        "message": "yt-dlp failed: no stderr",
-        "at": "2026-12-12T00:09:05.815Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-712f4cbeead0",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-12T00:09:18.544Z"
-      },
-      {
-        "stage": "process",
-        "id": "desk-ce6fa710bc62",
-        "message": "yt-dlp failed: ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
-        "at": "2026-12-12T00:09:34.803Z"
-      }
-    ],
+    "errors": [],
     "estimatedCostUsd": 0
   },
   "lastRead": {
